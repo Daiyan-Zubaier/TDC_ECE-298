@@ -1,0 +1,34 @@
+{
+  "stages": {
+    "mcode0": 3.982307e-08,
+    "mcode1": 3.299843,
+    "mcode2": 3.299914,
+    "mcode3": 8.787946e-07,
+    "fcode0": 4.172247e-08,
+    "fcode1": 3.3,
+    "fcode2": 3.981696e-08,
+    "fcode3": 1.046049e-08,
+    "count0": 3.300024,
+    "reset0": -3.862115e-07,
+    "count1": 6.039758e-06,
+    "reset1": -6.008237e-08,
+    "count2": 2.455319e-08,
+    "reset2": 4.773194e-08,
+    "count3": 1.095599e-08,
+    "reset3": 6.21206e-08,
+    "m_bubble": 9.30312e-08,
+    "f_bubble": 1.039831e-08,
+    "m_overflow": 1.429064e-08,
+    "f_overflow": 5.718498e-09,
+    "stack": 0.0
+  },
+  "inverter": {
+    "crossing_v": 1.67,
+    "points": 331
+  },
+  "nfet": {
+    "off_current_a": 4.05964151e-12,
+    "on_current_a": 0.000143334658,
+    "points": 331
+  }
+}

@@ -25,6 +25,7 @@ jobs:
 
       - name: Run tests
         run: |
+          bash scripts/test_units.sh
           cd test
           make clean
           make

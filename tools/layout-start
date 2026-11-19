@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+repo=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+tdc_data=${TDC_TOOLS_HOME:-$HOME/.local/share/tdc-tools}
+export PATH="$tdc_data/venv/bin:$PATH"
+cd "$repo"
+python scripts/prepare_analog_layout.py
+# Stops at a useful physical-design checkpoint. It does not claim signoff.
+export PDK_ROOT=${PDK_ROOT:-$tdc_data/pdk}
+tdc_tag=${TDC_RUN_TAG:-layout_start_$(date +%Y%m%d_%H%M%S)}
+librelane --docker-no-tty --dockerized --manual-pdk --pdk gf180mcuD \
+    --pdk-root "$PDK_ROOT" --run-tag "$tdc_tag" \
+    --to OpenROAD.ResizerTimingPostCTS -j "${TDC_JOBS:-4}" src/config_merged.json
+tdc_state=$(python - "$tdc_tag" <<'PY'
+from pathlib import Path
+import sys
+files=list((Path('src/runs')/sys.argv[1]).glob('*-openroad-resizertimingpostcts/state_out.json'))
+print(max(files,key=lambda p:p.stat().st_mtime))
+PY
+)
+mkdir -p "$repo/build/layout"
+ln -sfn "../../${tdc_state%/*}" "$repo/build/layout/latest"
+python scripts/layout_audit.py "$tdc_state"
+./tools/run python3 scripts/check_physical.py "${tdc_state%/*}/tt_um_daiyan_tdc.nl.v"
+echo "Layout checkpoint: ${tdc_state%/*}"
+echo 'Read build/layout_audit/timing.json. Flow completion is not DRC/LVS/timing signoff.'

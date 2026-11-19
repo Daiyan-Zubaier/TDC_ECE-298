@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+repo=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+tdc_data=${TDC_TOOLS_HOME:-$HOME/.local/share/tdc-tools}
+pdk_root=${PDK_ROOT:-$tdc_data/pdk}
+args=(--rm --user "$(id -u):$(id -g)" -e HOME=/tmp -e PDK_ROOT=/pdk -e PDK=gf180mcuD
+      -v "$repo:/work" -v "$pdk_root:/pdk:ro"
+      -v "$repo/tools/spiceinit:/tmp/.spiceinit:ro" -w /work)
+if [[ -n ${DISPLAY:-} && -d /tmp/.X11-unix ]]; then
+    args+=(-e "DISPLAY=$DISPLAY" -v /tmp/.X11-unix:/tmp/.X11-unix)
+fi
+exec docker run "${args[@]}" "${TDC_TOOLS_IMAGE:-tdc-tools:local}" "$@"

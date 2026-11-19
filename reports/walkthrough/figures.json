@@ -1,0 +1,101 @@
+{
+  "architecture": "raw four-bit conversion, synchronous START, one STOP endpoint",
+  "figure_count": 19,
+  "figures": [
+    {
+      "path": "reports/walkthrough/01_top_xschem.png",
+      "sha256": "45c0f241c0ebfea5dfa2b32330f1abb09e29157185d333ed682e7d3e1a7c9aa7",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/03_vcd_xschem.png",
+      "sha256": "3005658c2ee12042b1b15b7a20b089cd4ecac09c3ffb57586ee743c0014b17fa",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/04_demo_xschem.png",
+      "sha256": "d198ac5d9a78c325159650f71a946e4818003dd4bdfd5353387b7a13416d6769",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/02_fine_cells_xschem.png",
+      "sha256": "6b134f2184f701bc6b17a3f4b8d5eda93db7250e4dc22985239e5701cdcabce8",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/05_bias_sweep.png",
+      "sha256": "994563d5c7f9a8bf3151066915e1783b459ef7333eaef9a34476108aab85e7eb",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/06_demo_waveforms.png",
+      "sha256": "5c0052f3f62dc58c1109352c0d53fef356b893ed439b483c1f0630a9e3b8aad9",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/07_cm_resolution.png",
+      "sha256": "fa58302000e9c37c0fdef2081fc19ed93d76586965de6ec76a5436f915e63e4a",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/14_endpoint_snapshots.png",
+      "sha256": "d4119698faea62dac8a96546a9172276053a47541fea2db4148c6b3059f5623c",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/15_range_replay.png",
+      "sha256": "ad395945327e763199630127cc4cf53537ce9157e38daa1174c150835ce711af",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/placement.png",
+      "sha256": "105bcc7b12c24710283fdfde3c7ef7927ad134e3a283bc7b484cc6227971566f",
+      "kind": "Placement/CTS DEF visualization; unrouted"
+    },
+    {
+      "path": "reports/walkthrough/08_demo_waveforms_xschem.png",
+      "sha256": "866066ffc0993da297e8be97f32a4cf02ea278f343ad005bc618375dcc9aec37",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/09_stages_waveforms_xschem.png",
+      "sha256": "7ceb1dbb6d5f0e1616e21a1110079cbfe7b20034823153f1985ff1a1524a635a",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/10_stage_transient.png",
+      "sha256": "5acce2a6bc491f17d7479efd64b550db83ab1b8c950139766b2926cc5e43413a",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/11_inverter_dc_xschem.png",
+      "sha256": "a3820ce1f8811a5670874c3cbe9ff6d8f9f27a2ee5173329652c6076320a6d51",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/12_nfet_dc_xschem.png",
+      "sha256": "68deb2fd675acfeecd821918c8c6a8a27ea2f1367f2370e3330bde9bdba1590f",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    },
+    {
+      "path": "reports/walkthrough/13_dc_sweeps.png",
+      "sha256": "3e19bedc75940ed4b669108c5726beab373fb30ec35f822e69d76784a722871f",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/16_supply_currents.png",
+      "sha256": "45c7aa16564c08c32446a31ed30567fe1539a8474f4b26a78524e9d271cc05c2",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/17_reset_operating_point.png",
+      "sha256": "79bc0e73e5e6a5b2388813a378f6878f7a132bca60d5a09fdd611cf3193bff88",
+      "kind": "Plot of saved transistor/endpoint/host-conversion data; scope in caption"
+    },
+    {
+      "path": "reports/walkthrough/18_sim_setup_xschem.png",
+      "sha256": "940d0ea7028e541190907a35c4de915a14756bc9b6300d3f774561af7bc0012a",
+      "kind": "Actual Xschem schematic/waveform screenshot"
+    }
+  ]
+}
