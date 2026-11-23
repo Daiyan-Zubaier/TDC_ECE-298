@@ -1,7 +1,7 @@
 `default_nettype none
 // therm[0] is the earliest Vernier comparison. Valid codes are 000...111
 // in physical propagation order. All zero means the fast edge never caught up.
-module fine_encoder (
+(* keep_hierarchy = 1 *) module fine_encoder (
     input wire [8:0] therm,
     output reg [3:0] code,
     output wire overflow,

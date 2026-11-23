@@ -1,3 +1,7 @@
+# Historical report snapshot
+
+These original files are preserved from the inspected November 18 revision. They are not new validation of the refactor. Run `make plots` for `reports/current/`; see `docs/legacy.md`.
+
 # Report data index
 
 The current architecture is the raw four-bit converter with clock-aligned START. `make report` copies saved evidence into this directory and records its hashes in [provenance.json](../walkthrough/provenance.json). It does not rerun hardware tests.

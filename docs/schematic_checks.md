@@ -1,5 +1,7 @@
 # What each schematic and test file checks
 
+> Historical/reference document retained from the inspected revision. Use [workflow.md](workflow.md), [components.md](components.md) and [validation.md](validation.md) for the current shared-circuit workflow and evidence. See [legacy.md](legacy.md) for reproduction of these older figures.
+
 The current chip produces a raw `CCCCMMMM` byte: a four-bit interval count and one STOP medium code. Internal fine-demo mode produces `0000FFFF`. Calibration and time conversion belong to the external computer. The component exercises below help inspect individual circuits; the integrated protocol tests check this current interface.
 
 ## Why the VCD bench reported open and undriven nets

@@ -22,7 +22,7 @@ The chip converts a clock-aligned START and asynchronous STOP into one raw byte.
 | `ua[0]` | VCTRL: adjustable supply for two PDK delay cells |
 | `ua[7:1]` | Unused by the core |
 
-These are logical project ports, not board connector pin numbers. The enabled UIO mask is `0x07`. No SEL pin or serial calibration interface remains. The declared analog pin count is one.
+These are logical project ports, not board connector pin numbers. The enabled UIO mask is `0x07`. No SEL pin or serial calibration interface remains. The declared analog pin count is one, on a 1×2 tile allocation.
 
 ## Measurement sequence
 
@@ -62,3 +62,7 @@ The accepted START launches a slow-chain edge and a delayed fast-chain edge. The
 VCTRL supplies switching current; it is not a high-impedance bias. Both Vernier chains and the restoring buffer remain on the core supply. The experiment uses ideal supply sources in prelayout simulation. Confirm GF26c pad/switch/current/voltage limits before hardware operation.
 
 See [architecture.md](architecture.md) for circuitry, [architecture_changes.md](architecture_changes.md) for the design history, and [validation.md](validation.md) for evidence and remaining layout work.
+
+## Reproducing this implementation
+
+See [workflow.md](workflow.md) for authoritative Verilog sources, generated SPICE/Xschem views and all test commands. [components.md](components.md) distinguishes the original teaching drawings from the system circuitry. Current evidence is listed in [validation.md](validation.md); historical plots are retained separately.

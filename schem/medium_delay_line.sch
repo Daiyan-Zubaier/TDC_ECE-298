@@ -223,3 +223,6 @@ C {opin.sym} 3600 10 0 0 {name=p15 lab=D3}
 C {opin.sym} 3900 10 0 0 {name=p16 lab=D2}
 C {opin.sym} 4200 10 0 0 {name=p17 lab=D1}
 C {opin.sym} 4500 10 0 0 {name=p18 lab=D0}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

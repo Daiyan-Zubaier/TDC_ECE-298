@@ -1,0 +1,51 @@
+* GENERATED from authoritative Verilog; make synth. Do not edit.
+.subckt tdc_medium launch capture therm_0 therm_1 therm_2 therm_3 therm_4 therm_5 therm_6 therm_7 therm_8 therm_9 therm_10 therm_11 therm_12 therm_13 therm_14 therm_15 VPWR VGND
+Xbanks_0__medium_a launch taps_0 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_0__medium_b taps_0 taps_1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_0__medium_sample taps_1 capture therm_0 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_10__medium_a taps_19 taps_20 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_10__medium_b taps_20 taps_21 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_10__medium_sample taps_21 capture therm_10 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_11__medium_a taps_21 taps_22 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_11__medium_b taps_22 taps_23 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_11__medium_sample taps_23 capture therm_11 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_12__medium_a taps_23 taps_24 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_12__medium_b taps_24 taps_25 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_12__medium_sample taps_25 capture therm_12 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_13__medium_a taps_25 taps_26 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_13__medium_b taps_26 taps_27 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_13__medium_sample taps_27 capture therm_13 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_14__medium_a taps_27 taps_28 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_14__medium_b taps_28 taps_29 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_14__medium_sample taps_29 capture therm_14 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_15__medium_a taps_29 taps_30 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_15__medium_b taps_30 taps_31 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_15__medium_sample taps_31 capture therm_15 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_1__medium_a taps_1 taps_2 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_1__medium_b taps_2 taps_3 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_1__medium_sample taps_3 capture therm_1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_2__medium_a taps_3 taps_4 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_2__medium_b taps_4 taps_5 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_2__medium_sample taps_5 capture therm_2 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_3__medium_a taps_5 taps_6 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_3__medium_b taps_6 taps_7 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_3__medium_sample taps_7 capture therm_3 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_4__medium_a taps_7 taps_8 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_4__medium_b taps_8 taps_9 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_4__medium_sample taps_9 capture therm_4 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_5__medium_a taps_9 taps_10 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_5__medium_b taps_10 taps_11 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_5__medium_sample taps_11 capture therm_5 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_6__medium_a taps_11 taps_12 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_6__medium_b taps_12 taps_13 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_6__medium_sample taps_13 capture therm_6 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_7__medium_a taps_13 taps_14 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_7__medium_b taps_14 taps_15 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_7__medium_sample taps_15 capture therm_7 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_8__medium_a taps_15 taps_16 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_8__medium_b taps_16 taps_17 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_8__medium_sample taps_17 capture therm_8 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xbanks_9__medium_a taps_17 taps_18 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_9__medium_b taps_18 taps_19 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xbanks_9__medium_sample taps_19 capture therm_9 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+.ends tdc_medium

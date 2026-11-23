@@ -6,10 +6,7 @@ import numpy as np
 from spice_common import ROOT,OUT,SC,CORNERS,models,simulate
 
 def extract_vcd():
-    s=(ROOT/'build/sim/tdc_vcd_test.spice').read_text()
-    s=re.search(r'(?ims)^\.subckt tdc_vcd .*?^\.ends[^\n]*',s)[0]+'\n'
-    p=ROOT/'synth/tdc_vcd.spice'
-    if not p.exists() or p.read_text()!=s:p.write_text(s)
+    raise RuntimeError('Schematic extraction is retired. VCTRL is structural Verilog; use make synth and make characterize-quick.')
 
 def medium(c):
     corner,vdd,temp=c

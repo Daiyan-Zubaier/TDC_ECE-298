@@ -32,3 +32,6 @@ C {gnd.sym} -300 150 0 0 {name=GS3 lab=GND}
 N 120 0 220 0 {lab=Z}
 C {capa.sym} 220 30 0 0 {name=CLOAD value=5f m=1}
 C {gnd.sym} 220 60 0 0 {name=GLOAD lab=GND}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

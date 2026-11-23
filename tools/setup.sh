@@ -2,6 +2,15 @@
 set -euo pipefail
 repo=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 tdc_data=${TDC_TOOLS_HOME:-$HOME/.local/share/tdc-tools}
+tdc_backend=${TDC_BACKEND:-auto}
+if [[ $tdc_backend == auto ]] && ! docker info >/dev/null 2>&1; then tdc_backend=native; fi
+if [[ $tdc_backend == native ]]; then
+    export TDC_BACKEND=native
+    python3 -m venv "$tdc_data/venv"
+    "$tdc_data/venv/bin/pip" install -r "$repo/tools/requirements.txt"
+    echo 'Python environment ready. Set PDK_ROOT and install user-local EDA tools; see docs/environment.md.'
+    exec "$repo/tools/run" python3 scripts/doctor.py
+fi
 command -v docker >/dev/null
 docker info >/dev/null
 mkdir -p "$tdc_data"

@@ -28,3 +28,6 @@ C {opin.sym} 640 0 0 0 {name=p1 lab=Z}
 C {iopin.sym} 120 -160 3 0 {name=p2 lab=VCTRL}
 C {iopin.sym} 480 -160 0 0 {name=p3 lab=VPWR}
 C {iopin.sym} 240 180 1 0 {name=p4 lab=VGND}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

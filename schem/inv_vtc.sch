@@ -65,3 +65,6 @@ C {ipin.sym} -50 0 0 0 {name=p1 lab=vin}
 C {ipin.sym} 40 100 3 0 {name=p2 lab=gnd}
 C {ipin.sym} 40 -100 1 0 {name=p3 lab=vdd}
 C {opin.sym} 90 0 0 0 {name=p4 lab=vout}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

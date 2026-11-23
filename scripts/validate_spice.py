@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Assertions on real ngspice results; no behavioral replacement of devices."""
+
+if __name__ == "__main__":
+    raise SystemExit("Historical workflow retained for provenance. Use make help and docs/workflow.md for the authoritative Verilog workflow.")
+
 import argparse
 import json
 from pathlib import Path

@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Summarize the raw four-bit revision without reusing eight-bit validation claims."""
+
+if __name__ == "__main__":
+    raise SystemExit("Historical workflow retained for provenance. Use make help and docs/workflow.md for the authoritative Verilog workflow.")
+
 from pathlib import Path
 import hashlib
 import json

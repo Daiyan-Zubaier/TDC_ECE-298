@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Create review-only Xschem graph pages; these are not circuit netlists."""
+
+if __name__ == "__main__":
+    raise SystemExit("Historical workflow retained for provenance. Use make help and docs/workflow.md for the authoritative Verilog workflow.")
+
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'build/walkthrough'
 HEADER='v {xschem version=3.4.4 file_version=1.2\n}\nG {}\nK {}\nV {}\nS {}\nE {}\n'

@@ -22,6 +22,9 @@ project:
   source_files:
     - "project.v"
     - "tdc_frontend.v"
+    - "tdc_medium.v"
+    - "tdc_coarse_counter.v"
+    - "therm_encoder.v"
     - "tdc_controller.v"
     - "tdc_decode.v"
     - "tdc_vernier.v"

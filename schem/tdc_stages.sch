@@ -426,3 +426,6 @@ C {lab_pin.sym} 923 605 0 0 {name=NL046 sig_type=std_logic lab=fcode[0:3]}
 C {lab_pin.sym} 923 630 0 0 {name=NL047 sig_type=std_logic lab=f_overflow}
 C {lab_pin.sym} 923 655 0 0 {name=NL048 sig_type=std_logic lab=f_bubble}
 C {lab_pin.sym} -525 515 0 0 {name=LFINEPOWER lab=VDD}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

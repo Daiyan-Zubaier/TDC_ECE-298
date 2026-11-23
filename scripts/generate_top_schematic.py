@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Generate the editable Xschem integration bench around the mapped GF180 core."""
+
+if __name__ == "__main__":
+    raise SystemExit("Historical workflow retained for provenance. Use make help and docs/workflow.md for the authoritative Verilog workflow.")
+
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 header='v {xschem version=3.4.4 file_version=1.2\n}\nG {}\n'

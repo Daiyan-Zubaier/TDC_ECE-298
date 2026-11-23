@@ -10,7 +10,7 @@ set XSCHEM_LIBRARY_PATH [join [list [file join $tdc_root schem] \
     $XSCHEM_SHAREDIR/xschem_library \
     $PDK_ROOT/$PDK/libs.tech/xschem] :]
 set 180MCU_MODELS $PDK_ROOT/$PDK/libs.tech/ngspice
-set XSCHEM_START_WINDOW [file join $tdc_root schem tdc.sch]
+set XSCHEM_START_WINDOW [file join $tdc_root schem testbenches system.sch]
 set netlist_type spice
 set local_netlist_dir 0
 set netlist_dir [file join $tdc_root build sim]
@@ -20,14 +20,8 @@ puts $f ".include \"$PDK_ROOT/$PDK/libs.tech/ngspice/design.ngspice\""
 puts $f ".lib \"$PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice\" typical"
 puts $f ".include \"$PDK_ROOT/$PDK/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice\""
 close $f
-set f [open [file join $netlist_dir digital_models.spice] w]
-foreach name {counter therm_encoder fine_encoder} {
-    puts $f ".include \"$tdc_root/synth/$name.spice\""
-}
-close $f
-
-set f [open [file join $netlist_dir system_models.spice] w]
-foreach name {tdc_frontend tdc_vernier tdc_vcd tt_um_daiyan_tdc} {
-    puts $f ".include \"$tdc_root/synth/$name.spice\""
-}
+# One include closure, shared by every authoritative testbench. No schematic
+# extraction writes into synth/. Power and well connections are explicit pins.
+set f [open [file join $netlist_dir circuit_models.spice] w]
+puts $f ".include \"$tdc_root/synth/tdc_bundle.spice\""
 close $f

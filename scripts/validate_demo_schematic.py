@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Check that the unchanged fine schematic agrees with the new demo topology."""
+
+if __name__ == "__main__":
+    raise SystemExit("Historical workflow retained for provenance. Use make help and docs/workflow.md for the authoritative Verilog workflow.")
+
 from validate_spice import control_free,run,measures,bit,OUT
 import json
 

@@ -35,10 +35,9 @@ module tt_um_daiyan_tdc (
         else if(ui_in[0] && !start_previous) start_launched_raw<=1;
     // Zero before START; count reference periods on falling edges so the
     // count is stable at the STOP endpoint's rising-edge capture.
-    reg [3:0] coarse;
-    always @(negedge clk or negedge arm_n)
-        if(!arm_n) coarse<=0;
-        else if(start_launched_raw) coarse<=coarse+1'b1;
+    wire [3:0] coarse;
+    tdc_coarse_counter coarse_counter (.clk(clk), .arm_n(arm_n),
+        .enable(start_launched_raw), .count(coarse));
     (* keep = 1 *) gf180mcu_fd_sc_mcu7t5v0__buf_4 boundary_start (
 `ifdef USE_POWER_PINS
         .VDD(VPWR), .VSS(VGND), .VNW(VPWR), .VPW(VGND),

@@ -1,116 +1,44 @@
-# Reproducible environment for the raw four-bit TDC
+# Reproducible environment
 
-`tools/setup.sh` installs a user-local Python environment, fetches the PDK and
-Tiny Tapeout tools, and builds Xschem, ngspice, Yosys, Icarus, Verilator, KLayout,
-Magic and Netgen into a container. Docker access is a prerequisite. No global
-PDK paths or shell configuration are changed.
+Run `make doctor` to report the selected executables, Python packages and GF180MCU D PDK location. The tested container provides Yosys 0.33, ngspice 42, Xschem 3.4.4, Icarus 12.0, cocotb 2.1.0, NumPy 1.26.4 and Matplotlib 3.6.3. `synth/manifest.json` records exact synthesis/PDK hashes; each electrical result records simulator information. The Docker image uses Ubuntu packages, so rebuilding the image later is not guaranteed bit-identical; the artifact hashes expose differences.
 
-| Component | Pin / tested version |
-|---|---|
-| Ciel | 2.6.1 |
-| GF180MCU D PDK | `54435919abffb937387ec956209f9cf5fd2dfbee` |
-| Standard cells | `gf180mcu_fd_sc_mcu7t5v0`, 3.3 V nominal |
-| LibreLane | 3.0.14; `ghcr.io/librelane/librelane:3.0.14` |
-| TT support tools | `9d13ff3e3e6202090740110438c6a10c1d62ca0f` |
-| Xschem / ngspice | Ubuntu 24.04 packages; tested 3.4.4 / 42 |
-| Yosys / Icarus | Container packages; tested 0.33 / 12.0 |
-| Cocotb | 2.1.0 |
-| Magic source | `2c6d97b2f21003fa1778d5658eb02b32724399ab` |
-| Netgen source | `d47b7f0ca64360fba13e2034f60134e466dd8f9a` |
-
-PDK/source revisions are fixed; Ubuntu package revisions follow its archive,
-so this is not a fully immutable environment lock. Record container digests at
-tapeout freeze. See the [GF26c custom-GDS action](https://github.com/TinyTapeout/tt-gds-action/blob/ttgf26c/custom_gds/action.yml)
-and [integration settings](https://github.com/TinyTapeout/tt-support-tools/blob/9d13ff3e3e6202090740110438c6a10c1d62ca0f/tech.py).
-
-`tools/run` maps the repository to `/work`, PDK root to `/pdk` read-only, and
-writes as the invoking user. `schem/xschemrc` creates model includes in
-`build/sim`. Use `make xschem` to load this rc file. GUI access uses DISPLAY and
-the X11 socket; all headless validation works without a display.
-
-For normal `xschem` and `ngspice` commands in your host shell, install the
-container launchers from the repository root:
+## Existing Docker workflow
 
 ```sh
-mkdir -p "$HOME/.local/bin"
-ln -s "$PWD/tools/desktop" "$HOME/.local/bin/xschem"
-ln -s "$PWD/tools/desktop" "$HOME/.local/bin/ngspice"
-```
-
-Ensure `~/.local/bin` is on PATH. These commands use the `tdc-tools:local`
-Docker image, preserve the calling directory and file arguments, and load the
-project Xschem configuration by default. For example, run
-`xschem schem/tdc_stages.sch` from the repository root. Keep the repository in
-place because the launchers link to it. On Windows, run these commands in WSL.
-
-Interactive ngspice needs `xterm` inside the container; the Dockerfile installs
-it with its fonts. If an older image opens Xschem but no simulation terminal,
-rebuild with `docker build -t tdc-tools:local -f tools/Dockerfile .` and reopen
-Xschem. In Xschem's **Simulation → Configure simulators and tools** dialog,
-select **Ngspice** for an interactive window; **Ngspice batch** writes output
-files instead.
-
-Run ngspice from `build/sim` for relative includes. The startup file sets only
-worker count. `.options klu` belongs inside a deck; the tested build showed no
-useful endpoint speedup from KLU.
-
-Tests use container Icarus. If switching from a host installation, clear its
-incompatible compiled cache:
-
-```sh
-./tools/run make -C test clean
-./tools/run make -C test MAPPED=yes clean
-```
-
-Cocotb timing surrogates are not foundry timing models: five sensitive cell types
-use representative delays for protocol tests; other mapped cells use foundry
-functional Verilog. SPICE uses actual PDK transistors. Neither test replaces
-parasitic extraction, pad-path analysis or clock loading characterization.
-
-## Generating the illustrated report
-
-The host Python environment includes NumPy, Matplotlib, Pillow and markdown-it-py.
-The root Makefile adds that environment to PATH and supplies PDK_ROOT. Use
-`make report`, not the container wrapper, for report generation. Xschem and
-ngspice still run inside the container.
-
-Once current validation, STOP endpoint sweeps, host replay and placement evidence exist,
-`make walkthrough` runs four small-bench SPICE simulations, loads the resulting
-raw files in real Xschem windows under Xvfb, captures nine screenshots, and builds
-the Markdown/HTML report and review ZIP. It requires no desktop session.
-`make waveform-data` generates only those raw files; `make report` regenerates validation text, current plots, the self-contained HTML and review ZIP from saved evidence without rerunning hardware checks. `scripts/report.py` is the single report entry point. The report
-checks its input assertions and fails if required evidence is missing.
-
-The raw files and deck/raw hashes are in `build/walkthrough`. The generated
-waveform-view `.sch` pages there contain graphs only; they are not replacement
-circuit schematics. Current circuit sources remain in `schem/`. Presentation
-data is copied to `reports/data`; figure classifications and image hashes are in
-`reports/walkthrough/figures.json`. Obsolete bundles, banked screenshots and old replay outputs have been removed. `reports/data/architecture_baseline.json` retains the small comparison record. Active figures and captions describe the four-bit revision. [architecture_changes.md](architecture_changes.md) identifies the stages of development.
-
-The shareable ZIP is a review bundle, not a standalone tool/PDK installation.
-Extract it before viewing Markdown so relative image links resolve. The HTML
-embeds all images and can be opened on its own; its links to supporting files
-resolve within the repository or extracted bundle.
-
-## Rebuilding the current evidence
-
-```sh
+make setup
+make doctor
 make validate
-make demo-sweep
-make endpoint-sweep boundary-sweep replay
-make layout-start
-make test-placed
-make walkthrough
 ```
 
-The calibrated host conversion example is `python3 scripts/decode_raw.py 0x35 --medium-ps 2195`. Its coefficient is supplied externally; no serial calibration data is sent to the chip. The physical snapshot is one STOP endpoint with four coarse bits, not the former pair of eight-bit timestamps.
+`tools/setup.sh` retains the pinned open_pdks revision `54435919abffb937387ec956209f9cf5fd2dfbee`, Tiny Tapeout support revision `9d13ff3e3e6202090740110438c6a10c1d62ca0f`, and LibreLane 3.0.14. Docker must already be usable by the account. Setup does not run sudo on the host. It builds `tdc-tools:local`, installs Python into a user venv, and obtains the PDK through Ciel. The layout flow remains separately available with `make layout-start` after the supply island is understood.
 
-`make report` requires the saved layout/check results, PVT/endpoint/replay data and presentation raw files/screenshots. Run the sequence above to create them on a fresh checkout. Documentation/report code changes do not require rerunning RTL or layout when hardware sources and evidence are unchanged.
+`TDC_BACKEND=auto` uses the existing project Docker image when accessible, otherwise native tools. `TDC_BACKEND=docker` and `TDC_BACKEND=native` explicitly select a backend. The container uses internal `/work` and `/pdk` mounts; these are launcher mappings, not hardcoded host installation paths.
 
-## Repository contents and generated outputs
+## Linux school VM without sudo or Docker
 
-`src/`, `schem/`, `test/`, `scripts/` and `tools/` contain the current implementation and its supported flow. `tools/setup.sh` plus `tools/run` replace the old template development container; the unsupported FPGA workflow has been removed. `scripts/spice_common.py` supplies shared ngspice helpers, and `scripts/report.py` is the report entry point.
+```sh
+export TDC_BACKEND=native
+export TDC_TOOLS_HOME="$HOME/.local/share/tdc-tools"
+export PDK_ROOT="$HOME/pdks"             # contains gf180mcuD/
+make setup                              # user venv and Python packages only
+export PATH="$HOME/.local/bin:$PATH"
+make doctor
+make test
+make sim-components NETLISTS=prebuilt
+```
 
-`build/`, `src/runs/`, test simulator caches and generated local configurations are ignored build outputs. Keep `build/layout/latest` and its complete referenced run together: the state file references artifacts from earlier steps in that run. The current run and its three corner audits are retained; superseded runs, scratch simulations, bytecode caches and calibration/arithmetic experiments have been removed.
+Use already installed lab EDA tools when available. Explicit overrides are `YOSYS=/path/to/yosys`, `NGSPICE=/path/to/ngspice`, `XSCHEM=/path/to/xschem`, and `IVERILOG=/path/to/iverilog`; Icarus and vvp should share their installation bin directory for cocotb (`ICARUS_BIN_DIR`). The unit runner also accepts `VVP`. Python can be selected with `PYTHON`. `PDK_ROOT` is detected from the environment, the user tool-data directory, `/usr/share/pdk`, or `/opt/pdk`; it must contain the D variant and matching transistor/standard-cell libraries.
 
-`synth/` contains current mapped views used by the transistor benches. `layout/tdc_vcd/` contains the active analog reservation. `reports/` contains the current review artifacts and a compact architecture-comparison baseline. Component counter/encoder RTL and their schematics remain because stage tests and report waveforms use them.
+[YosysHQ OSS CAD Suite](https://github.com/YosysHQ/oss-cad-suite-build) provides user-extractable Linux builds including Yosys and Icarus. Extract a selected release under your home directory and source its environment file; record the release used. Install ngspice/Xschem in a user prefix if the VM lacks them: their normal source configure flows accept `--prefix="$HOME/.local"`. Building requires existing compiler and development headers; if those are unavailable, use lab modules or administrator-provided binaries rather than attempting privileged installation. The [ngspice Linux instructions](https://ngspice.sourceforge.io/ngspice-tutorial.html) describe source installation. For Xschem, consult its bundled INSTALL documentation for the selected release and Tcl/Tk/X11 requirements.
+
+The PDK is not bundled with the repository. A school-provided `gf180mcuD` installation is sufficient. To install locally, install the pinned `ciel==2.6.1` in a user venv and use the `ciel enable --pdk gf180mcu --pdk-root "$PDK_ROOT" <revision>` command shown in `tools/setup.sh`. This requires disk space and network access, but not sudo.
+
+`NETLISTS=prebuilt` checks source and generated-file hashes before skipping Yosys. Simulation additionally checks the installed standard-cell Liberty, SPICE and Verilog against the manifest; a different PDK requires resynthesis. It still needs the real PDK and ngspice for transistor simulation, and Xschem for `make netlist`/GUI validation. No inaccurate model is silently substituted. To run electrical sweeps without Xschem, `make characterize-quick NETLISTS=prebuilt` directly builds equivalent decks from `scripts/benches.py`; Python plotting needs no EDA tools after data exist.
+
+## Python and GUI
+
+`tools/requirements.txt` pins the native Python dependencies (Matplotlib 3.9.4 has Python 3.12 wheels; the container uses its distribution Matplotlib 3.6.3). Use Python 3.10–3.12 for those pins; Python 3.12 was used in the container. A separate native Python 3.12 venv was installed and tested with these pins; native Icarus protocol tests also passed. Native Yosys/ngspice/Xschem were unavailable on the development host, so the complete electrical flow was tested in Docker. The project does not install into system Python. Tcl/Tk and X11 are required for the GUI; headless netlisting uses `xschem -n -q -x` and does not require a display. GUI commands forward an existing DISPLAY/X11 socket in container mode.
+
+Use `make xschem BENCH=fine` from this checkout, especially when working in a Git worktree. Old global symlinks to `tools/desktop` in another checkout can launch the wrong branch. `tools/run` derives its project root from its own location. Avoid concurrent synthesis or netlisting writers in one checkout; independent simulations use distinct per-case output directories.
+
+`make clean` deliberately keeps all physical/layout runs and historical evidence. Missing executables/models produce errors with the relevant configuration variable; no automatic package installs occur during testing.

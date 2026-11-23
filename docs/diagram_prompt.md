@@ -1,5 +1,7 @@
 # Diagram brief for the current raw four-bit TDC
 
+> Historical/reference document retained from the inspected revision. Use [workflow.md](workflow.md), [components.md](components.md) and [validation.md](validation.md) for the current shared-circuit workflow and evidence. See [legacy.md](legacy.md) for reproduction of these older figures.
+
 Use this brief for engineering presentations of the implementation as of November 18, 2026. Prefer editable SVG or Mermaid for diagrams. Use actual data and standard plotting tools for measured charts. Label conceptual timing sketches as illustrations. [architecture_changes.md](architecture_changes.md) contains the historical comparison.
 
 ## Overall architecture

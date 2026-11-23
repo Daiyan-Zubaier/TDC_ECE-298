@@ -1,5 +1,7 @@
 # Raw four-bit TDC: clock-aligned START
 
+Verilog is the authoritative implementation. See [workflow.md](workflow.md) and [components.md](components.md) for the shared generated circuits. The architecture below is preserved; numerical placement history at the end predates this refactor.
+
 This revision targets a **1×2 GF180 analog tile**, a 50 MHz reference, and a **four-bit interval counter**. It removes the arithmetic engine, calibration registers/serial interface, byte-selection mux, START timestamp endpoint, and coarse timestamp subtraction. The [architecture comparison](architecture_changes.md) records the original proposal and immediate predecessor; the [compact baseline](../reports/data/architecture_baseline.json) preserves the before-change metrics.
 
 ## External conversion, MODE=0
@@ -29,7 +31,7 @@ The controller retains bubble/saturation detection, 16 clocks of settling and 16
 
 START launches a held edge through a fixed drive buffer. This edge drives both the Vernier slow chain and the voltage-controlled delay generator. The delayed copy drives the Vernier fast chain and a fixed completion buffer. External STOP is ignored.
 
-`schem/tdc_vcd.sch` now uses **only existing PDK cells**: two `dlya_1` cells powered by `ua[0]` (VCTRL), followed by a `buf_4` powered by the normal core supply. The restoring buffer converts the reduced-supply output to the core logic voltage. The comparators, Vernier chains and digital interface remain on the normal supply. This replaces the earlier five-transistor current-starved proposal.
+`src/tdc_vcd.v` uses **only existing PDK cells**: two `dlya_1` cells powered by `ua[0]` (VCTRL), followed by a `buf_4` powered by the normal core supply. The restoring buffer converts the reduced-supply output to the core logic voltage. The comparators, Vernier chains and digital interface remain on the normal supply. This replaces the earlier five-transistor current-starved proposal.
 
 VCTRL is a **supply input**, not a high-impedance bias. It must provide switching current to two cells. Their VDD and VNW connect to VCTRL; their VSS and VPW connect to common ground. Keep this small supply island separate from the core rail and wells during layout. Hold the control voltage stable through each shot. The simulations use an ideal adjustable source; package/pad/switch resistance and available pin current remain to be verified.
 
@@ -61,4 +63,4 @@ For the complete readout sequence, see [the operating guide](info.md).
 
 The exact GF26c allocation and pad electrical limits remain unverified. Internal simulations use a 3.3 V nominal core, with FF 3.6 V/−40 °C and SS 3.0 V/125 °C corners. These simulation conditions are not a declaration of permitted external pin voltages. In lab planning, keep VCTRL within the powered core rails and verify the shuttle-specific limits before connecting hardware.
 
-The current placement has 1,336 instances and 19,809.2 µm² instance area, with 18.35% reported utilization. Synthesis has 396 mapped leaf instances. See [validation.md](validation.md) for the measurement definitions, source records and remaining electrical violations.
+The historical pre-refactor placement had 1,336 instances and 19,809.2 µm² instance area. A new placement/CTS and three-corner constraint audit were run for the refactor; see [layout.md](layout.md) for the current 1,378-instance checkpoint and unresolved slew/fanout violations. Neither checkpoint establishes extracted analog accuracy or physical signoff.

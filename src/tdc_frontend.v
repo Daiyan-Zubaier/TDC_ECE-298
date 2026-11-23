@@ -31,16 +31,11 @@ module tdc_frontend (
         (* keep = 1 *) gf180mcu_fd_sc_mcu7t5v0__dffq_1 sample
             (`TDC_PG .D(coarse[c]), .CLK(captured), .Q(coarse_sample[c]));
     end
-    wire [31:0] taps;
-    for (b = 0; b < 16; b = b + 1) begin: banks
-        (* keep = 1 *) gf180mcu_fd_sc_mcu7t5v0__dlyc_1 medium_a
-            (`TDC_PG .I(b==0 ? launched : taps[2*b-1]), .Z(taps[2*b]));
-        (* keep = 1 *) gf180mcu_fd_sc_mcu7t5v0__dlyc_1 medium_b
-            (`TDC_PG .I(taps[2*b]), .Z(taps[2*b+1]));
-        (* keep = 1 *) gf180mcu_fd_sc_mcu7t5v0__dffq_1 medium_sample
-            (`TDC_PG .D(taps[2*b+1]), .CLK(captured), .Q(medium_taps[b]));
-
-    end
+    (* keep_hierarchy = 1 *) tdc_medium \medium (
+`ifdef USE_POWER_PINS
+        .VPWR(VPWR), .VGND(VGND),
+`endif
+        .launch(launched), .capture(captured), .therm(medium_taps));
 endmodule
 `undef TDC_PG
 `default_nettype wire

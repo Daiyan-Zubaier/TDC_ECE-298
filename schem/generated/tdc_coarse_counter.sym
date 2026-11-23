@@ -1,0 +1,38 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @pinlist tdc_coarse_counter"
+template="name=X1"}
+V {}
+S {}
+E {}
+B 4 -160 -40 160 120 {fill=false}
+T {tdc_coarse_counter} -150 -32 0 0 0.22 0.22 {}
+T {@name} -150 -62 0 0 0.2 0.2 {}
+L 4 -180 0 -160 0 {}
+B 5 -182.5 -2.5 -177.5 2.5 {name=clk dir=in}
+T {clk} -155 -5 0 0 0.16 0.16 {}
+L 4 -180 24 -160 24 {}
+B 5 -182.5 21.5 -177.5 26.5 {name=arm_n dir=in}
+T {arm_n} -155 19 0 0 0.16 0.16 {}
+L 4 -180 48 -160 48 {}
+B 5 -182.5 45.5 -177.5 50.5 {name=enable dir=in}
+T {enable} -155 43 0 0 0.16 0.16 {}
+L 4 180 0 160 0 {}
+B 5 177.5 -2.5 182.5 2.5 {name=count_0 dir=out}
+T {count_0} 155 -5 0 1 0.16 0.16 {}
+L 4 180 24 160 24 {}
+B 5 177.5 21.5 182.5 26.5 {name=count_1 dir=out}
+T {count_1} 155 19 0 1 0.16 0.16 {}
+L 4 180 48 160 48 {}
+B 5 177.5 45.5 182.5 50.5 {name=count_2 dir=out}
+T {count_2} 155 43 0 1 0.16 0.16 {}
+L 4 180 72 160 72 {}
+B 5 177.5 69.5 182.5 74.5 {name=count_3 dir=out}
+T {count_3} 155 67 0 1 0.16 0.16 {}
+L 4 -180 72 -160 72 {}
+B 5 -182.5 69.5 -177.5 74.5 {name=VPWR dir=inout}
+T {VPWR} -155 67 0 0 0.16 0.16 {}
+L 4 -180 96 -160 96 {}
+B 5 -182.5 93.5 -177.5 98.5 {name=VGND dir=inout}
+T {VGND} -155 91 0 0 0.16 0.16 {}

@@ -1,0 +1,8 @@
+# Tested versions, installed only inside a virtual environment.
+numpy==1.26.4
+matplotlib==3.9.4
+PyYAML==6.0.2
+cocotb==2.1.0
+pytest==8.4.2
+markdown-it-py==3.0.0
+Pillow==11.0.0

@@ -44,7 +44,7 @@ library(tdc_vcd_reservation) {
 ''')
 (out/'README.md').write_text('''# Analog layout reservation
 
-These LEF/Liberty files reserve 40 × 40 µm for the three-cell supply-controlled delay in `schem/tdc_vcd.sch`. They contain no completed island geometry or characterized timing arcs. There is deliberately no GDS. The placement checkpoint is a starting point for custom layout, not a tapeout artifact. Replace these abstracts with an extracted, DRC/LVS-clean macro after layout; characterize its loaded delay and leakage again.
+These LEF/Liberty files reserve 40 × 40 µm for the three-cell supply-controlled delay in `src/tdc_vcd.v`. They contain no completed island geometry or characterized timing arcs. There is deliberately no GDS. The placement checkpoint is a starting point for custom layout, not a tapeout artifact. Replace these abstracts with an extracted, DRC/LVS-clean macro after layout; characterize its loaded delay and leakage again.
 
 The current parent is the raw four-bit converter with one STOP endpoint and one standalone Vernier chain. VCTRL is UA0, a supply connection for the two delay cells; the restoring buffer uses core power. The raw output interface does not change this island's I/VCTRL/Z/power connections.
 
@@ -63,7 +63,7 @@ config.update({
  'DIE_AREA':'0 0 346.64 325.36',
  'FP_DEF_TEMPLATE':'dir::../tt/tech/gf180mcuD/def/analog/tt_analog_1x2.def',
  'VDD_PIN':'VPWR','GND_PIN':'VGND','RT_MAX_LAYER':'Metal4',
- 'EXTRA_VERILOG_MODELS':['dir::tdc_vcd.v'],
+ 'EXTRA_VERILOG_MODELS':['dir::../synth/tdc_vcd_blackbox.v'],
  'EXTRA_LEFS':['dir::../layout/tdc_vcd/tdc_vcd.lef'],
  'EXTRA_LIBS':['dir::../layout/tdc_vcd/tdc_vcd.lib'],
  'MACRO_PLACEMENT_CFG':'dir::../layout/tdc_vcd/placement.cfg',

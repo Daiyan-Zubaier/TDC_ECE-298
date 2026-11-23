@@ -1,3 +1,7 @@
+# Historical report snapshot
+
+These original files are preserved from the inspected November 18 revision. They are not new validation of the refactor. Run `make plots` for `reports/current/`; see `docs/legacy.md`.
+
 # Current TDC reports
 
 These active artifacts describe the raw four-bit converter with clock-aligned START, one STOP endpoint and external calibration.

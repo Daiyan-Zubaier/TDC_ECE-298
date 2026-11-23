@@ -1,5 +1,7 @@
 # Waveforms, data sources and reproduction
 
+> Historical/reference document retained from the inspected revision. Use [workflow.md](workflow.md), [components.md](components.md) and [validation.md](validation.md) for the current shared-circuit workflow and evidence. See [legacy.md](legacy.md) for reproduction of these older figures.
+
 This supplement applies to the raw four-bit converter. Start with [simulation_walkthrough.md](simulation_walkthrough.md) for the system explanation and [validation.md](validation.md) for the test summary.
 
 For the purpose of each schematic, symbol and digital test, including the VCD electrical-check messages, see [schematic_checks.md](schematic_checks.md).

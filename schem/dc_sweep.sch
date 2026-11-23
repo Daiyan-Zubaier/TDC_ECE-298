@@ -43,3 +43,6 @@ C {code_shown.sym} 300 0 0 0 {name=s1 only_toplevel=false value=".include pdk_mo
 "}
 C {lab_pin.sym} -70 0 0 0 {name=p1 sig_type=std_logic lab=Vgs}
 C {lab_pin.sym} 170 -50 2 0 {name=p2 sig_type=std_logic lab=Vds}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

@@ -32,3 +32,6 @@ C {code_shown.sym} 270 -40 0 0 {name=s1 only_toplevel=false value=".include pdk_
 .save all
 "}
 C {inv_vtc.sym} 20 60 0 0 {name=x1}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

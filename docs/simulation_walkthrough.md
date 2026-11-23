@@ -1,5 +1,7 @@
 # Reading the raw four-bit TDC and its simulations
 
+> Historical/reference document retained from the inspected revision. Use [workflow.md](workflow.md), [components.md](components.md) and [validation.md](validation.md) for the current shared-circuit workflow and evidence. See [legacy.md](legacy.md) for reproduction of these older figures.
+
 This guide describes the current **clock-aligned START, single STOP endpoint** revision. The output is `CCCCMMMM`, or `0000FFFF` for the internal fine demonstration. Calibration and time reconstruction run on an external computer. The [architecture comparison](architecture_changes.md) explains how this differs from the original three-stage proposal and the immediate eight-bit predecessor.
 
 Use the [self-contained HTML](../reports/walkthrough/walkthrough.html) for presentation, or the [review ZIP](../reports/tdc_simulation_report.zip) to share the Markdown, figures and supporting data. [validation.md](validation.md) records the current checks and limitations. The [architecture comparison](architecture_changes.md) preserves the relevant historical context; obsolete reports and figures have been removed.

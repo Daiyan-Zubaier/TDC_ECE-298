@@ -1,3 +1,7 @@
+# Icarus override for native tools (cocotb expects iverilog and vvp together).
+ifdef IVERILOG
+ICARUS_BIN_DIR := $(dir $(IVERILOG))
+endif
 # Makefile
 # See https://docs.cocotb.org/en/stable/quickstart.html for more info
 
@@ -6,7 +10,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(CURDIR)/../src
-PROJECT_SOURCES = project.v tdc_controller.v tdc_decode.v tdc_frontend.v tdc_vernier.v fine_encoder.v
+PROJECT_SOURCES = project.v tdc_controller.v tdc_decode.v tdc_frontend.v tdc_medium.v tdc_coarse_counter.v tdc_vernier.v therm_encoder.v fine_encoder.v
 
 ifneq ($(GATES),yes)
 
@@ -40,8 +44,9 @@ VERILOG_SOURCES += $(CURDIR)/gate_level_netlist.v
 endif
 
 ifeq ($(MAPPED),yes)
+COMPILE_ARGS += -DGL_TEST -DUSE_POWER_PINS
 SIM_BUILD = sim_build/mapped
-VERILOG_SOURCES = $(CURDIR)/../synth/tt_um_daiyan_tdc_syn.v
+VERILOG_SOURCES = $(CURDIR)/../build/tests/mapped_protocol.v
 VERILOG_SOURCES += $(PDK_ROOT)/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/primitives.v
 VERILOG_SOURCES += $(PDK_ROOT)/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/gf180mcu_fd_sc_mcu7t5v0.v
 VERILOG_SOURCES += $(CURDIR)/gf180_timing_models.v

@@ -23,3 +23,8 @@ tt
 # Local Xschem/editor backups
 schem/*.before_*
 schem/*~
+
+# Reproducible current workflow outputs; retained historical reports stay tracked.
+reports/current/
+.env
+.venv/

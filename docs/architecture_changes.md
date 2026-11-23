@@ -1,5 +1,7 @@
 # Original architecture versus the raw four-bit converter
 
+> Historical/reference document retained from the inspected revision. Use [workflow.md](workflow.md), [components.md](components.md) and [validation.md](validation.md) for the current shared-circuit workflow and evidence. See [legacy.md](legacy.md) for reproduction of these older figures.
+
 Updated November 18, 2026. The current design prioritizes conversion circuitry and layout space. It accepts a **clock-aligned START**, captures one asynchronous STOP, and exposes **`CCCCMMMM`** directly. The external computer performs calibration and time reconstruction. A separate internal Vernier demo uses the same low nibble as **`0000FFFF`**.
 
 ## Which original design is being compared?

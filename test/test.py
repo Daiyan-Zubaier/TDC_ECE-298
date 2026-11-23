@@ -126,3 +126,34 @@ async def test_project(dut):
     await ClockCycles(dut.clk,22)
     word,flags=await measure(dut,125.8)
     assert not flags&4 and abs(decode(word)-125800)<=2500
+
+
+@cocotb.test()
+async def test_start_sampling(dut):
+    """Functional evidence of synchronous START; does not model metastability."""
+    cocotb.start_soon(Clock(dut.clk,20,unit="ns").start())
+    dut.ena.value=1;dut.ui_in.value=0;dut.uio_in.value=0;dut.rst_n.value=0
+    dut.demo_enabled.value=1
+    await ClockCycles(dut.clk,4)
+    dut.rst_n.value=1
+    await ClockCycles(dut.clk,24)
+    # A pulse entirely between reference rising edges is lost.
+    await FallingEdge(dut.clk)
+    dut.ui_in.value=1
+    await Timer(2,unit='ns');dut.ui_in.value=0
+    await ClockCycles(dut.clk,5)
+    await Timer(1,unit='ns')
+    assert int(dut.uio_out.value)==0
+    words=[]
+    for after_falling in (1,4,8):
+        dut.ui_in.value=0
+        await ClockCycles(dut.clk,24)
+        await FallingEdge(dut.clk)
+        await Timer(after_falling,unit='ns');dut.ui_in.value=1
+        await RisingEdge(dut.clk)
+        # STOP measured from the sampled clock edge. Physical START edge moved.
+        await Timer(47.4,unit='ns');dut.ui_in.value=3
+        await status(dut,3,1)
+        assert not int(dut.uio_out.value)&4
+        words.append(int(dut.uo_out.value))
+    assert len(set(words))==1,words
