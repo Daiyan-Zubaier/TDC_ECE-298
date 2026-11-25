@@ -1,0 +1,73 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO tdc_vcd
+  CLASS BLOCK ;
+  FOREIGN tdc_vcd ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 40.000 BY 40.000 ;
+  PIN I
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 10.000 1.000 11.000 ;
+      LAYER Metal2 ;
+        RECT 1.000 10.300 1.300 10.700 ;
+    END
+  END I
+  PIN VCTRL
+    DIRECTION INOUT ;
+    USE ANALOG ;
+    ANTENNADIFFAREA 2.690800 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 28.000 4.940 29.000 ;
+      LAYER Metal2 ;
+        RECT 3.940 27.700 4.940 28.000 ;
+    END
+  END VCTRL
+  PIN Z
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 2.365600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 39.000 10.000 40.000 11.000 ;
+      LAYER Metal2 ;
+        RECT 38.700 10.300 39.000 10.700 ;
+    END
+  END Z
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal3 ;
+        RECT 2.000 38.000 38.000 39.000 ;
+    END
+  END VPWR
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal3 ;
+        RECT 2.000 1.000 38.000 2.000 ;
+    END
+  END VGND
+  OBS
+      LAYER Nwell ;
+        RECT 3.450 4.570 30.390 9.350 ;
+      LAYER Metal1 ;
+        RECT 3.880 4.700 29.960 9.220 ;
+      LAYER Metal2 ;
+        RECT 1.000 29.300 39.000 39.000 ;
+        RECT 5.240 27.700 39.000 29.300 ;
+        RECT 1.000 11.300 39.000 27.700 ;
+        RECT 1.300 9.700 38.700 11.300 ;
+        RECT 1.000 1.000 39.000 9.700 ;
+  END
+END tdc_vcd
+END LIBRARY
+

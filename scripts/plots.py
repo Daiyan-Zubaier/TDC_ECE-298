@@ -11,6 +11,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from project import ROOT, manifest, digest
+from calibration_report import generate as calibration_figures
+from simulate import VERIFICATION_SOURCES
 
 OUT = ROOT / "reports/current"
 DATA = OUT / "data"
@@ -53,9 +55,12 @@ def main():
     m = manifest()
     results = []
     stale = []
-    for p in sorted((ROOT / "build/simulations").glob("*/result.json")):
+    for p in sorted((ROOT / "build/simulations").glob(" */result.json")):
         r = json.loads(p.read_text())
-        if r["circuits"] != m["artifacts"]:
+        if (
+            r["circuits"] != m["artifacts"]
+            or r.get("verification_sources") != VERIFICATION_SOURCES
+        ):
             stale.append(r["name"])
             continue
         if (
@@ -68,12 +73,28 @@ def main():
         raise SystemExit(
             "No current transistor results. Run make sim-components / sim-system / characterize-quick first."
         )
+    electrical_environment = {
+        k: results[0][k] for k in ("pdk_models", "simulator_sha256")
+    }
+    assert all(
+        {k: r[k] for k in electrical_environment} == electrical_environment
+        for r in results
+    ), "Mixed PDK-model or simulator versions; do not combine them into one characterization"
     (DATA / "measurements.json").write_text(json.dumps(results, indent=2) + "\n")
     defaults = {
         r["name"]: r
         for r in results
         if r["name"]
-        in ("coarse_counter", "medium", "fine", "vcd", "demo", "system", "system_fine")
+        in (
+            "coarse_counter",
+            "medium",
+            "fine",
+            "vcd",
+            "demo",
+            "system",
+            "system_fine",
+            "system_sequence",
+        )
     }
     for name, r in defaults.items():
         d = traces(r)
@@ -106,6 +127,38 @@ def main():
             axs[1].set(ylabel="Snapshot voltage + 4 × index (V)", xlim=(4, 25))
             for ax in axs:
                 ax.set_xlabel("Time (ns)")
+        elif name == "system_sequence":
+            fig, axs = plt.subplots(4, 1, figsize=(11, 10), layout="constrained")
+            time_us = t / 1000
+            for i, (n, label) in enumerate(
+                [("ui_in_0", "START"), ("ui_in_1", "STOP"), ("ui_in_6", "MODE")]
+            ):
+                axs[0].plot(time_us, d[f"v({n})"] + 4 * i, label=label)
+            for i, label in enumerate(("DONE", "BUSY", "ERROR")):
+                axs[1].plot(time_us, d[f"v(uio_out_{i})"] + 4 * i, label=label)
+            word = sum(
+                (d[f"v(uo_out_{i})"] > r["vdd"] / 2).astype(int) << i for i in range(8)
+            )
+            axs[2].plot(time_us, word, drawstyle="steps-post")
+            for i, shot in enumerate(r["shots"]):
+                axs[2].annotate(
+                    f'0x{shot["raw"]:02X}' + (" ERROR" if shot["flags"] & 4 else ""),
+                    ((1500 + 1800 * i) / 1000, shot["raw"]),
+                    xytext=(0, 12),
+                    textcoords="offset points",
+                    ha="center",
+                    fontsize=8,
+                )
+            axs[3].plot(time_us, d["v(ua_0)"])
+            for ax in axs[:2]:
+                ax.set_ylabel("Voltage + 4 × row (V)")
+                ax.legend(ncol=3, loc="upper left")
+            axs[2].set(ylabel="Raw byte (decimal)", ylim=(-10, 160))
+            axs[2].set_title("Thresholded output bits; result is meaningful after DONE")
+            axs[3].set_ylabel("VCTRL (V)")
+            for ax in axs:
+                ax.set_xlabel("Time (µs)")
+                ax.grid(alpha=0.15)
         elif name in ("system", "system_fine"):
             fig, axs = plt.subplots(3, 1, figsize=(11, 8), layout="constrained")
             for n in ("clk", "ui_in_0", "ui_in_1"):
@@ -140,7 +193,15 @@ def main():
             axs[0].legend()
             axs[1].set(ylabel="Raw 4-bit count", xlabel="Time (ns)")
             axs[0].set(ylabel="Voltage (V)", xlabel="Time (ns)")
-        fig.suptitle(f"{name}: transistor-level prelayout · TT · 3.3 V · 25 °C")
+        title = (
+            f"{name}: transistor-level prelayout · TT · 3.3 V · 25 °C"
+            f' · max step {r["max_step_ns"] * 1000:g} ps'
+        )
+        if name == "system_sequence":
+            title += (
+                "\nProtocol sequence; fine codes are not precision characterization"
+            )
+        fig.suptitle(title)
         save(fig, name + "_transient", r)
     # Stage edge times and differential propagation, not inferred resolution.
     for kind, n in [("fine", 9), ("medium", 32)]:
@@ -172,6 +233,7 @@ def main():
             f"{kind}: transistor-level prelayout · TT / 3.3 V / 25 °C · original terminal loading"
         )
         save(fig, kind + "_propagation", r)
+    all_bins = {}
     for kind in ("fine", "medium"):
         rs = [
             r
@@ -252,6 +314,7 @@ def main():
         fig.suptitle("Transistor-level prelayout · no fitted or interpolated samples")
         save(fig, kind + "_transfer", rows)
         table(kind + "_transfer", rows)
+        all_bins[kind] = bins
         (DATA / (kind + "_bin_brackets.json")).write_text(
             json.dumps(bins, indent=2) + "\n"
         )
@@ -318,7 +381,13 @@ def main():
             )
             axs[1].set(xlabel="Boundary", ylabel="INL (interior mean LSB)")
             fig.suptitle(
-                f"{kind} {corner}: bracket estimates · transistor data · clipped end bins excluded"
+                f"{kind} {corner}: "
+                + next(
+                    f'{r["vdd"]} V / {r["temperature_c"]} °C'
+                    for r in rs
+                    if r["corner"] == corner
+                )
+                + "\nTransistor prelayout · bracket estimates · clipped end bins excluded"
             )
             save(
                 fig,
@@ -511,6 +580,51 @@ def main():
             "Independent process / supply / temperature points · transistor-level prelayout"
         )
         save(fig, "independent_pvt", pvt)
+    system_fine_rows = []
+    for r in results:
+        if r["metadata"].get("kind") != "system":
+            continue
+        if r["max_step_ns"] > 0.025:
+            # Mixed-mode protocol traces retain their actual codes, but the
+            # 100 ps grid is too coarse for fine transfer characterization.
+            continue
+        sequence = r["metadata"].get("sequence", [r["metadata"]] * len(r["shots"]))
+        for i, (condition, output) in enumerate(zip(sequence, r["shots"])):
+            if condition["mode"] and "snapshot_code" in output:
+                system_fine_rows.append(
+                    dict(
+                        case=f'{r["name"]}:{i}',
+                        vctrl=condition["vctrl"],
+                        captured_code=output["snapshot_code"],
+                        raw_byte=output["raw"],
+                        flags=output["flags"],
+                    )
+                )
+    if system_fine_rows:
+        fig, axs = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
+        for error, marker, label in [(False, "o", "Accepted"), (True, "x", "ERROR")]:
+            group = [r for r in system_fine_rows if bool(r["flags"] & 4) == error]
+            axs[0].scatter(
+                [r["vctrl"] for r in group],
+                [r["captured_code"] for r in group],
+                marker=marker,
+                label=label,
+            )
+        valid = [r for r in system_fine_rows if r["flags"] == 1]
+        axs[1].scatter([r["vctrl"] for r in valid], [r["raw_byte"] for r in valid])
+        axs[0].set_ylabel("Code from nine captured comparisons")
+        axs[1].set_ylabel("Accepted raw 0000FFFF byte")
+        axs[0].legend()
+        for ax in axs:
+            ax.set_xlabel("VCTRL supply (V)")
+            ax.grid(alpha=0.2)
+        fig.suptitle(
+            "Full-system transistor prelayout · TT / 3.3 V / 25 °C · 25 ps max step\n"
+            "ERROR retains the previous byte; all bytes/statuses are preserved in the data table"
+        )
+        save(fig, "system_fine_vctrl", system_fine_rows)
+        table("system_fine_vctrl", system_fine_rows)
+    calibration_figures(results, all_bins, save, table)
     status = {}
     for name in ("rtl", "mapped", "placed"):
         p = ROOT / f"test/results_{name}.xml"
@@ -532,6 +646,7 @@ def main():
         "transistor_names": [r["name"] for r in results],
         "stale_results_excluded": stale,
         "source_manifest": m["sources"],
+        "electrical_environment": electrical_environment,
         "figures": figures,
         "physical": "NOT VALIDATED: no current routed/extracted/DRC/LVS evidence",
     }
@@ -541,7 +656,7 @@ def main():
         "",
         f'{len(results)} current transistor simulations. RTL: {status["rtl"]}; mapped functional: {status["mapped"]}.',
         "",
-        "All electrical plots are prelayout GF180 transistor results unless labeled HOST REPLAY. Digital protocol tests use an explicit voltage-delay surrogate. Current placement/CTS is preliminary; there is no routed/extracted/DRC/LVS signoff.",
+        "Plots labeled HOST REPLAY or HOST CALCULATION are calculations on saved electrical samples. Other electrical plots are prelayout GF180 transistor results. Digital protocol tests use an explicit voltage-delay surrogate. Current placement/CTS is preliminary; there is no routed/extracted/DRC/LVS signoff.",
         "",
         "Numerical measurements and plotted waveform arrays are in `data/`; complete decks/logs/raw files remain in `build/simulations/`. Bin markers summarize measured bounds; quick grids may be insufficient for DNL/INL.",
         "",

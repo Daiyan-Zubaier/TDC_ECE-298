@@ -1,0 +1,2 @@
+# Pure-Python dependency of the pinned GF180 KLayout DRC runner.
+docopt==0.6.2

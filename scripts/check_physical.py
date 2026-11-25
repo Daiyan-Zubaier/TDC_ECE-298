@@ -29,12 +29,18 @@ def edges(cells):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("netlist", type=Path)
+    ap.add_argument("--out", type=Path, default=OUT)
     args = ap.parse_args()
-    OUT.mkdir(parents=True, exist_ok=True)
+    global_out = args.out.resolve()
+    global_out.mkdir(parents=True, exist_ok=True)
+    # Keep the historical default while allowing independent routed evidence.
+    out = global_out
     lib = pdk_root() / f"gf180mcuD/libs.ref/{SC}/lib/{SC}__tt_025C_3v30.lib"
     # Paths are passed inside a Yosys script (not interpolated into shell code).
-    commands = f'read_liberty -lib "{lib}"\nread_liberty -lib "{ROOT}/layout/tdc_vcd/tdc_vcd.lib"\nread_verilog "{args.netlist.resolve()}"\nhierarchy -top tt_um_daiyan_tdc\nwrite_json "{OUT}/physical.json"\n'
-    ys = OUT / "physical.ys"
+    macro_path = ROOT / 'layout/tdc_vcd/macro.json'
+    macro_lib = ROOT / json.loads(macro_path.read_text())['lib'] if macro_path.exists() else ROOT / 'layout/tdc_vcd/tdc_vcd.lib'
+    commands = f'read_liberty -lib "{lib}"\nread_liberty -lib "{macro_lib}"\nread_verilog "{args.netlist.resolve()}"\nhierarchy -top tt_um_daiyan_tdc\nwrite_json "{out}/physical.json"\n'
+    ys = out / "physical.ys"
     ys.write_text(commands)
     subprocess.run(
         [
@@ -42,13 +48,13 @@ def main():
             "-Q",
             "-T",
             "-l",
-            str(OUT / "physical_parse.log"),
+            str(out / "physical_parse.log"),
             str(ys),
         ],
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    allcells = json.loads((OUT / "physical.json").read_text())["modules"][
+    allcells = json.loads((out / "physical.json").read_text())["modules"][
         "tt_um_daiyan_tdc"
     ]["cells"]
     # Flatten only for comparison; the canonical generated design keeps hierarchy.
@@ -57,14 +63,14 @@ def main():
         raise SystemExit(
             "Physical comparison requires the elaborated electrical JSON; run make synth first."
         )
-    golden_script = f'read_json "{ROOT}/build/synth/electrical.json"\nsetattr -mod -unset keep_hierarchy\nsetattr -unset keep_hierarchy\nflatten\nwrite_json "{OUT}/golden_flat.json"\n'
-    (OUT / "golden.ys").write_text(golden_script)
+    golden_script = f'read_json "{ROOT}/build/synth/electrical.json"\nsetattr -mod -unset keep_hierarchy\nsetattr -unset keep_hierarchy\nflatten\nwrite_json "{out}/golden_flat.json"\n'
+    (out / "golden.ys").write_text(golden_script)
     subprocess.run(
-        [executable("yosys"), "-Q", "-T", "-s", str(OUT / "golden.ys")],
+        [executable("yosys"), "-Q", "-T", "-s", str(out / "golden.ys")],
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    golden_top = json.loads((OUT / "golden_flat.json").read_text())["modules"][
+    golden_top = json.loads((out / "golden_flat.json").read_text())["modules"][
         "tt_um_daiyan_tdc"
     ]["cells"]
     for ep in ("stop_endpoint", "demo_vernier"):
@@ -90,7 +96,18 @@ def main():
         print(
             f"PASS: {ep}: {len(actual)} original cells, identical types and internal signal connections"
         )
-    top = json.loads((OUT / "physical.json").read_text())["modules"]["tt_um_daiyan_tdc"]
+    top = json.loads((out / "physical.json").read_text())["modules"]["tt_um_daiyan_tdc"]
+    for name, inn, outn in [
+        ("boundary_start", "start_launched_raw", "start_launched"),
+        ("boundary_stop", "stop_captured_raw", "stop_captured"),
+        ("boundary_demo_launch", "demo_request", "demo_launch"),
+        ("boundary_demo", "demo_delayed", "demo_captured"),
+    ]:
+        cell = allcells[name]
+        assert cell["type"] == SC + "__buf_4", name
+        assert cell["connections"]["I"] == top["netnames"][inn]["bits"], name
+        assert cell["connections"]["Z"] == top["netnames"][outn]["bits"], name
+    print("PASS: all four boundary buffers retain type and named signal connectivity")
     macro = allcells["stimulus"]
     assert macro["type"] == "tdc_vcd"
     assert macro["connections"]["VCTRL"] == [
@@ -101,12 +118,13 @@ def main():
     print(
         "PASS: ua[0] connects directly to the VCD adjustable supply; stimulus interfaces preserved"
     )
-    (OUT / "preservation.json").write_text(
+    (out / "preservation.json").write_text(
         json.dumps(
             {
                 "cells_per_endpoint": 54,
                 "endpoints": 1,
                 "vernier_cells": 27,
+                "boundary_buffers": 4,
                 "internal_connectivity_preserved": True,
                 "direct_adjustable_supply_connection": True,
                 "netlist_sha256": digest(args.netlist),

@@ -1,14 +1,20 @@
-`timescale 1ns/1ps
-// PROTOCOL TEST ONLY. Delay comes from the testbench, not a simulated voltage.
-// The actual bias-to-delay transfer is tested with GF180 transistor SPICE.
+`timescale 1ns / 1ps
+
+/** Test-only delay set by the bench. Use GF180 SPICE to test VCTRL behavior */
 module tdc_vcd (
 `ifdef USE_POWER_PINS
-    inout VPWR, VGND,
+    inout VPWR,
+    inout VGND,
 `endif
-    input I, inout VCTRL, output reg Z=0
+    input I,
+    inout VCTRL,
+    output reg Z = 0
 );
     always @(I) begin
-        if(I && tb.demo_enabled) Z <= #(tb.demo_delay_ns) 1'b1;
-        else Z <= #0.05 1'b0;
+        if (I && tb.demo_enabled) begin
+            Z <= #(tb.demo_delay_ns) 1'b1;
+        end else begin
+            Z <= #0.05 1'b0;
+        end
     end
 endmodule

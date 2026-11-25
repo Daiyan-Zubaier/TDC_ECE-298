@@ -7,47 +7,48 @@ E {}
 T {Shared medium/fine encoders: valid codes, saturation and bubbles} -300 -150 0 0 0.4 0.4 {}
 T {AUTHORITATIVE: generated Verilog circuits; TT / 3.3 V / 25 C; prelayout, ideal input and supply sources.} -300 -105 0 0 0.2 0.2 {}
 T {Run simulation, then click LOAD WAVES. Graphs reference actual saved ngspice nodes.} -300 -75 0 0 0.2 0.2 {}
+T {Input arrows mark sources in SIM code; output arrows mark observed outputs.} -300 -45 0 0 0.2 0.2 {}
 C {generated/therm_encoder.sym} 0 0 0 0 {name=Xm}
-C {lab_pin.sym} -180 0 0 0 {name=L_Xm_0 lab=m_therm_0}
-C {lab_pin.sym} -180 24 0 0 {name=L_Xm_1 lab=m_therm_1}
-C {lab_pin.sym} -180 48 0 0 {name=L_Xm_2 lab=m_therm_2}
-C {lab_pin.sym} -180 72 0 0 {name=L_Xm_3 lab=m_therm_3}
-C {lab_pin.sym} -180 96 0 0 {name=L_Xm_4 lab=m_therm_4}
-C {lab_pin.sym} -180 120 0 0 {name=L_Xm_5 lab=m_therm_5}
-C {lab_pin.sym} -180 144 0 0 {name=L_Xm_6 lab=m_therm_6}
-C {lab_pin.sym} -180 168 0 0 {name=L_Xm_7 lab=m_therm_7}
-C {lab_pin.sym} -180 192 0 0 {name=L_Xm_8 lab=m_therm_8}
-C {lab_pin.sym} -180 216 0 0 {name=L_Xm_9 lab=m_therm_9}
-C {lab_pin.sym} -180 240 0 0 {name=L_Xm_10 lab=m_therm_10}
-C {lab_pin.sym} -180 264 0 0 {name=L_Xm_11 lab=m_therm_11}
-C {lab_pin.sym} -180 288 0 0 {name=L_Xm_12 lab=m_therm_12}
-C {lab_pin.sym} -180 312 0 0 {name=L_Xm_13 lab=m_therm_13}
-C {lab_pin.sym} -180 336 0 0 {name=L_Xm_14 lab=m_therm_14}
-C {lab_pin.sym} -180 360 0 0 {name=L_Xm_15 lab=m_therm_15}
-C {lab_pin.sym} 180 0 2 0 {name=L_Xm_16 lab=m_code_0}
-C {lab_pin.sym} 180 24 2 0 {name=L_Xm_17 lab=m_code_1}
-C {lab_pin.sym} 180 48 2 0 {name=L_Xm_18 lab=m_code_2}
-C {lab_pin.sym} 180 72 2 0 {name=L_Xm_19 lab=m_code_3}
-C {lab_pin.sym} 180 96 2 0 {name=L_Xm_20 lab=m_overflow}
-C {lab_pin.sym} 180 120 2 0 {name=L_Xm_21 lab=m_bubble}
-C {lab_pin.sym} -180 384 0 0 {name=L_Xm_22 lab=VDD}
-C {lab_pin.sym} -180 408 0 0 {name=L_Xm_23 lab=VSS}
+C {ipin.sym} -180 0 0 0 {name=L_Xm_0 lab=m_therm_0}
+C {ipin.sym} -180 24 0 0 {name=L_Xm_1 lab=m_therm_1}
+C {ipin.sym} -180 48 0 0 {name=L_Xm_2 lab=m_therm_2}
+C {ipin.sym} -180 72 0 0 {name=L_Xm_3 lab=m_therm_3}
+C {ipin.sym} -180 96 0 0 {name=L_Xm_4 lab=m_therm_4}
+C {ipin.sym} -180 120 0 0 {name=L_Xm_5 lab=m_therm_5}
+C {ipin.sym} -180 144 0 0 {name=L_Xm_6 lab=m_therm_6}
+C {ipin.sym} -180 168 0 0 {name=L_Xm_7 lab=m_therm_7}
+C {ipin.sym} -180 192 0 0 {name=L_Xm_8 lab=m_therm_8}
+C {ipin.sym} -180 216 0 0 {name=L_Xm_9 lab=m_therm_9}
+C {ipin.sym} -180 240 0 0 {name=L_Xm_10 lab=m_therm_10}
+C {ipin.sym} -180 264 0 0 {name=L_Xm_11 lab=m_therm_11}
+C {ipin.sym} -180 288 0 0 {name=L_Xm_12 lab=m_therm_12}
+C {ipin.sym} -180 312 0 0 {name=L_Xm_13 lab=m_therm_13}
+C {ipin.sym} -180 336 0 0 {name=L_Xm_14 lab=m_therm_14}
+C {ipin.sym} -180 360 0 0 {name=L_Xm_15 lab=m_therm_15}
+C {opin.sym} 180 0 0 0 {name=L_Xm_16 lab=m_code_0}
+C {opin.sym} 180 24 0 0 {name=L_Xm_17 lab=m_code_1}
+C {opin.sym} 180 48 0 0 {name=L_Xm_18 lab=m_code_2}
+C {opin.sym} 180 72 0 0 {name=L_Xm_19 lab=m_code_3}
+C {opin.sym} 180 96 0 0 {name=L_Xm_20 lab=m_overflow}
+C {opin.sym} 180 120 0 0 {name=L_Xm_21 lab=m_bubble}
+C {ipin.sym} -180 384 0 0 {name=L_Xm_22 lab=VDD}
+C {ipin.sym} -180 408 0 0 {name=L_Xm_23 lab=VSS}
 C {generated/fine_encoder.sym} 600 0 0 0 {name=Xf}
-C {lab_pin.sym} 420 0 0 0 {name=L_Xf_0 lab=f_therm_0}
-C {lab_pin.sym} 420 24 0 0 {name=L_Xf_1 lab=f_therm_1}
-C {lab_pin.sym} 420 48 0 0 {name=L_Xf_2 lab=f_therm_2}
-C {lab_pin.sym} 420 72 0 0 {name=L_Xf_3 lab=f_therm_3}
-C {lab_pin.sym} 420 96 0 0 {name=L_Xf_4 lab=f_therm_4}
-C {lab_pin.sym} 420 120 0 0 {name=L_Xf_5 lab=f_therm_5}
-C {lab_pin.sym} 420 144 0 0 {name=L_Xf_6 lab=f_therm_6}
-C {lab_pin.sym} 420 168 0 0 {name=L_Xf_7 lab=f_therm_7}
-C {lab_pin.sym} 420 192 0 0 {name=L_Xf_8 lab=f_therm_8}
-C {lab_pin.sym} 780 0 2 0 {name=L_Xf_9 lab=f_code_0}
-C {lab_pin.sym} 780 24 2 0 {name=L_Xf_10 lab=f_code_1}
-C {lab_pin.sym} 780 48 2 0 {name=L_Xf_11 lab=f_code_2}
-C {lab_pin.sym} 780 72 2 0 {name=L_Xf_12 lab=f_code_3}
-C {lab_pin.sym} 780 96 2 0 {name=L_Xf_13 lab=f_overflow}
-C {lab_pin.sym} 780 120 2 0 {name=L_Xf_14 lab=f_bubble}
+C {ipin.sym} 420 0 0 0 {name=L_Xf_0 lab=f_therm_0}
+C {ipin.sym} 420 24 0 0 {name=L_Xf_1 lab=f_therm_1}
+C {ipin.sym} 420 48 0 0 {name=L_Xf_2 lab=f_therm_2}
+C {ipin.sym} 420 72 0 0 {name=L_Xf_3 lab=f_therm_3}
+C {ipin.sym} 420 96 0 0 {name=L_Xf_4 lab=f_therm_4}
+C {ipin.sym} 420 120 0 0 {name=L_Xf_5 lab=f_therm_5}
+C {ipin.sym} 420 144 0 0 {name=L_Xf_6 lab=f_therm_6}
+C {ipin.sym} 420 168 0 0 {name=L_Xf_7 lab=f_therm_7}
+C {ipin.sym} 420 192 0 0 {name=L_Xf_8 lab=f_therm_8}
+C {opin.sym} 780 0 0 0 {name=L_Xf_9 lab=f_code_0}
+C {opin.sym} 780 24 0 0 {name=L_Xf_10 lab=f_code_1}
+C {opin.sym} 780 48 0 0 {name=L_Xf_11 lab=f_code_2}
+C {opin.sym} 780 72 0 0 {name=L_Xf_12 lab=f_code_3}
+C {opin.sym} 780 96 0 0 {name=L_Xf_13 lab=f_overflow}
+C {opin.sym} 780 120 0 0 {name=L_Xf_14 lab=f_bubble}
 C {lab_pin.sym} 420 216 0 0 {name=L_Xf_15 lab=VDD}
 C {lab_pin.sym} 420 240 0 0 {name=L_Xf_16 lab=VSS}
 C {code.sym} -300 660 0 0 {name=SIM only_toplevel=true value=".include pdk_models.spice
@@ -346,7 +347,7 @@ wrdata encoders.dat v(m_code_0) v(m_code_1) v(m_code_2) v(m_code_3) v(m_overflow
 quit
 .endc
 "}
-C {launcher.sym} 0 502 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="xschem raw_read $netlist_dir/encoders.raw tran"}
+C {launcher.sym} 0 502 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="tdc_load_waves encoders"}
 T {m encoder outputs} 1200 -28 0 0 0.23 0.23 {}
 B 2 1200 0 2300 230 {flags=graph
 y1=0

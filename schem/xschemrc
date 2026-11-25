@@ -25,3 +25,23 @@ close $f
 set f [open [file join $netlist_dir circuit_models.spice] w]
 puts $f ".include \"$tdc_root/synth/tdc_bundle.spice\""
 close $f
+
+# GUI simulations write beside the netlist; batch regression writes per bench.
+# Load the newest available trace from either supported workflow.
+proc tdc_load_waves {bench} {
+    global netlist_dir tdc_root
+    set candidates [list [file join $netlist_dir ${bench}.raw] \
+        [file join $tdc_root build simulations $bench ${bench}.raw]]
+    set selected ""
+    foreach candidate $candidates {
+        if {[file exists $candidate]} {
+            if {$selected eq "" || [file mtime $candidate] > [file mtime $selected]} {
+                set selected $candidate
+            }
+        }
+    }
+    if {$selected eq ""} {
+        error "No waveform for $bench. Run the simulation or make sim-components sim-system first."
+    }
+    xschem raw_read $selected tran
+}

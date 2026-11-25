@@ -1,0 +1,12 @@
+{
+  "branch": "origin/medium-line-layout",
+  "commit": "0eaea0a153b6be5a72924f449c4c04b843b88a01",
+  "files": {
+    "layout/medium_line/place_medium.tcl": "de2629e26fbf9473093e82f9e0b402317ab1d38db13d2e54e447835b4e288f3e",
+    "layout/fine_line/place_fine.tcl": "722c2afff8dc90ec9026467ac5fec573d1c9be73a6dad5ac8623d68f327108e5",
+    "layout/fine_line/wire_fine.tcl": "507adf2d50f7629faa5ae88698600a1ed237ea592dc48bb839c72a2e3d8acfac",
+    "layout/medium_line/sch_lvs.spice": "671a4c09ac45503c43062c0a8bfde21e948c1e68a645819d29bb0871142b0a18",
+    "layout/fine_line/sch_fine_lvs.spice": "fad475317d490ea649134d96f630bdc60524ff5ddb9a336dbdc7b1e84bda0881"
+  },
+  "reuse": "Repeated columns and three-row Vernier grouping. Current medium has two delay cells per tap instead of one; no old GDS imported."
+}

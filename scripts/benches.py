@@ -341,7 +341,7 @@ def system(
         name,
         "Full mapped TDC: " + ("internal fine demo" if mode else "external CCCCMMMM"),
         1600 if not repeat else 2800,
-        0.1,
+        0.025 if mode else 0.1,
     )
     b.add("Xdut", "tt_um_daiyan_tdc")
     b.lines = [
@@ -409,6 +409,12 @@ def system(
     # Timeout and fine saturation are explicitly checked by the runner.
     for shot in range(2 if repeat else 1):
         time = 1500 + 1200 * shot
+        if not mode and not timeout and interval < 300:
+            # A late valid capture still needs both 16-cycle SETTLE and CLEAR
+            # windows plus synchronization. Do not sample DONE prematurely.
+            capture_edge = 610 + 20 * (math.floor(interval / 20) + 1)
+            time = max(time, capture_edge + 800 + 1200 * shot)
+        b.stop = max(b.stop, time + 100)
         for i, p in enumerate(bus("uo_out", 8)):
             b.sample(f"raw{shot}_{i}", p, time)
         for i, p in enumerate(bus("uio_out", 3)):
@@ -422,11 +428,13 @@ def system(
         "vctrl": bias,
         "repeat": repeat,
         "timeout": timeout,
+        "accepted_start_ns": 610,
     }
     if start_shift:
         b.metadata["input_interval_ns"] = interval + 10 - start_shift
         b.metadata["start_shift_ns"] = start_shift
         b.metadata["interval_ns"] = interval - 20 * math.ceil((start_shift - 10) / 20)
+        b.metadata["accepted_start_ns"] += interval - b.metadata["interval_ns"]
     return b
 
 
@@ -454,6 +462,7 @@ def system_sequence():
     lastctrl = 2.8
     for i, s in enumerate(shots):
         origin = 610 + 1800 * i
+        s["accepted_start_ns"] = origin
         start += [
             f"{origin-10}n 0",
             f"{origin-9.98}n 3.3",
@@ -496,6 +505,9 @@ def system_sequence():
                     1500 + 1800 * shot + (50 if prefix == "held" else 0),
                 )
     b.metadata["sequence"] = shots
+    b.metadata["scope"] = (
+        "Mixed-mode protocol at 100 ps maximum step; fine codes are not precision characterization."
+    )
     return b
 
 

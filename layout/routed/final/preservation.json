@@ -1,0 +1,22 @@
+{
+  "cells_per_endpoint": 54,
+  "endpoints": 1,
+  "vernier_cells": 27,
+  "boundary_buffers": 4,
+  "internal_connectivity_preserved": true,
+  "direct_adjustable_supply_connection": true,
+  "netlist_sha256": "5aaf12839d9aff6eca9b09a4316d58683149bf89d37792820ec9a0a034dc5ecc",
+  "circuit_artifacts": {
+    "synth/fine_encoder.spice": "d680a6c8f5e60326c77c944ad16b42dbe53554ba6c28fda4535a7f807b904f79",
+    "synth/tdc_bundle.spice": "ca19ee848e6af6f12e987882ea559d4b498a49d43b372c6e8ff73188095bda66",
+    "synth/tdc_coarse_counter.spice": "486ba8056f6a78baccb0ec639618bb32df6c48ef2503d77cd65ed427380e895f",
+    "synth/tdc_frontend.spice": "92dd2876a7ec29a4f7ab14eef3824edb0a3eaf889457f2ecab0507fda9a08d01",
+    "synth/tdc_medium.spice": "2e3408d90f8ce5ee3dbbd3229c226f706ffec1020b354cc083179e99c42e61be",
+    "synth/tdc_vcd.spice": "9e9165fe4738c0729d49d990d73873813f4ce75c0bc57d4ae183658c62ee7892",
+    "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
+    "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
+    "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
+    "synth/tt_um_daiyan_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+    "synth/tt_um_daiyan_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+  }
+}

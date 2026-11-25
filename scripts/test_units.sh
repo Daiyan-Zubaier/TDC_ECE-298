@@ -7,3 +7,4 @@ mkdir -p build/tests
 "${IVERILOG:-iverilog}" -g2012 -s tb_controller -o build/tests/controller test/tb_controller.v src/tdc_controller.v src/tdc_decode.v src/therm_encoder.v src/fine_encoder.v
 "${VVP:-vvp}" build/tests/controller | tee build/tests/controller.log
 "${PYTHON:-python3}" -m unittest discover -s test -p test_export.py -v
+"${PYTHON:-python3}" -m unittest discover -s test -p test_extracted.py -v

@@ -1,16 +1,12 @@
-# Historical report snapshot
+# Current and historical evidence
 
-These original files are preserved from the inspected November 18 revision. They are not new validation of the refactor. Run `make plots` for `reports/current/`; see `docs/legacy.md`.
+Run `make plots` to generate `current/README.md`, figures and their numerical data from the shared Verilog-derived electrical circuits. `make evidence` checks the required regression evidence and writes [refactor_validation.json](refactor_validation.json); it exits with an error and marks the snapshot partial if required results are missing. The snapshot records source/circuit hashes and remaining limitations; it is not physical signoff. See [validation.md](../docs/validation.md) for the exact simulation commands and evidence classes.
 
-# Current TDC reports
+The following original November 18 artifacts are retained as **historical snapshots**. Their component implementations, placement counts and results must not be substituted for the refactored design's evidence:
 
-These active artifacts describe the raw four-bit converter with clock-aligned START, one STOP endpoint and external calibration.
+- [HTML report](walkthrough/walkthrough.html) and [review ZIP](tdc_simulation_report.zip).
+- [Validation record](validation.json) and [data index](data/README.md).
+- [Figure manifest](walkthrough/figures.json) and [provenance](walkthrough/provenance.json).
+- [Architecture baseline](data/architecture_baseline.json).
 
-- [Self-contained HTML report](walkthrough/walkthrough.html): current figures, architecture comparison and validation.
-- [Review ZIP](tdc_simulation_report.zip): documentation, figures, compact data and review sources; extract before opening Markdown.
-- [Validation record](validation.json): current saved test/placement evidence and source hashes.
-- [Data index](data/README.md): current endpoint/host-replay data and the retained unchanged demo characterization.
-- [Figure manifest](walkthrough/figures.json) and [provenance](walkthrough/provenance.json): hashes and scope.
-- [Architecture baseline](data/architecture_baseline.json): compact predecessor metrics supporting the before/after comparison.
-
-Run `make report` from the repository root to rebuild from saved evidence, or `make walkthrough` to refresh small-bench waveforms and screenshots first. Neither command reruns the full digital/placement verification suite. [environment.md](../docs/environment.md) gives the complete reproduction sequence.
+`make report` now aliases the current plotting workflow. `make walkthrough` runs the current component benches and plots; it does not overwrite the historical report. See [legacy.md](../docs/legacy.md) for the retained material.

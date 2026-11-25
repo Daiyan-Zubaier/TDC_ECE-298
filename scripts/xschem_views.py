@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Generate explicit-pin symbols and editable benches from the electrical manifest."""
+import re
+from collections import Counter
 from project import ROOT, manifest
 from benches import defaults
 
@@ -48,24 +50,49 @@ def generate():
         s = HEADER + f"T {{{b.title}}} -300 -150 0 0 0.4 0.4 {{}}\n"
         s += "T {AUTHORITATIVE: generated Verilog circuits; TT / 3.3 V / 25 C; prelayout, ideal input and supply sources.} -300 -105 0 0 0.2 0.2 {}\n"
         s += "T {Run simulation, then click LOAD WAVES. Graphs reference actual saved ngspice nodes.} -300 -75 0 0 0.2 0.2 {}\n"
+        # Textual SPICE sources are invisible to Xschem ERC. Expose their
+        # actual driven nets as schematic inputs, and unloaded outputs as
+        # observation ports. These port symbols emit SPICE comments only.
+        driven = set(re.findall(r"(?im)^V\S+\s+(\S+)\s+0\s", b.body()))
+        for line in b.lines:
+            tokens = line.split()
+            if tokens and tokens[0].startswith("X") and tokens[-1].endswith("__buf_4"):
+                driven.add(tokens[2])  # PDK buf_4 pin order: I Z VDD VNW VPW VSS
+        uses = Counter(net for _, _, nets in b.instances for net in nets.values())
+        exposed = set()
+        s += "T {Input arrows mark sources in SIM code; output arrows mark observed outputs.} -300 -45 0 0 0.2 0.2 {}\n"
         x = 0
         maxheight = 0
         for inst, n, nets in b.instances:
             pins, h = geo[n]
             maxheight = max(maxheight, h)
             s += f"C {{generated/{n}.sym}} {x} 0 0 0 {{name={inst}}}\n"
-            for i, (p, px, py, _) in enumerate(pins):
-                s += f"C {{lab_pin.sym}} {x+px} {py} {2 if px>0 else 0} 0 {{name=L_{inst}_{i} lab={nets[p]}}}\n"
+            for i, (p, px, py, direction) in enumerate(pins):
+                net = nets[p]
+                label = "lab_pin"
+                if net in driven and net not in exposed:
+                    label = "ipin"
+                    exposed.add(net)
+                elif direction == "output" and uses[net] == 1:
+                    label = "opin"
+                rotation = 0 if label == "opin" else (2 if px > 0 else 0)
+                s += f"C {{{label}.sym}} {x+px} {py} {rotation} 0 {{name=L_{inst}_{i} lab={nets[p]}}}\n"
             x += 600
         sim = b.body() + b.simulation()
         s += f'C {{code.sym}} -300 {max(maxheight+150,len(b.graphs)*280+100)} 0 0 {{name=SIM only_toplevel=true value="{sim}"}}\n'
-        s += f'C {{launcher.sym}} 0 {maxheight+70} 0 0 {{name=LOAD descr="LOAD WAVES" tclcommand="xschem raw_read $netlist_dir/{b.name}.raw tran"}}\n'
+        s += f'C {{launcher.sym}} 0 {maxheight+70} 0 0 {{name=LOAD descr="LOAD WAVES" tclcommand="tdc_load_waves {b.name}"}}\n'
         graph_x = max(600, x)
         for i, (label, signals) in enumerate(b.graphs):
             y = i * 280
             current = all(v.lower().startswith("i(") for v in signals)
             ymin, ymax = (-0.001, 0.001) if current else (0, b.vdd * 1.1)
             xmin, xmax = 0, b.stop * 1e-9
+            if b.name.startswith("system") and label in (
+                "Reference clock and requests",
+                "Launch and capture handshake",
+                "Four-bit coarse count",
+            ):
+                xmin, xmax = 580e-9, 720e-9
             if b.name == "fine":
                 xmin, xmax = 4.5e-9, 12e-9
             if b.name == "medium":
@@ -81,6 +108,9 @@ def generate():
             digital = any(
                 word in label.lower()
                 for word in (
+                    "reference clock and requests",
+                    "launch and capture",
+                    "coarse count",
                     "snapshot",
                     "comparator",
                     "counter bits",

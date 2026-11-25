@@ -7,12 +7,13 @@ E {}
 T {VCTRL supply island with 5 fF output load} -300 -150 0 0 0.4 0.4 {}
 T {AUTHORITATIVE: generated Verilog circuits; TT / 3.3 V / 25 C; prelayout, ideal input and supply sources.} -300 -105 0 0 0.2 0.2 {}
 T {Run simulation, then click LOAD WAVES. Graphs reference actual saved ngspice nodes.} -300 -75 0 0 0.2 0.2 {}
+T {Input arrows mark sources in SIM code; output arrows mark observed outputs.} -300 -45 0 0 0.2 0.2 {}
 C {generated/tdc_vcd.sym} 0 0 0 0 {name=Xdelay}
-C {lab_pin.sym} -180 0 0 0 {name=L_Xdelay_0 lab=launch}
-C {lab_pin.sym} -180 24 0 0 {name=L_Xdelay_1 lab=VCTRL}
-C {lab_pin.sym} 180 0 2 0 {name=L_Xdelay_2 lab=delayed}
-C {lab_pin.sym} -180 48 0 0 {name=L_Xdelay_3 lab=VDD}
-C {lab_pin.sym} -180 72 0 0 {name=L_Xdelay_4 lab=VSS}
+C {ipin.sym} -180 0 0 0 {name=L_Xdelay_0 lab=launch}
+C {ipin.sym} -180 24 0 0 {name=L_Xdelay_1 lab=VCTRL}
+C {opin.sym} 180 0 0 0 {name=L_Xdelay_2 lab=delayed}
+C {ipin.sym} -180 48 0 0 {name=L_Xdelay_3 lab=VDD}
+C {ipin.sym} -180 72 0 0 {name=L_Xdelay_4 lab=VSS}
 C {code.sym} -300 940 0 0 {name=SIM only_toplevel=true value=".include pdk_models.spice
 .include circuit_models.spice
 VDD VDD 0 3.3
@@ -42,7 +43,7 @@ wrdata vcd.dat v(launch) v(delayed) v(VCTRL) v(xdelay.delayed_1) v(xdelay.delaye
 quit
 .endc
 "}
-C {launcher.sym} 0 166 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="xschem raw_read $netlist_dir/vcd.raw tran"}
+C {launcher.sym} 0 166 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="tdc_load_waves vcd"}
 T {Launch, delayed output and control supply} 600 -28 0 0 0.23 0.23 {}
 B 2 600 0 1700 230 {flags=graph
 y1=0

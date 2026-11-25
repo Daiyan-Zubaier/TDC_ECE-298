@@ -11,18 +11,22 @@ FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(CURDIR)/../src
 PROJECT_SOURCES = project.v tdc_controller.v tdc_decode.v tdc_frontend.v tdc_medium.v tdc_coarse_counter.v tdc_vernier.v therm_encoder.v fine_encoder.v
+# Native and container Icarus versions cannot share compiled VVP bytecode.
+TDC_ICARUS := $(if $(IVERILOG),$(IVERILOG),$(if $(ICARUS_BIN_DIR),$(ICARUS_BIN_DIR)/iverilog,iverilog))
+TDC_SIM_ID := $(shell "$(TDC_ICARUS)" -V 2>/dev/null | head -n 1 | cksum | cut -d' ' -f1)
+
 
 ifneq ($(GATES),yes)
 
 # RTL simulation:
-SIM_BUILD				= sim_build/rtl
+SIM_BUILD				= sim_build/rtl-$(TDC_SIM_ID)
 VERILOG_SOURCES += $(addprefix $(SRC_DIR)/,$(PROJECT_SOURCES))
 VERILOG_SOURCES += $(CURDIR)/gf180_timing_models.v
 
 else
 
 # Gate level simulation:
-SIM_BUILD				= sim_build/gl
+SIM_BUILD				= sim_build/gl-$(TDC_SIM_ID)
 COMPILE_ARGS    += -DGL_TEST
 COMPILE_ARGS    += -DFUNCTIONAL
 COMPILE_ARGS    += -DUSE_POWER_PINS
@@ -45,7 +49,7 @@ endif
 
 ifeq ($(MAPPED),yes)
 COMPILE_ARGS += -DGL_TEST -DUSE_POWER_PINS
-SIM_BUILD = sim_build/mapped
+SIM_BUILD = sim_build/mapped-$(TDC_SIM_ID)
 VERILOG_SOURCES = $(CURDIR)/../build/tests/mapped_protocol.v
 VERILOG_SOURCES += $(PDK_ROOT)/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/primitives.v
 VERILOG_SOURCES += $(PDK_ROOT)/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/gf180mcu_fd_sc_mcu7t5v0.v

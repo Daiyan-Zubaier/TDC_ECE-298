@@ -28,8 +28,11 @@ def main():
             text=True,
         )
         (out / f"{b.name}_netlist.log").write_text(proc.stdout + proc.stderr)
-        if proc.returncode:
-            raise RuntimeError(proc.stderr)
+        diagnostics = proc.stdout + proc.stderr
+        if proc.returncode or re.search(
+            r"(?im)^\s*(?:Error:|Warning: (?:open net|undriven|short))", diagnostics
+        ):
+            raise RuntimeError(f"{b.name}: Xschem connectivity check failed\n{diagnostics}")
         text = re.sub(r"\n\s*\+\s*", " ", (out / f"{b.name}.spice").read_text())
         assert not re.search(r"UNCONNECTED|\?\?\?", text), b.name
         assert len(re.findall(r"(?im)^\.end\s*$", text)) == 1, b.name

@@ -1,0 +1,5 @@
+{
+  "circuit_sha256": "675d5a776493ae146927f243a8bc15603c1a9baf6691f6304602c8c07b09971d",
+  "source": "build/routed_tdc/spice_route_v6/circuit.spice",
+  "status": "PASS"
+}

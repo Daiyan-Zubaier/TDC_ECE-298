@@ -22,7 +22,7 @@ if [[ ! -d "$tdc_tt_dir/.git" ]]; then
     git -C "$tdc_tt_dir" checkout "$tdc_tt_rev"
 fi
 test "$(git -C "$tdc_tt_dir" rev-parse HEAD)" = "$tdc_tt_rev"
-"$tdc_data/venv/bin/pip" install ciel==2.6.1 librelane==3.0.14 numpy matplotlib markdown-it-py Pillow "$tdc_tt_dir"
+"$tdc_data/venv/bin/pip" install -r "$repo/tools/requirements.txt" ciel==2.6.1 librelane==3.0.14 "$tdc_tt_dir"
 if [[ -e "$repo/tt" && ! -L "$repo/tt" ]]; then
     echo 'Existing tt directory retained. Remove or relocate it to use the pinned tool checkout.' >&2
 else

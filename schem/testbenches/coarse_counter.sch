@@ -7,16 +7,17 @@ E {}
 T {4-bit falling-edge counter: reset, hold, rollover} -300 -150 0 0 0.4 0.4 {}
 T {AUTHORITATIVE: generated Verilog circuits; TT / 3.3 V / 25 C; prelayout, ideal input and supply sources.} -300 -105 0 0 0.2 0.2 {}
 T {Run simulation, then click LOAD WAVES. Graphs reference actual saved ngspice nodes.} -300 -75 0 0 0.2 0.2 {}
+T {Input arrows mark sources in SIM code; output arrows mark observed outputs.} -300 -45 0 0 0.2 0.2 {}
 C {generated/tdc_coarse_counter.sym} 0 0 0 0 {name=Xdut}
-C {lab_pin.sym} -180 0 0 0 {name=L_Xdut_0 lab=clk}
-C {lab_pin.sym} -180 24 0 0 {name=L_Xdut_1 lab=arm_n}
-C {lab_pin.sym} -180 48 0 0 {name=L_Xdut_2 lab=enable}
-C {lab_pin.sym} 180 0 2 0 {name=L_Xdut_3 lab=count_0}
-C {lab_pin.sym} 180 24 2 0 {name=L_Xdut_4 lab=count_1}
-C {lab_pin.sym} 180 48 2 0 {name=L_Xdut_5 lab=count_2}
-C {lab_pin.sym} 180 72 2 0 {name=L_Xdut_6 lab=count_3}
-C {lab_pin.sym} -180 72 0 0 {name=L_Xdut_7 lab=VDD}
-C {lab_pin.sym} -180 96 0 0 {name=L_Xdut_8 lab=VSS}
+C {ipin.sym} -180 0 0 0 {name=L_Xdut_0 lab=clk}
+C {ipin.sym} -180 24 0 0 {name=L_Xdut_1 lab=arm_n}
+C {ipin.sym} -180 48 0 0 {name=L_Xdut_2 lab=enable}
+C {opin.sym} 180 0 0 0 {name=L_Xdut_3 lab=count_0}
+C {opin.sym} 180 24 0 0 {name=L_Xdut_4 lab=count_1}
+C {opin.sym} 180 48 0 0 {name=L_Xdut_5 lab=count_2}
+C {opin.sym} 180 72 0 0 {name=L_Xdut_6 lab=count_3}
+C {ipin.sym} -180 72 0 0 {name=L_Xdut_7 lab=VDD}
+C {ipin.sym} -180 96 0 0 {name=L_Xdut_8 lab=VSS}
 C {code.sym} -300 660 0 0 {name=SIM only_toplevel=true value=".include pdk_models.spice
 .include circuit_models.spice
 VDD VDD 0 3.3
@@ -179,7 +180,7 @@ wrdata coarse_counter.dat v(clk) v(arm_n) v(enable) v(count_0) v(count_1) v(coun
 quit
 .endc
 "}
-C {launcher.sym} 0 190 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="xschem raw_read $netlist_dir/coarse_counter.raw tran"}
+C {launcher.sym} 0 190 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="tdc_load_waves coarse_counter"}
 T {Clock, reset and enable} 600 -28 0 0 0.23 0.23 {}
 B 2 600 0 1700 230 {flags=graph
 y1=0

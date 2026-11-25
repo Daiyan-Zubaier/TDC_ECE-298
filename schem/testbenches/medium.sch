@@ -7,9 +7,10 @@ E {}
 T {Loaded system medium chain and shared encoder} -300 -150 0 0 0.4 0.4 {}
 T {AUTHORITATIVE: generated Verilog circuits; TT / 3.3 V / 25 C; prelayout, ideal input and supply sources.} -300 -105 0 0 0.2 0.2 {}
 T {Run simulation, then click LOAD WAVES. Graphs reference actual saved ngspice nodes.} -300 -75 0 0 0.2 0.2 {}
+T {Input arrows mark sources in SIM code; output arrows mark observed outputs.} -300 -45 0 0 0.2 0.2 {}
 C {generated/tdc_medium.sym} 0 0 0 0 {name=Xdut}
-C {lab_pin.sym} -180 0 0 0 {name=L_Xdut_0 lab=launch}
-C {lab_pin.sym} -180 24 0 0 {name=L_Xdut_1 lab=capture}
+C {ipin.sym} -180 0 0 0 {name=L_Xdut_0 lab=launch}
+C {ipin.sym} -180 24 0 0 {name=L_Xdut_1 lab=capture}
 C {lab_pin.sym} 180 0 2 0 {name=L_Xdut_2 lab=therm_0}
 C {lab_pin.sym} 180 24 2 0 {name=L_Xdut_3 lab=therm_1}
 C {lab_pin.sym} 180 48 2 0 {name=L_Xdut_4 lab=therm_2}
@@ -26,8 +27,8 @@ C {lab_pin.sym} 180 288 2 0 {name=L_Xdut_14 lab=therm_12}
 C {lab_pin.sym} 180 312 2 0 {name=L_Xdut_15 lab=therm_13}
 C {lab_pin.sym} 180 336 2 0 {name=L_Xdut_16 lab=therm_14}
 C {lab_pin.sym} 180 360 2 0 {name=L_Xdut_17 lab=therm_15}
-C {lab_pin.sym} -180 48 0 0 {name=L_Xdut_18 lab=VDD}
-C {lab_pin.sym} -180 72 0 0 {name=L_Xdut_19 lab=VSS}
+C {ipin.sym} -180 48 0 0 {name=L_Xdut_18 lab=VDD}
+C {ipin.sym} -180 72 0 0 {name=L_Xdut_19 lab=VSS}
 C {generated/therm_encoder.sym} 600 0 0 0 {name=Xencoder}
 C {lab_pin.sym} 420 0 0 0 {name=L_Xencoder_0 lab=therm_0}
 C {lab_pin.sym} 420 24 0 0 {name=L_Xencoder_1 lab=therm_1}
@@ -45,12 +46,12 @@ C {lab_pin.sym} 420 288 0 0 {name=L_Xencoder_12 lab=therm_12}
 C {lab_pin.sym} 420 312 0 0 {name=L_Xencoder_13 lab=therm_13}
 C {lab_pin.sym} 420 336 0 0 {name=L_Xencoder_14 lab=therm_14}
 C {lab_pin.sym} 420 360 0 0 {name=L_Xencoder_15 lab=therm_15}
-C {lab_pin.sym} 780 0 2 0 {name=L_Xencoder_16 lab=code_0}
-C {lab_pin.sym} 780 24 2 0 {name=L_Xencoder_17 lab=code_1}
-C {lab_pin.sym} 780 48 2 0 {name=L_Xencoder_18 lab=code_2}
-C {lab_pin.sym} 780 72 2 0 {name=L_Xencoder_19 lab=code_3}
-C {lab_pin.sym} 780 96 2 0 {name=L_Xencoder_20 lab=overflow}
-C {lab_pin.sym} 780 120 2 0 {name=L_Xencoder_21 lab=bubble}
+C {opin.sym} 780 0 0 0 {name=L_Xencoder_16 lab=code_0}
+C {opin.sym} 780 24 0 0 {name=L_Xencoder_17 lab=code_1}
+C {opin.sym} 780 48 0 0 {name=L_Xencoder_18 lab=code_2}
+C {opin.sym} 780 72 0 0 {name=L_Xencoder_19 lab=code_3}
+C {opin.sym} 780 96 0 0 {name=L_Xencoder_20 lab=overflow}
+C {opin.sym} 780 120 0 0 {name=L_Xencoder_21 lab=bubble}
 C {lab_pin.sym} 420 384 0 0 {name=L_Xencoder_22 lab=VDD}
 C {lab_pin.sym} 420 408 0 0 {name=L_Xencoder_23 lab=VSS}
 C {code.sym} -300 2340 0 0 {name=SIM only_toplevel=true value=".include pdk_models.spice
@@ -128,7 +129,7 @@ wrdata medium.dat v(launch) v(capture) v(xdut.taps_0) v(xdut.taps_1) v(xdut.taps
 quit
 .endc
 "}
-C {launcher.sym} 0 502 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="xschem raw_read $netlist_dir/medium.raw tran"}
+C {launcher.sym} 0 502 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="tdc_load_waves medium"}
 T {Launch and capture} 1200 -28 0 0 0.23 0.23 {}
 B 2 1200 0 2300 230 {flags=graph
 y1=0
@@ -149,8 +150,8 @@ dataset=-1
 color="4 5"
 node="launch
 capture"
-digital=0
-rainbow=0}
+digital=1
+rainbow=1}
 T {Loaded cells 0 to 7} 1200 252 0 0 0.23 0.23 {}
 B 2 1200 280 2300 510 {flags=graph
 y1=0

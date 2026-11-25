@@ -23,6 +23,6 @@ Actual electrical tests live in `scripts/benches.py` and generated `schem/testbe
 
 Extended full-core decks cover repeated measurements, missing STOP, late STOP, a near-limit STOP, and a six-shot mode-switching sequence including VCTRL saturation/error retention and recovery. Near-edge tests characterize the observed circuit; ideal behavioral edge timing is not an analog acceptance guarantee. `docs/validation.md` records which extended cases actually ran and their results.
 
-Use `make test-placed PLACED_NETLIST=<current powered netlist>` for a functional check of a placement checkpoint. This still uses timing surrogates and does not establish extracted delay. Rebuild/test a checkpoint after any netlist/hierarchy changes. Per-run XML files are separate for RTL, mapped and placed views.
+Use `make test-placed PLACED_NETLIST=<current powered netlist>` for a functional check of a placement checkpoint. This still uses timing surrogates and does not establish extracted delay. Rebuild/test a checkpoint after any netlist/hierarchy changes. Per-run XML files are separate for RTL, mapped and placed views. The GitHub test job uses the same `TDC_BACKEND=native make test` entry point; it runs functional tests only and does not certify electrical accuracy.
 
 Tool configuration and school-VM setup are in [environment.md](../docs/environment.md). Circuit behavior, signal naming and Xschem usage are in [components.md](../docs/components.md) and [workflow.md](../docs/workflow.md).

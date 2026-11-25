@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Inspect actual ODB supply connectivity, including physical-only cells.
+set -euo pipefail
+repo=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+cd "$repo"
+export TDC_CHECK_ODB=${TDC_CHECK_ODB:-build/layout/latest/tt_um_daiyan_tdc.odb}
+test -f "$TDC_CHECK_ODB" || { echo 'Missing ODB; run make layout-start first.' >&2; exit 1; }
+mkdir -p build/layout_audit
+if command -v "${OPENROAD:-openroad}" >/dev/null; then
+    "${OPENROAD:-openroad}" -exit -no_splash scripts/power_check.tcl | tee build/layout_audit/power_check.log
+else
+    command -v docker >/dev/null || { echo 'Power audit needs OPENROAD or the existing LibreLane Docker image.' >&2; exit 1; }
+    odb_dir=$(cd "$(dirname "$TDC_CHECK_ODB")" && pwd)
+    docker run --rm --user "$(id -u):$(id -g)" -v "$repo:/work" -v "$odb_dir:/checkpoint:ro" -w /work \
+        -e "TDC_CHECK_ODB=/checkpoint/$(basename "$TDC_CHECK_ODB")" \
+        "${LIBRELANE_IMAGE:-ghcr.io/librelane/librelane:3.0.14}" \
+        openroad -exit -no_splash scripts/power_check.tcl | tee build/layout_audit/power_check.log
+fi
+python3 - <<'PY'
+import hashlib,json,os
+from pathlib import Path
+p=Path('build/layout_audit/power.json');r=json.loads(p.read_text())
+r['odb_sha256']=hashlib.sha256(Path(os.environ['TDC_CHECK_ODB']).read_bytes()).hexdigest()
+p.write_text(json.dumps(r,indent=2)+'\n')
+PY

@@ -1,30 +1,104 @@
+# Operating system
 .DS_Store
-.idea
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Build and tool environments
+/build/
+/runs/
+/tt/
+/tt_submission/
+/src/config_merged.json
+
+# Digital simulation
 *.vcd
 *.fst
 *.fst.hier
-runs
-tt_submission
-src/config_merged.json
-test/sim_build
-test/__pycache__/
-test/results.xml
-test/results_*.xml
-test/gate_level_netlist.v
-build/
-schem/simulation/
+*.vvp
+/test/sim_build/
+/test/results.xml
+/test/results_*.xml
+/test/gate_level_netlist.v
+
+# Xschem and ngspice
+/schem/simulation/
 *.raw
+*.before_*
+*.sch.bak
+*.sym.bak
+
+# Magic intermediate extraction files
+*.ext
+*.nodes
+*.sim
+
+# KLayout generated files
+*.lyrdb
+*.lvsdb
+*.gds.bak
+
+# Temporary files
+*.tmp
+*.temp
+*.lock
+
+# Generated reports
+/reports/current/
+/reports/walkthrough/
+
+# Layout experiments
+/layout/tdc_vcd/work/
+/layout/practice/**/*.gds
+/layout/practice/**/*_before_*.mag
+/layout/practice/**/*_extracted.spice
+
+# Generated routing diagnostics
+/layout/routed/final/diagnostics/
+/layout/routed/final/exporter_regression/
+/layout/routed/final/klayout_drc/
+
+# Generated macro DRC rule copies
+/layout/tdc_vcd/final/drc/*.drc
+
+# Repeated SPICE model wrappers
+/layout/routed/final/**/pdk_models.spice
+
+# Detailed STA reports; retain the summary
+/layout/routed/final/sta/*/
+!/layout/routed/final/sta/summary.rpt
+
+# Tool logs
 *.log
-__pycache__/
-.pytest_cache/
 
-tt
+# Retain final verification logs
+!/layout/tdc_vcd/final/**/*.log
+!/layout/routed/final/**/*.log
 
-# Local Xschem/editor backups
-schem/*.before_*
-schem/*~
+# Retain intermediate extraction files for the
+# verified analog macro if needed for reproduction
+!/layout/tdc_vcd/final/extraction/*.ext
+!/layout/tdc_vcd/final/extraction/*.nodes
+!/layout/tdc_vcd/final/extraction/*.sim
 
-# Reproducible current workflow outputs; retained historical reports stay tracked.
-reports/current/
-.env
-.venv/
+src/runs/*

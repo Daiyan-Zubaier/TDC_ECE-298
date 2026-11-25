@@ -9,7 +9,7 @@
     "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
     "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
     "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-    "synth/tt_um_daiyan_tdc.spice": "a38c631c87254b26a567c75d21691694e5b514eb04bb96ef242a0bc09faa76d2",
+    "synth/tt_um_daiyan_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
     "synth/tt_um_daiyan_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
   },
   "electrical_scope": "prelayout standard-cell transistors, explicit supplies; no pad or routing parasitics",
@@ -5717,7 +5717,7 @@
             "VNW": "VPWR",
             "VPW": "VGND",
             "VSS": "VGND",
-            "ZN": "_abc_2588_logic_and__work_src_project_v_80_11_Y"
+            "ZN": "_abc_2588_logic_and__work_src_project_v_142_11_Y"
           },
           "source": "$abc$2588$auto$blifparse.cc:386:parse_blif$2717",
           "type": "gf180mcu_fd_sc_mcu7t5v0__nor2_1"
@@ -6611,7 +6611,7 @@
           "pins": {
             "VGND": "VGND",
             "VPWR": "VPWR",
-            "accept_event": "_abc_2588_logic_and__work_src_project_v_80_11_Y",
+            "accept_event": "_abc_2588_logic_and__work_src_project_v_142_11_Y",
             "arm_n": "arm_n",
             "captured": "stop_captured_raw",
             "clk": "clk",
@@ -7061,16 +7061,16 @@
     "info.yaml": "785e0bbeda2304de827e400170d4c77206f084e05be1bde13004837cf62beb25",
     "scripts/project.py": "cffb589c927d457e5e237e28121aa4edcac3ca331ae37bb66a41472a25a8f087",
     "scripts/synthesize.py": "da90d814837b8d885fb179cd90a7e2244cb84d90285ee24798988401a55aa4ef",
-    "src/fine_encoder.v": "721ccb9ba4aa453dfb1a2ded5c6ade613353b930646d5dee7646234f9d323375",
-    "src/project.v": "248382a1a0e865b28eb3022f0b201d89678a1ffa2e0977257fb335f60cf43dfc",
-    "src/tdc_coarse_counter.v": "f6dcccdca2d1951636ee1e23e74507a486c4e7da8d5fa3796e853dd163e1874e",
-    "src/tdc_controller.v": "25fccde7285e011ee06e5e2d908a24fbae3536a381293df6811d20d676e9b5f7",
-    "src/tdc_decode.v": "dfc4076484bc68b627ba70f46a8505e7193d545ebce8a19a598d3c8325c68405",
-    "src/tdc_frontend.v": "856345af294f4384ce3771304a0fcf84ccf1191915a68377aed308b615666111",
-    "src/tdc_medium.v": "6e6dd0278e9d4b9272104bca08740f30e01aff313b9116d99f6ced58c60f1fc9",
-    "src/tdc_vcd.v": "56b5dba958710d91f5d72ed97d8e80a5c44ec7eebc95d40ab5e83fe08f4e304c",
-    "src/tdc_vernier.v": "471e7b8add51d7b6367debf9c6d6995e19929085ce3f6c1b4cbd1e37f0f23549",
-    "src/therm_encoder.v": "24efb521435238930b0ac48f0c16a9ca3eb17469dc91881358da07ad0b69e01a"
+    "src/fine_encoder.v": "963c31b68b931fb53d90edc3536157405f35c90a4a50854655dfbc86ee9df171",
+    "src/project.v": "4c297c6daddcf43bc57fb6f786e821ed5045aa0a6f7f035644a3c3c07ac88d40",
+    "src/tdc_coarse_counter.v": "5832a971b3d35cdf51c87f1717ee56d477b866adfcb7a7e2b2ad065f5ab9806d",
+    "src/tdc_controller.v": "871ddde66f503a52e58efd5cf82b7125661eba2530c1efb95b0876ec9cd7709d",
+    "src/tdc_decode.v": "158799c5c0e7ba5ee76ec5d150b07943f791bf7e13c66502e2793b409c199b3d",
+    "src/tdc_frontend.v": "048772e87a58f8f2f92ae3f6b5a43c3efc65e6454b5d5b6738315a19e4a6ff6d",
+    "src/tdc_medium.v": "3b2d5cdffd309b8167c666b209a9ee3cd437d0f35a6d3f7f1e3ab737f1e9ef2d",
+    "src/tdc_vcd.v": "2c88da1c744e68df3152be805e9f4f0837caa6f8e38948ef73e989bc2eb9ca60",
+    "src/tdc_vernier.v": "bb4e3939165d0acefb93bc299982645eb7bcd4384cf3e184ec03439c8b87703e",
+    "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
   },
   "tool": "Yosys 0.33 (git sha1 2584903a060)",
   "top": "tt_um_daiyan_tdc"

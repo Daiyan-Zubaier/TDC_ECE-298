@@ -13,6 +13,8 @@ def checked_word(word):
 
 def decode_medium(word, medium_ps, offset_ps=0, period_ps=20000):
     checked_word(word)
+    if not 1 <= word >> 4 <= 15:
+        raise ValueError("External coarse field must be 1..15")
     if (
         not all(math.isfinite(x) for x in (medium_ps, offset_ps, period_ps))
         or medium_ps <= 0

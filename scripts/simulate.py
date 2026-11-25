@@ -15,6 +15,12 @@ from project import ROOT, manifest, executable, digest, pdk_root
 from benches import defaults, prepare_models, system, system_sequence
 
 OUT = ROOT / "build/simulations"
+# Freeze the loaded verification version, even if a long simulation outlives
+# an edit to the scripts. Cached electrical data still undergo fresh assertions.
+VERIFICATION_SOURCES = {
+    name: digest(ROOT / name)
+    for name in ("scripts/benches.py", "scripts/simulate.py", "scripts/characterize.py")
+}
 ERRORS = r"(?im)(^error|fatal|timestep too small|simulation\(s\) aborted|measure.*failed|unknown subckt|unknown model|no such vector)"
 
 
@@ -91,6 +97,7 @@ def run(b, xschem=False):
         "name": b.name,
         "status": "PASS",
         "classification": "transistor-level prelayout",
+        "verification_sources": VERIFICATION_SOURCES,
         "corner": b.corner,
         "vdd": b.vdd,
         "temperature_c": b.temp,
@@ -128,10 +135,21 @@ def run(b, xschem=False):
             bubble=bubble,
             invalid=bool(overflow or bubble),
         )
+    if b.metadata.get("kind") == "system_capture":
+        bits = [logic(values[f"comparison_{i}"], b.vdd) for i in range(9)]
+        record.update(
+            captured_bits=bits,
+            code=9 - sum(bits),
+            invalid=not any(bits) or bits != sorted(bits),
+        )
     if b.metadata.get("kind") in ("vcd", "demo"):
         assert values["high"] > 0.9 * b.vdd and values["low"] < 0.1 * b.vdd, (
             b.name,
             "output levels",
+        )
+        assert all(values[key] > 0 for key in ("delay", "rise", "fall")), (
+            b.name,
+            "nonpositive propagation/transition time",
         )
         data = np.loadtxt(directory / f"{b.name}.dat", skiprows=1)
         names = (
@@ -166,12 +184,59 @@ def run(b, xschem=False):
     if b.metadata.get("kind") == "system":
         shots = []
         previous = 0
+        table_path = directory / f"{b.name}.dat"
+        with table_path.open() as table_file:
+            columns = table_file.readline().lower().split()
+        snapshot_nodes = [f"v(xdut.stop_medium_{i})" for i in range(16)]
+        snapshot_nodes += [f"v(xdut.demo_fine_{i})" for i in range(9)]
+        snapshot_nodes += ["v(uio_out_0)", "v(uio_out_1)", "v(xdut.start_launched)"]
+        # Routed RC benches observe physical driver nodes through an explicit
+        # name map; schematic benches retain their original hierarchy names.
+        observation_nodes = b.metadata.get("observation_nodes", {})
+        snapshot_nodes = [observation_nodes.get(n, n) for n in snapshot_nodes]
+        snapshots = np.loadtxt(
+            table_path,
+            skiprows=1,
+            usecols=[0] + [columns.index(n) for n in snapshot_nodes],
+        )
         sequence = b.metadata.get(
             "sequence", [b.metadata] * (2 if b.metadata["repeat"] else 1)
         )
         for i, shot in enumerate(sequence):
+            origin = shot["accepted_start_ns"] + (
+                1200 * i if b.metadata["repeat"] else 0
+            )
+            before = snapshots[np.argmin(abs(snapshots[:, 0] - (origin - 30) * 1e-9))]
+            active = snapshots[np.argmin(abs(snapshots[:, 0] - (origin + 40) * 1e-9))]
+            # Equal bytes alone cannot prove the second request was accepted.
+            # Observe a fresh launch and the DONE=0/BUSY=1 handshake every shot.
+            assert logic(before[-1], b.vdd) == 0, (b.name, i, "not rearmed")
+            assert [logic(v, b.vdd) for v in active[-3:]] == [0, 1, 1], (
+                b.name,
+                i,
+                "missing fresh launch / BUSY handshake",
+            )
+            sample_ns = float(
+                re.search(
+                    rf"(?im)^\.meas tran raw{i}_0 FIND v\(uo_out_0\) AT=([\d.]+)n", deck
+                )[1]
+            )
+            sample = snapshots[np.argmin(abs(snapshots[:, 0] - sample_ns * 1e-9))]
+            voltages = sample[17:26] if shot["mode"] else sample[1:17]
             raw = decode(values, f"raw{i}", 8, b.vdd)
             flags = decode(values, f"status{i}", 3, b.vdd)
+            try:
+                bits = [logic(v, b.vdd) for v in voltages]
+                snapshot_code = 9 - sum(bits) if shot["mode"] else sum(bits)
+                snapshot_bad = snapshot_code == (
+                    9 if shot["mode"] else 16
+                ) or bits != sorted(bits, reverse=not shot["mode"])
+            except AssertionError:
+                # Rejected external shots may never clock these unreset flops.
+                # Their unused analog state must not become a valid code.
+                if shot["mode"] or not flags & 4:
+                    raise
+                bits = snapshot_code = snapshot_bad = None
             assert flags & 3 == 1, (b.name, "DONE/BUSY", flags)
             assert raw == decode(values, f"held{i}", 8, b.vdd), (
                 b.name,
@@ -180,7 +245,8 @@ def run(b, xschem=False):
             should_error = shot.get(
                 "error",
                 shot.get("timeout", False)
-                or (not shot["mode"] and shot["interval_ns"] >= 300),
+                or (not shot["mode"] and shot["interval_ns"] >= 300)
+                or (shot["mode"] and snapshot_bad),
             )
             if shot.get("boundary"):
                 should_error = bool(flags & 4)
@@ -193,14 +259,35 @@ def run(b, xschem=False):
                     previous,
                 )
             elif shot["mode"]:
-                assert raw <= 8, (b.name, "fine result", raw)
+                assert not snapshot_bad and raw == snapshot_code, (
+                    b.name,
+                    "fine encoding",
+                    raw,
+                    bits,
+                )
             else:
+                assert not snapshot_bad and raw & 15 == snapshot_code, (
+                    b.name,
+                    "medium encoding",
+                    raw,
+                    bits,
+                )
                 assert raw >> 4 == int(shot["interval_ns"] // 20) + 1, (
                     b.name,
                     "coarse result",
                     hex(raw),
                 )
-            shots.append({"raw": raw, "flags": flags})
+            shots.append(
+                {
+                    "raw": raw,
+                    "flags": flags,
+                    "captured_bits": bits,
+                    "snapshot_code": snapshot_code,
+                    "snapshot_invalid": snapshot_bad,
+                    "rearmed": True,
+                    "busy_observed": True,
+                }
+            )
             previous = raw
         if b.metadata["repeat"]:
             assert shots[0] == shots[1], (b.name, "repeat differs", shots)
@@ -222,7 +309,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "suite",
-        choices=["components", "system", "extended-system", "edge-cases", "all"],
+        choices=[
+            "components",
+            "system",
+            "extended-system",
+            "edge-cases",
+            "fine-sweep",
+            "all",
+        ],
     )
     ap.add_argument("--jobs", type=int, default=int(os.getenv("TDC_JOBS", "2")))
     args = ap.parse_args()
@@ -233,22 +327,42 @@ def main():
         benches = [b for b in benches if b.metadata.get("kind") == "system"]
     elif args.suite == "extended-system":
         benches = [
+            system_sequence(),
             system(name="system_repeat", repeat=True),
             system(mode=1, name="fine_repeat", repeat=True),
             system(name="system_timeout", timeout=True),
             system(name="system_late", interval=310),
-            system(name="system_edge", interval=299),
-            system_sequence(),
+            system(name="system_edge_settled", interval=299),
         ]
     elif args.suite == "edge-cases":
         boundary = system(name="system_aperture", interval=299.9)
         boundary.metadata["boundary"] = True
-        benches = [boundary, system(name="system_async_start", start_shift=11)]
+        early = system(name="system_start_aperture", interval=0.1)
+        early.metadata["boundary"] = True
+        short = system(name="system_short", interval=1)
+        short.metadata.update(
+            error=True,
+            known_limitation="At TT, 3.3 V, 25 C, the 1 ns STOP is missed during launch/acceptance settling; timeout must reject it.",
+        )
+        benches = [
+            boundary,
+            system(name="system_async_start", start_shift=11),
+            short,
+            system(name="system_short_valid", interval=5),
+            early,
+        ]
+    elif args.suite == "fine-sweep":
+        benches = [
+            system(mode=1, bias=v, name=f"system_fine_{v:.2f}".replace(".", "p"))
+            for v in (2.0, 2.2, 2.4, 2.6, 3.0)
+        ]
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         results = list(
             pool.map(
                 lambda b: run(
-                    b, xschem=args.suite not in ("extended-system", "edge-cases")
+                    b,
+                    xschem=args.suite
+                    not in ("extended-system", "edge-cases", "fine-sweep"),
                 ),
                 benches,
             )

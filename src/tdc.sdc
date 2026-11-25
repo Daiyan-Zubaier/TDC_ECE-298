@@ -1,6 +1,6 @@
 # GF26c, 50 MHz. The TDC comparison paths intentionally measure asynchronous
 # arrival times; their apertures and resolution are checked in transistor SPICE.
-source $::env(SCRIPTS_DIR)/base.sdc
+source [file join [file dirname [info script]] tdc_base.sdc]
 set_case_analysis 1 [get_ports ena]
 set_false_path -from [get_ports rst_n]
 set_false_path -from [get_ports {ui_in[6]}]

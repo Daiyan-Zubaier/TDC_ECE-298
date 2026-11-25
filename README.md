@@ -4,6 +4,8 @@ This project preserves the four-bit coarse counter, synchronous START / asynchro
 
 **Verilog in `src/` is the electrical source of truth.** Component and system transistor benches use the same generated definitions in `synth/`. Hand-drawn schematics are preserved as reference material. The fine demonstration is independent of the external coarse-medium measurement.
 
+**Layout:** [labeled floorplan](layout/routed/floorplan.png), [routed metal view](layout/routed/final/preview.png), and [deliverables / verification](layout/routed/README.md). Open the packaged layout with `make layout-final-open`.
+
 ```sh
 make doctor                         # report tools and PDK detection
 make setup                          # existing Docker flow; native option below
@@ -25,7 +27,8 @@ On a school VM, use `TDC_BACKEND=native` with user-installed tools and `PDK_ROOT
 | [Architecture](docs/architecture.md) / [pinout and operation](docs/info.md) | Modes, START timing, raw output, calibration |
 | [Verification and current results](docs/validation.md) | Executed checks, evidence classes, limitations |
 | [Physical requirements](docs/layout.md) / [constraints](docs/configuration.md) | Supply isolation, placement, extraction and signoff tasks |
+| [Beginner layout guide](docs/layout_guide/README.md) | Install/open Magic and the layout tools; step-by-step practice, VCTRL island, placement, routing and verification |
 | [Audit and discrepancies](docs/refactor_audit.md) | Original mismatches, changes, remaining concerns |
 | [Historical material](docs/legacy.md) | Original drawings and previous reports, clearly separated |
 
-`make help` lists every target. Current reproducible figures are generated into `reports/current/`; each has source measurements beside it. Original `reports/walkthrough/`, its ZIP and `reports/validation.json` remain historical evidence and are not current physical validation. This design has **no completed routed/extracted/DRC/LVS signoff**.
+`make help` lists every target. The full verification commands and limitations are in [validation.md](docs/validation.md); `make evidence` saves a compact checked snapshot in `reports/refactor_validation.json`. Current reproducible figures are generated into `reports/current/`; each has source measurements beside it. Original `reports/walkthrough/`, its ZIP and `reports/validation.json` remain historical evidence and are not current physical validation. The top-level block now has [completed routing and local physical verification](layout/routed/README.md), including DRC/LVS and extracted digital timing. Analog calibration, pad/power analysis and shuttle signoff remain.

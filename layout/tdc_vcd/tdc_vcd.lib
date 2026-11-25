@@ -1,4 +1,4 @@
-/* PLACEMENT ABSTRACT ONLY. No analog timing characterization in this file. */
+/* PLACEMENT ABSTRACT ONLY. No analog timing characterization in this file */
 library(tdc_vcd_reservation) {
  delay_model : table_lookup;
  input_threshold_pct_rise : 50;

@@ -5,8 +5,9 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from project import ROOT
-from benches import medium, fine, vcd
+from benches import medium, fine, vcd, system
 from simulate import run
+from numerics import evaluate as numerical_checks
 
 CORNERS = [("typical", 3.3, 25), ("ff", 3.6, -40), ("ss", 3.0, 125)]
 
@@ -104,6 +105,26 @@ def main():
         for b in jobs:
             b.step = 0.0025
             b.metadata["diagnostic"] = True
+        core = system(mode=1, name="system_fine_step_check")
+        core.step = 0.05
+        core.metadata["diagnostic"] = True
+        jobs.append(core)
+        capture = system(mode=1, name="system_fine_capture_step_check")
+        capture.step = 0.0125
+        capture.stop = 750
+        capture.metadata.update(
+            kind="system_capture",
+            diagnostic=True,
+            scope="Actual full-core capture at 12.5 ps maximum step; ends before controller completion.",
+        )
+        capture.measures = [
+            line
+            for line in capture.measures
+            if not any((" " + p) in line for p in ("raw0_", "status0_", "held0_"))
+        ]
+        for i in range(9):
+            capture.sample(f"comparison_{i}", f"xdut.demo_fine_{i}", 740)
+        jobs.append(capture)
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         results = list(pool.map(run, jobs))
     out = ROOT / "build/characterization"
@@ -138,6 +159,24 @@ def main():
             )
         )
     ).write_text(json.dumps(record, indent=2) + "\n")
+    if args.numerics:
+        compared = {r["name"]: r for r in results}
+        for name in ("vcd", "demo", "system_fine"):
+            path = ROOT / f"build/simulations/{name}/result.json"
+            if path.exists():
+                base = json.loads(path.read_text())
+                if (
+                    base["circuits"] == results[0]["circuits"]
+                    and base["pdk_models"] == results[0]["pdk_models"]
+                ):
+                    compared[name] = base
+        checks = numerical_checks(compared)
+        (out / "numerical_checks.json").write_text(json.dumps(checks, indent=2) + "\n")
+        print(json.dumps(checks, indent=2))
+        if any(c["status"] != "PASS" for c in checks.values()):
+            raise SystemExit(
+                "Numerical comparison failed or baseline is missing. Run current sim-components/sim-system first; inspect numerical_checks.json."
+            )
     print(
         f"PASS: {len(results)} transistor characterization points, retaining all raw data."
     )

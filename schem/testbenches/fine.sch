@@ -7,9 +7,10 @@ E {}
 T {Nine-stage Vernier and shared encoder} -300 -150 0 0 0.4 0.4 {}
 T {AUTHORITATIVE: generated Verilog circuits; TT / 3.3 V / 25 C; prelayout, ideal input and supply sources.} -300 -105 0 0 0.2 0.2 {}
 T {Run simulation, then click LOAD WAVES. Graphs reference actual saved ngspice nodes.} -300 -75 0 0 0.2 0.2 {}
+T {Input arrows mark sources in SIM code; output arrows mark observed outputs.} -300 -45 0 0 0.2 0.2 {}
 C {generated/tdc_vernier.sym} 0 0 0 0 {name=Xdut}
-C {lab_pin.sym} -180 0 0 0 {name=L_Xdut_0 lab=slow_in}
-C {lab_pin.sym} -180 24 0 0 {name=L_Xdut_1 lab=fast_in}
+C {ipin.sym} -180 0 0 0 {name=L_Xdut_0 lab=slow_in}
+C {ipin.sym} -180 24 0 0 {name=L_Xdut_1 lab=fast_in}
 C {lab_pin.sym} 180 0 2 0 {name=L_Xdut_2 lab=fine_0}
 C {lab_pin.sym} 180 24 2 0 {name=L_Xdut_3 lab=fine_1}
 C {lab_pin.sym} 180 48 2 0 {name=L_Xdut_4 lab=fine_2}
@@ -19,8 +20,8 @@ C {lab_pin.sym} 180 120 2 0 {name=L_Xdut_7 lab=fine_5}
 C {lab_pin.sym} 180 144 2 0 {name=L_Xdut_8 lab=fine_6}
 C {lab_pin.sym} 180 168 2 0 {name=L_Xdut_9 lab=fine_7}
 C {lab_pin.sym} 180 192 2 0 {name=L_Xdut_10 lab=fine_8}
-C {lab_pin.sym} -180 48 0 0 {name=L_Xdut_11 lab=VDD}
-C {lab_pin.sym} -180 72 0 0 {name=L_Xdut_12 lab=VSS}
+C {ipin.sym} -180 48 0 0 {name=L_Xdut_11 lab=VDD}
+C {ipin.sym} -180 72 0 0 {name=L_Xdut_12 lab=VSS}
 C {generated/fine_encoder.sym} 600 0 0 0 {name=Xencoder}
 C {lab_pin.sym} 420 0 0 0 {name=L_Xencoder_0 lab=fine_0}
 C {lab_pin.sym} 420 24 0 0 {name=L_Xencoder_1 lab=fine_1}
@@ -31,12 +32,12 @@ C {lab_pin.sym} 420 120 0 0 {name=L_Xencoder_5 lab=fine_5}
 C {lab_pin.sym} 420 144 0 0 {name=L_Xencoder_6 lab=fine_6}
 C {lab_pin.sym} 420 168 0 0 {name=L_Xencoder_7 lab=fine_7}
 C {lab_pin.sym} 420 192 0 0 {name=L_Xencoder_8 lab=fine_8}
-C {lab_pin.sym} 780 0 2 0 {name=L_Xencoder_9 lab=code_0}
-C {lab_pin.sym} 780 24 2 0 {name=L_Xencoder_10 lab=code_1}
-C {lab_pin.sym} 780 48 2 0 {name=L_Xencoder_11 lab=code_2}
-C {lab_pin.sym} 780 72 2 0 {name=L_Xencoder_12 lab=code_3}
-C {lab_pin.sym} 780 96 2 0 {name=L_Xencoder_13 lab=overflow}
-C {lab_pin.sym} 780 120 2 0 {name=L_Xencoder_14 lab=bubble}
+C {opin.sym} 780 0 0 0 {name=L_Xencoder_9 lab=code_0}
+C {opin.sym} 780 24 0 0 {name=L_Xencoder_10 lab=code_1}
+C {opin.sym} 780 48 0 0 {name=L_Xencoder_11 lab=code_2}
+C {opin.sym} 780 72 0 0 {name=L_Xencoder_12 lab=code_3}
+C {opin.sym} 780 96 0 0 {name=L_Xencoder_13 lab=overflow}
+C {opin.sym} 780 120 0 0 {name=L_Xencoder_14 lab=bubble}
 C {lab_pin.sym} 420 216 0 0 {name=L_Xencoder_15 lab=VDD}
 C {lab_pin.sym} 420 240 0 0 {name=L_Xencoder_16 lab=VSS}
 C {code.sym} -300 1500 0 0 {name=SIM only_toplevel=true value=".include pdk_models.spice
@@ -93,7 +94,7 @@ wrdata fine.dat v(slow_in) v(fast_in) v(xdut.slow_0) v(xdut.slow_1) v(xdut.slow_
 quit
 .endc
 "}
-C {launcher.sym} 0 334 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="xschem raw_read $netlist_dir/fine.raw tran"}
+C {launcher.sym} 0 334 0 0 {name=LOAD descr="LOAD WAVES" tclcommand="tdc_load_waves fine"}
 T {Input edges} 1200 -28 0 0 0.23 0.23 {}
 B 2 1200 0 2300 230 {flags=graph
 y1=0
