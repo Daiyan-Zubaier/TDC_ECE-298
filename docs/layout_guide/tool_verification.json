@@ -1,0 +1,97 @@
+{
+  "scope": "Tool installation and beginner exercises only; no completed TDC layout signoff",
+  "image": {
+    "tag": "ghcr.io/librelane/librelane:3.0.14",
+    "id": "sha256:f91b21d75f79871f9ccf37451020b5d2f7b3236881a997ff709c561e8280a30f",
+    "repo_digests": [
+      "ghcr.io/librelane/librelane@sha256:f91b21d75f79871f9ccf37451020b5d2f7b3236881a997ff709c561e8280a30f"
+    ]
+  },
+  "tools": {
+    "magic": {
+      "returncode": 0,
+      "version_output": "8.3.623"
+    },
+    "klayout": {
+      "returncode": 0,
+      "version_output": "KLayout 0.30.7"
+    },
+    "netgen": {
+      "returncode": 0,
+      "version_output": "Netgen 1.5.316 compiled on Tue Feb 10 11:09:08 UTC 2026\nWarning: netgen command 'format' use fully-qualified name '::netgen::format'\nWarning: netgen command 'global' use fully-qualified name '::netgen::global'"
+    },
+    "openroad": {
+      "returncode": 0,
+      "version_output": "dcf36133a369abc8f3c5e5738cd4d82e4903c0e0"
+    }
+  },
+  "pdk": "gf180mcuD / open_pdks 54435919abffb937387ec956209f9cf5fd2dfbee",
+  "smoke": {
+    "status": "PASS",
+    "workdir": "build/layout_tools/smoke_dyh2auik",
+    "wire_magic_drc": "0 errors",
+    "library_cell_lvs": "8 MOS devices match uniquely",
+    "klayout_gds_read": "PASS",
+    "placement_inventory": "PASS",
+    "scope": "Tool/PDK exercises only; neither VCTRL macro nor full-chip layout is validated."
+  },
+  "rc_practice": {
+    "resistor_entries": 31,
+    "capacitor_entries": 59,
+    "scope": "Entries verified; extraction accuracy and post-layout timing not certified"
+  },
+  "klayout_wire_drc": {
+    "variant": "D",
+    "report_files": 62,
+    "markers": 0,
+    "scope": "Default rule suite on wire/via exercise; not full-chip density/antenna signoff"
+  },
+  "gui": {
+    "magic": "Opened correct technology and wire exercise; exited normally",
+    "klayout": "Opened actual wire GDS; startup Tip dialog must be dismissed",
+    "openroad": "Opened actual checkpoint and rendered view; software GL/GLX warning retained"
+  },
+  "macro_file_protection_tests": "3 PASS",
+  "fixed_placement_helper": "Two existing cells fixed at their original legal positions in a separate candidate; original ODB untouched",
+  "pre_cts_loader": "PASS",
+  "images": {
+    "images/preliminary_placement.png": "7aa4a0f096fd900f194d8262f778ba8bb4cd3ac966328219d26d0dff80b42112",
+    "images/wire_lab_klayout.png": "b89ed76be16ec68f0aa32ce01951e17390ca91381d7994e381ab195a87baa008"
+  },
+  "extracted_simulation_guide": {
+    "scope": "Library delay-cell exercise and input-validation tests only; no completed TDC layout or full-system PEX validation",
+    "geometry": "Practice-exported dlya_inspection.gds, imported into a fresh Magic session",
+    "gds_sha256": "cd17160fbcb6caae37c67d142f2a1519d4d9fdcb09480a9a9135eeabd6cb0cd9",
+    "gds_lvs": "8 devices, 9 nets, circuits match uniquely",
+    "flat_rc_entries": {
+      "transistors": 8,
+      "resistors": 26,
+      "capacitors": 56
+    },
+    "max_step_ns": [
+      0.005,
+      0.0025
+    ],
+    "prelayout_delay_ps": [
+      323.7659,
+      323.7575
+    ],
+    "extracted_delay_ps": [
+      595.5766,
+      595.5917000000001
+    ],
+    "comparison_records": [
+      "build/extracted/guide_gds_comparison_v1/comparison.json",
+      "build/extracted/guide_gds_halfstep_v1/comparison.json"
+    ],
+    "mag_input": "Extraction helper also produced LVS/RC files from the installed full library .mag",
+    "input_tests": "4 PASS: port ordering/aliases, missing/collapsed ports, unsuitable circuit inputs, simulator diagnostics",
+    "worksheet": "85 protected cells selected from the existing inventory; no new placement claimed",
+    "sources": {
+      "scripts/simulate_extracted.py": "4662181bfcb24a4ee8aa34772bdfc90cea1d8dbd8d5e51b763e47e74ed762967",
+      "test/test_extracted.py": "525035251b77a97e3b15a8cc44fcf551088192c1c11afac850a5c413e282685d",
+      "docs/layout_guide/examples/extract_block.tcl": "beae58e6b1d4f4c4073c44d917083c0bcd20ffd035a3bdfefad6e40cdd32974b"
+    },
+    "routing": "CLI options checked against installed LibreLane; no full TDC routing run performed"
+  }
+}
