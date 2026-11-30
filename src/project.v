@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 `default_nettype none
 
 /** Tiny Tapeout interface for the coarse/medium TDC and internal fine demo */

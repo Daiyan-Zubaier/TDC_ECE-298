@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: © 2024 Tiny Tapeout
+# SPDX-License-Identifier: Apache-2.0
+
 """Raw CCCCMMMM protocol with synchronous START and behavioral delay models."""
 import cocotb
 from cocotb.clock import Clock

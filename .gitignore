@@ -29,6 +29,7 @@ venv/
 /runs/
 /tt
 /tt_submission/
+/src/user_config.json
 /src/config_merged.json
 
 # Digital simulation
@@ -102,3 +103,5 @@ venv/
 !/layout/tdc_vcd/final/extraction/*.sim
 
 src/runs/*
+
+/reports/

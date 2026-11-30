@@ -1,3 +1,5 @@
+![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+
 # GF180 raw TDC and internal Vernier demonstration
 
 This project preserves the four-bit coarse counter, synchronous START / asynchronous STOP, nine-stage fine Vernier, adjustable-supply delay generator, and eight-bit raw interface. MODE=0 returns `CCCCMMMM`; MODE=1 returns `0000FFFF`. DONE, BUSY and ERROR are UIO0–2. Calibration stays on the host. The intended Tiny Tapeout allocation is **1×2 tiles and one analog pin**, VCTRL on UA0, with a 50 MHz reference and the GF180MCU D 7-track standard-cell library.
@@ -32,3 +34,20 @@ On a school VM, use `TDC_BACKEND=native` with user-installed tools and `PDK_ROOT
 | [Historical material](docs/legacy.md) | Original drawings and previous reports, clearly separated |
 
 `make help` lists every target. The full verification commands and limitations are in [validation.md](docs/validation.md); `make evidence` saves a compact checked snapshot in `reports/refactor_validation.json`. Current reproducible figures are generated into `reports/current/`; each has source measurements beside it. Original `reports/walkthrough/`, its ZIP and `reports/validation.json` remain historical evidence and are not current physical validation. The top-level block now has [completed routing and local physical verification](layout/routed/README.md), including DRC/LVS and extracted digital timing. Analog calibration, pad/power analysis and shuttle signoff remain.
+
+## Optional VS Code dev container
+
+The original Tiny Tapeout `.devcontainer/` setup is available through VS Code's
+**Dev Containers: Reopen in Container** command. It provides the template's RTL
+simulation and editor tools. Its LibreLane 2.4.2 setup is retained from the
+template; the project's physical flow uses LibreLane 3.0.14 through `tools/`.
+For the full TDC toolchain and PDK setup, follow [environment setup](docs/environment.md).
+
+## Tiny Tapeout resources
+
+- [Tiny Tapeout](https://tinytapeout.com) and [FAQ](https://tinytapeout.com/faq/)
+- [Enable GitHub Pages for workflow results](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
+- [Digital design lessons](https://tinytapeout.com/digital_design/) and [semiconductor lessons](https://tinytapeout.com/siliwiz/)
+- [Community](https://tinytapeout.com/discord)
+- [Local hardening guide](https://www.tinytapeout.com/guides/local-hardening/)
+- [Shuttle submission](https://app.tinytapeout.com/)
