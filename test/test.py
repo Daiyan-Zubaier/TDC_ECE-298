@@ -104,7 +104,7 @@ async def test_project(dut):
     dut.rst_n.value=1
     await ClockCycles(dut.clk,22)
     assert int(dut.uio_out.value)==0 and int(dut.uo_out.value)==0
-    for delay in (.1,.4,.7,1.0):
+    for delay in (.1,.4,.7,1.0,1.6,1.9):  # 1.6/1.9 ns cover codes 10/12
         dut.ui_in.value=64;dut.demo_delay_ns.value=delay
         await ClockCycles(dut.clk,22)
         await launch(dut,64)

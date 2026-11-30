@@ -12,6 +12,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from project import ROOT, manifest, digest
 from calibration_report import generate as calibration_figures
+from benches import FINE_STAGES
 from simulate import VERIFICATION_SOURCES
 
 OUT = ROOT / "reports/current"
@@ -104,7 +105,7 @@ def main():
             inp = ("slow_in", "fast_in") if name == "fine" else ("launch", "delayed")
             for n in inp:
                 axs[0].plot(t, d[f"v({n})"], label=n)
-            for i in range(9):
+            for i in range(FINE_STAGES):
                 axs[1].plot(t, d[f"v(xdut.slow_{i})"], label=f"slow {i}", lw=0.9)
                 axs[1].plot(t, d[f"v(xdut.fast_{i})"], ls="--", lw=0.9)
                 axs[2].plot(t, d[f"v(fine_{i})"] + 4 * i, label=f"Q{i}", lw=1)
@@ -204,7 +205,7 @@ def main():
         fig.suptitle(title)
         save(fig, name + "_transient", r)
     # Stage edge times and differential propagation, not inferred resolution.
-    for kind, n in [("fine", 9), ("medium", 32)]:
+    for kind, n in [("fine", FINE_STAGES), ("medium", 32)]:
         r = defaults.get(kind)
         if not r:
             continue

@@ -2,6 +2,7 @@
 
 import matplotlib.pyplot as plt
 
+from benches import FINE_STAGES
 from decode_raw import decode_lut
 
 
@@ -14,7 +15,7 @@ def representatives(edges, count):
 
 
 def generate(results, bins, save, table):
-    fine_lut = representatives(bins.get("fine", {}).get("typical", []), 9)
+    fine_lut = representatives(bins.get("fine", {}).get("typical", []), FINE_STAGES)
     if fine_lut:
         rows = []
         for r in results:

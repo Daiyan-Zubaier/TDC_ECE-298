@@ -2,8 +2,8 @@
 """Apply reviewed, logic-equivalent drive-strength repairs before legalization.
 
 Run inside OpenROAD Python. Locate drivers through preserved nets or receiving
-pins: generated fanout buffer names change between placement runs. Reject
-unexpected topology or cell types rather than modifying an unrelated instance.
+pins: generated fanout buffer names change between placement runs. Anchors that no
+longer resolve are skipped and recorded; unexpected cell types are rejected.
 Never resize measurement cells or change their connections.
 """
 import argparse
@@ -94,30 +94,10 @@ def main():
     mode_buffer = optional_pin_driver("_11_", "A2", "mode_active")
     control_buffer = optional_pin_driver("controller/_214_", "A2", "controller/_062_")
 
-    def optional_fanout_buffer(instance_name, pin_name, expected_source):
-        """Return the buffer DRIVING the given sink pin's net, if that net is a
-        buffered copy of expected_source. Used to strengthen a second-level
-        high-fanout distribution buffer by the sink it feeds, independent of the
-        generated buffer instance name."""
-        instance = block.findInst(instance_name)
-        if instance is None:
-            return None
-        pin = instance.findITerm(pin_name)
-        if pin is None or pin.getNet() is None:
-            return None
-        outputs = [p for p in pin.getNet().getITerms() if str(p.getIoType()) == "OUTPUT"]
-        if len(outputs) != 1:
-            return None
-        drv = outputs[0].getInst()
-        if drv.getMaster().getName() not in (PREFIX + "buf_1", PREFIX + "buf_4"):
-            return None
-        if buffer_source(drv) != expected_source:
-            return None
-        return drv
-
-    # Second-level mode_active distribution buffer. For thirteen stages the wider
-    # fine decoder enlarges this fanout, so the leaf buffer must also be strong.
-    mode_fanout_leaf = optional_fanout_buffer("controller/_199_", "A1", "mode_active")
+    # Second-level mode_active distribution buffer (the one driving _199_/A1).
+    # For thirteen stages the wider fine decoder enlarges this fanout, so the
+    # leaf buffer must also be strong.
+    mode_fanout_leaf = optional_pin_driver("controller/_199_", "A1", "mode_active")
 
     candidates = (
         (optional_net_driver("arm_n"), "and3_1", "and3_4"),

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import re
 import numpy as np
-from benches import system
+from benches import system, FINE_STAGES
 from project import digest, manifest, pdk_root
 import simulate
 
@@ -31,7 +31,7 @@ b.bitcheck('reset_data', [f'uo_out_{i}' for i in range(8)], 30, 0)
 b.bitcheck('before_launch', ['xdut.start_launched'], 380, 0)
 b.bitcheck('after_launch', ['xdut.start_launched'], 450, 1)
 b.bitcheck('busy', ['uio_out_0','uio_out_1'], 450, 2)
-for i in range(9):
+for i in range(FINE_STAGES):
     b.sample(f'comparison_{i}', f'xdut.demo_fine_{i}', 480)
 export = json.loads(a.circuit.with_name('export.json').read_text())
 observations = {'v(xdut.'+alias.lower()+')':'v(xdut.'+node.lower()+')'
