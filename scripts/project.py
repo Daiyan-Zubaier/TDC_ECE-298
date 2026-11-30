@@ -9,7 +9,7 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 SC = "gf180mcu_fd_sc_mcu7t5v0"
-TOP = "tt_um_daiyan_elisa_tdc"
+TOP = "tt_um_tdc"
 
 
 def digest(path):

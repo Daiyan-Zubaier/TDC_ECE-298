@@ -346,7 +346,7 @@ C139 Z.n6 VGND 0.2386f
 
 
 * Routed interconnect RC + vendor transistor cells + extracted VCTRL.
-.subckt tt_um_daiyan_elisa_tdc_routed ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VPWR VGND
+.subckt tt_um_tdc_routed ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VPWR VGND
 Xcell0 n1974 n286 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 Xcell1 n291 n290 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 Xcell2 n282 n1929 n1884 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__and2_1
@@ -7500,4 +7500,4 @@ Cwire4972 n2123 VGND 0.000232385p
 Cwire4973 n1580 VGND 0.000333055p
 Cwire4974 n1502 VGND 0.000502662p
 Cwire4975 n2148 VGND 0.000574032p
-.ends tt_um_daiyan_elisa_tdc_routed
+.ends tt_um_tdc_routed

@@ -40,7 +40,7 @@ These files define circuits or their interfaces; opening one does not run a test
 | [medium_delay_line.sch](../schem/medium_delay_line.sch) | Sixteen-tap teaching medium chain with sampled outputs. The actual chip STOP endpoint is implemented in [tdc_frontend.v](../src/tdc_frontend.v), with two delay cells per sampled region. |
 | [fine_delay_line.sch](../schem/fine_delay_line.sch) | Nine slow/fast Vernier stages and their flip-flops. The first physical comparator is named `D8`; demo labeling maps it to `q[0]`. |
 | [inv_vtc.sch](../schem/inv_vtc.sch) | Transistor inverter used by `inv_test.sch`. |
-| [tdc_core.sym](../schem/tdc_core.sym) | Interface to the synthesized `tt_um_daiyan_tdc` SPICE hierarchy, including UI, UO, UIO and UA buses. |
+| [tdc_core.sym](../schem/tdc_core.sym) | Interface to the synthesized `tt_um_tdc` SPICE hierarchy, including UI, UO, UIO and UA buses. |
 | [tdc_vcd.sym](../schem/tdc_vcd.sym) | Hierarchical interface for `tdc_vcd.sch`: input `I`, control supply `VCTRL`, output `Z`, core supply `VPWR` and ground `VGND`. |
 | [medium_delay_line.sym](../schem/medium_delay_line.sym) | Hierarchical interface for the teaching medium chain. |
 | [fine_delay_line.sym](../schem/fine_delay_line.sym) | Hierarchical interface for the Vernier chain. |

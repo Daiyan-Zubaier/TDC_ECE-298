@@ -96,8 +96,8 @@ plan.update(refinement='9.52/10.08 um fast-chain pitch; alternating comparator/s
             relocated_taps=taps, source_state=str(a.state.resolve()),
             source_odb_sha256=hashlib.sha256(Path(state['odb']).read_bytes()).hexdigest())
 (a.out/'placement.json').write_text(json.dumps(plan,indent=2)+'\n')
-odb_path = (a.out/'tt_um_daiyan_elisa_tdc.odb').resolve()
-def_path = (a.out/'tt_um_daiyan_elisa_tdc.def').resolve()
+odb_path = (a.out/'tt_um_tdc.odb').resolve()
+def_path = (a.out/'tt_um_tdc.def').resolve()
 odb.write_db(db,str(odb_path))
 odb.write_def(block,str(def_path))
 state.update(odb=str(odb_path), **{'def':str(def_path)})

@@ -29,7 +29,7 @@ def main():
     export = json.loads(a.circuit.with_name('export.json').read_text())
     observations = {'v(xdut.' + alias.lower() + ')': 'v(xdut.' + node.lower() + ')'
                     for alias, node in export['probe_nodes'].items()}
-    ports = manifest()['modules']['tt_um_daiyan_elisa_tdc']['ports']
+    ports = manifest()['modules']['tt_um_tdc']['ports']
     benches = {
         'external': lambda: system(name='routed_external'),
         'fine': lambda: system(mode=1, name='routed_fine'),
@@ -52,7 +52,7 @@ def main():
                 + '.include pdk_models.spice\n'
                 + f'.lib "{pdk_root()}/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" diode_{b.corner}\n'
                 + circuit + '\n' + b.body(include=False)
-                + 'Xdut ' + ' '.join(nets[p] for p in ports) + ' tt_um_daiyan_elisa_tdc_routed\n'
+                + 'Xdut ' + ' '.join(nets[p] for p in ports) + ' tt_um_tdc_routed\n'
                 + b.simulation() + '.end\n')
         deck = re.sub(r'v\([^)]+\)', lambda m: observations.get(m[0].lower(), m[0]), deck,
                       flags=re.IGNORECASE)

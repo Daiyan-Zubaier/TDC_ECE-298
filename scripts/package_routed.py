@@ -42,8 +42,8 @@ protocol = ET.parse(a.evidence/'protocol.xml').getroot()
 assert not protocol.findall('.//failure') and not protocol.findall('.//error')
 assert len(protocol.findall('.//testcase')) == 2
 sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
-stage_sources = {'gds/tt_um_daiyan_elisa_tdc.gds':Path(state['gds']),
-                 'lef/tt_um_daiyan_elisa_tdc.lef':a.lef} if a.stage_views else {}
+stage_sources = {'gds/tt_um_tdc.gds':Path(state['gds']),
+                 'lef/tt_um_tdc.lef':a.lef} if a.stage_views else {}
 for name, source in stage_sources.items():
     target = ROOT/name
     assert not target.exists() or sha(target) == sha(source), ('Existing staged view differs; preserve/review it first', str(target))
@@ -95,11 +95,11 @@ def copy(source, destination):
     copies[destination] = dict(source=str(source), sha256=sha(source))
 for name in ('gds', 'def', 'odb', 'lef', 'pnl', 'nl', 'sdc', 'spice'):
     suffix = {'pnl':'pnl.v', 'nl':'nl.v'}.get(name, name)
-    copy(a.lef if name == 'lef' else state[name], 'tt_um_daiyan_elisa_tdc.'+suffix)
+    copy(a.lef if name == 'lef' else state[name], 'tt_um_tdc.'+suffix)
 for corner, source in state['spef'].items():
-    copy(source, f'spef/tt_um_daiyan_elisa_tdc.{corner.removesuffix("_*")}.spef')
+    copy(source, f'spef/tt_um_tdc.{corner.removesuffix("_*")}.spef')
 for corner, source in state['sdf'].items():
-    copy(source, f'sdf/tt_um_daiyan_elisa_tdc.{corner}.sdf')
+    copy(source, f'sdf/tt_um_tdc.{corner}.sdf')
 copy(state_path, 'flow_state.json')
 copy(a.run/'resolved.json', 'resolved_config.json')
 for directory in a.run.glob('*-openroad-stapostpnr'):
@@ -116,7 +116,7 @@ copy(a.evidence/'geometry.json','geometry.json')
 copy(a.evidence/'odb.json','odb.json')
 copy(a.evidence/'preservation.json','preservation.json')
 copy(a.circuit.parent/'export.json','routed_spice_inputs.json')
-copy(a.circuit,'tt_um_daiyan_elisa_tdc_routed_rc.spice')
+copy(a.circuit,'tt_um_tdc_routed_rc.spice')
 copy(a.simulations/'verification.json','routed_simulations.json')
 for name in by_name:
     for filename in (name+'.spice', name+'.log', 'pdk_models.spice', 'result.json', 'routed_inputs.json'):

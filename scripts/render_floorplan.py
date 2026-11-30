@@ -23,7 +23,7 @@ for path in (lef, ROOT / "layout/tdc_vcd/final/tdc_vcd.lef"):
         size = re.search(r"SIZE\s+([\d.]+)\s+BY\s+([\d.]+)", body)
         if size:
             sizes[name] = tuple(map(float, size.groups()))
-source = (final / "tt_um_daiyan_elisa_tdc.def").read_text()
+source = (final / "tt_um_tdc.def").read_text()
 units = int(re.search(r"UNITS DISTANCE MICRONS (\d+)", source)[1])
 die = re.search(r"DIEAREA\s+\(\s*(\d+)\s+(\d+)\s*\)\s+\(\s*(\d+)\s+(\d+)\s*\)", source)
 x0, y0, x1, y1 = [int(v) / units for v in die.groups()]

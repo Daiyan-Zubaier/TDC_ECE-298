@@ -3,7 +3,7 @@
 set -euo pipefail
 repo=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 cd "$repo"
-export TDC_CHECK_ODB=${TDC_CHECK_ODB:-build/layout/latest/tt_um_daiyan_elisa_tdc.odb}
+export TDC_CHECK_ODB=${TDC_CHECK_ODB:-build/layout/latest/tt_um_tdc.odb}
 test -f "$TDC_CHECK_ODB" || { echo 'Missing ODB; run make layout-start first.' >&2; exit 1; }
 mkdir -p build/layout_audit
 if command -v "${OPENROAD:-openroad}" >/dev/null; then

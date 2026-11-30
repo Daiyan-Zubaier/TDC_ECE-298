@@ -137,8 +137,8 @@ Open the reported final GDS with `./tools/layout klayout <actual-gds-path>`. Exp
 For structural checks, use the reported netlist/ODB paths explicitly:
 
 ```sh
-make physical-check NETLISTS=prebuilt PLACED_NETLIST=src/runs/YOUR_RUN/YOUR_STAGE/tt_um_daiyan_elisa_tdc.pnl.v
-TDC_CHECK_ODB=src/runs/YOUR_RUN/YOUR_STAGE/tt_um_daiyan_elisa_tdc.odb make power-check
+make physical-check NETLISTS=prebuilt PLACED_NETLIST=src/runs/YOUR_RUN/YOUR_STAGE/tt_um_tdc.pnl.v
+TDC_CHECK_ODB=src/runs/YOUR_RUN/YOUR_STAGE/tt_um_tdc.odb make power-check
 ```
 
 Replace `YOUR_RUN/YOUR_STAGE` with paths printed by your state; they are placeholders, not executable filenames. The standard audit tools write into `build/layout_audit/`, so archive that directory by candidate before checking another revision. Their structural/power checks remain useful after routing. `scripts/layout_audit.py` currently invokes `OpenROAD.STAMidPNR`: its placement-oriented timing result does **not** replace final STA that actually reads the routed SPEF. Keep and inspect the resumed flow's final extraction/STA reports as well.

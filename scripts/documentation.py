@@ -44,7 +44,7 @@ def save(fig, name):
 
 def placement(record):
     checkpoint = ROOT/record['placement']['checkpoint']
-    text = (checkpoint/'tt_um_daiyan_elisa_tdc.def').read_text()
+    text = (checkpoint/'tt_um_tdc.def').read_text()
     units = int(re.search(r'UNITS DISTANCE MICRONS (\d+)', text)[1])
     pdk = Path(os.environ.get('PDK_ROOT', str(Path.home()/'.local/share/tdc-tools/pdk')))/'gf180mcuD'
     lef = (pdk/'libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef').read_text()

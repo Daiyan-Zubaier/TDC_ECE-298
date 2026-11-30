@@ -1,4 +1,4 @@
-cp 'src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_daiyan_elisa_tdc.pnl.v' test/gate_level_netlist.v
+cp 'src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_tdc.pnl.v' test/gate_level_netlist.v
 ./tools/run make -C test GATES=yes COCOTB_RESULTS_FILE=results_placed.xml
 make: Entering directory '/work/test'
 rm -f results_placed.xml

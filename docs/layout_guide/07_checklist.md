@@ -37,8 +37,8 @@ The real VCTRL island and complete parent block are now routed. The [routed evid
 The existing manual GitHub flow expects:
 
 ```text
-gds/tt_um_daiyan_elisa_tdc.gds
-lef/tt_um_daiyan_elisa_tdc.lef
+gds/tt_um_tdc.gds
+lef/tt_um_tdc.lef
 src/tapeout_interface.v
 info.yaml
 ```

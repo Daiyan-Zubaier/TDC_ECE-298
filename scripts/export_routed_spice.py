@@ -160,7 +160,7 @@ assert used_pins == set(pins), ('Unknown SPEF pins', set(pins) - used_pins)
 assert set(ports) <= set(bt_nodes), ('Unknown SPEF ports', set(ports) - set(bt_nodes))
 
 manifest = json.loads((ROOT / 'synth/manifest.json').read_text())
-canonical_ports = manifest['modules']['tt_um_daiyan_elisa_tdc']['ports']
+canonical_ports = manifest['modules']['tt_um_tdc']['ports']
 canonical_name = lambda n: re.sub(r'\[(\d+)\]', r'_\1', n)
 physical_ports = {canonical_name(k): v for k, v in bt_nodes.items()}
 assert set(canonical_ports) == set(physical_ports)
@@ -180,8 +180,8 @@ for name, value in probe_sources.items():
 # Observe the real driver nodes directly through this name map. Adding hundreds
 # of unity-gain probe sources needlessly enlarges and ill-conditions the matrix.
 lines = ['* Routed interconnect RC + vendor transistor cells + extracted VCTRL.',
-         '.subckt tt_um_daiyan_elisa_tdc_routed ' + ' '.join(canonical_ports),
-         *cell_lines, *rc_lines, '.ends tt_um_daiyan_elisa_tdc_routed']
+         '.subckt tt_um_tdc_routed ' + ' '.join(canonical_ports),
+         *cell_lines, *rc_lines, '.ends tt_um_tdc_routed']
 (a.out / 'circuit.spice').write_text(macro.read_text() + '\n' + '\n'.join(lines) + '\n')
 report = dict(classification=__doc__.split('\n\n')[0], supplies='Ideal outside extracted VCTRL macro',
               spef_nets=len(net_records), spef_instance_pins=len(pins), spef_ports=len(ports),

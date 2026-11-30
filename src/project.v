@@ -1,7 +1,7 @@
 `default_nettype none
 
 /** Tiny Tapeout interface for the coarse/medium TDC and internal fine demo */
-module tt_um_daiyan_elisa_tdc (
+module tt_um_tdc (
 `ifdef USE_POWER_PINS
     inout wire VPWR,
     inout wire VGND,

@@ -119,8 +119,8 @@
         "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
         "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
         "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-        "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-        "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+        "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+        "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
       }
     },
     "simulations": {
@@ -745,8 +745,8 @@
             "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
             "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
             "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-            "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-            "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+            "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+            "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
           },
           "pdk": {
             "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
@@ -1420,8 +1420,8 @@
             "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
             "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
             "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-            "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-            "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+            "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+            "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
           },
           "pdk": {
             "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
@@ -2107,8 +2107,8 @@
             "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
             "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
             "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-            "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-            "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+            "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+            "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
           },
           "pdk": {
             "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
@@ -2808,8 +2808,8 @@
             "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
             "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
             "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-            "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-            "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+            "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+            "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
           },
           "pdk": {
             "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
@@ -3483,8 +3483,8 @@
             "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
             "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
             "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-            "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-            "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+            "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+            "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
           },
           "pdk": {
             "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
@@ -4152,8 +4152,8 @@
           "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
           "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
           "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-          "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-          "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+          "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+          "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
         },
         "pdk": {
           "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
@@ -4236,8 +4236,8 @@
         }
       },
       "files": {
-        "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds": "c33b3d32eadf1ac840517a65484b6b81ffcbc1c9efabdc419e5e6b99458e7c02",
-        "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/interface_lef_v6/tt_um_daiyan_elisa_tdc.lef": "cbb34b8e90208082d3aa4c3d054e071ab6378b7eab3b5b96ea5ef0f11469f494",
+        "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_tdc.gds": "c33b3d32eadf1ac840517a65484b6b81ffcbc1c9efabdc419e5e6b99458e7c02",
+        "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/interface_lef_v6/tt_um_tdc.lef": "cbb34b8e90208082d3aa4c3d054e071ab6378b7eab3b5b96ea5ef0f11469f494",
         "/home/daiyan-zubaier/code/TDC_ECE-298/tt/tech/gf180mcuD/def/analog/tt_analog_1x2.def": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
         "/home/daiyan-zubaier/code/TDC_ECE-298/info.yaml": "785e0bbeda2304de827e400170d4c77206f084e05be1bde13004837cf62beb25",
         "/home/daiyan-zubaier/code/TDC_ECE-298/src/tapeout_interface.v": "d8dcb2347b798664d2f0228ff32c1f467af0d8e5ba2a43ddb594b4a0237b95c0",
@@ -4622,84 +4622,84 @@
     "tools/layout-requirements.txt": "a04bcbff43ddb0ccd0a00fc14436436f4bbec8e205e4ac32ac4a4c6f48c1533c"
   },
   "artifacts": {
-    "tt_um_daiyan_elisa_tdc.gds": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds",
+    "tt_um_tdc.gds": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_tdc.gds",
       "sha256": "c33b3d32eadf1ac840517a65484b6b81ffcbc1c9efabdc419e5e6b99458e7c02"
     },
-    "tt_um_daiyan_elisa_tdc.def": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/18-odb-cellfrequencytables/tt_um_daiyan_elisa_tdc.def",
+    "tt_um_tdc.def": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/18-odb-cellfrequencytables/tt_um_tdc.def",
       "sha256": "f95d6e87e723531772ef0c28484ad45c8aa5a7fcd0ef53e916382f47864fff94"
     },
-    "tt_um_daiyan_elisa_tdc.odb": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/18-odb-cellfrequencytables/tt_um_daiyan_elisa_tdc.odb",
+    "tt_um_tdc.odb": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/18-odb-cellfrequencytables/tt_um_tdc.odb",
       "sha256": "824cc2a16b32dd94a4afb8ef8e4dcbd5a7271d72e465b4a0856da9d0049c4a16"
     },
-    "tt_um_daiyan_elisa_tdc.lef": {
-      "source": "build/routed_tdc/interface_lef_v6/tt_um_daiyan_elisa_tdc.lef",
+    "tt_um_tdc.lef": {
+      "source": "build/routed_tdc/interface_lef_v6/tt_um_tdc.lef",
       "sha256": "cbb34b8e90208082d3aa4c3d054e071ab6378b7eab3b5b96ea5ef0f11469f494"
     },
-    "tt_um_daiyan_elisa_tdc.pnl.v": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_daiyan_elisa_tdc.pnl.v",
+    "tt_um_tdc.pnl.v": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_tdc.pnl.v",
       "sha256": "5aaf12839d9aff6eca9b09a4316d58683149bf89d37792820ec9a0a034dc5ecc"
     },
-    "tt_um_daiyan_elisa_tdc.nl.v": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_daiyan_elisa_tdc.nl.v",
+    "tt_um_tdc.nl.v": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_tdc.nl.v",
       "sha256": "c83f7a648d4dd02f1b6510115b4168523d8da669c4ce4da91c4996bd61e55e93"
     },
-    "tt_um_daiyan_elisa_tdc.sdc": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_daiyan_elisa_tdc.sdc",
+    "tt_um_tdc.sdc": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_tdc.sdc",
       "sha256": "988d73b2a242904bb38e7263e09e77890eb04a08cacf989c3b151249f8053c60"
     },
-    "tt_um_daiyan_elisa_tdc.spice": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/29-magic-spiceextraction/tt_um_daiyan_elisa_tdc.spice",
+    "tt_um_tdc.spice": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/29-magic-spiceextraction/tt_um_tdc.spice",
       "sha256": "2775193c87a64bccf33bf6c0a74e1c34a3e7fa35e22a8f390acffb5369a9c4c1"
     },
-    "spef/tt_um_daiyan_elisa_tdc.nom.spef": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/19-openroad-rcx/nom/tt_um_daiyan_elisa_tdc.nom.spef",
+    "spef/tt_um_tdc.nom.spef": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/19-openroad-rcx/nom/tt_um_tdc.nom.spef",
       "sha256": "1f2f5bda65979db652ce54c80e0b4f7b71125a3a13c32eb8e054f4f1bdb637e2"
     },
-    "spef/tt_um_daiyan_elisa_tdc.min.spef": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/19-openroad-rcx/min/tt_um_daiyan_elisa_tdc.min.spef",
+    "spef/tt_um_tdc.min.spef": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/19-openroad-rcx/min/tt_um_tdc.min.spef",
       "sha256": "bae894cd55c31cff8742a00d6f92da8152435b6640d031668e85ff9ff693e207"
     },
-    "spef/tt_um_daiyan_elisa_tdc.max.spef": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/19-openroad-rcx/max/tt_um_daiyan_elisa_tdc.max.spef",
+    "spef/tt_um_tdc.max.spef": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/19-openroad-rcx/max/tt_um_tdc.max.spef",
       "sha256": "cb39c288d4382231f0923c3a733131c6c8ff81048d92c51e2817475b1e388ca3"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.nom_tt_025C_3v30.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/nom_tt_025C_3v30/tt_um_daiyan_elisa_tdc__nom_tt_025C_3v30.sdf",
+    "sdf/tt_um_tdc.nom_tt_025C_3v30.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/nom_tt_025C_3v30/tt_um_tdc__nom_tt_025C_3v30.sdf",
       "sha256": "e194af4451d1274c668888b4bc6e526a86fdef3997fcf4240dc2fe0d3c17b6e7"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.nom_ss_125C_3v00.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/nom_ss_125C_3v00/tt_um_daiyan_elisa_tdc__nom_ss_125C_3v00.sdf",
+    "sdf/tt_um_tdc.nom_ss_125C_3v00.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/nom_ss_125C_3v00/tt_um_tdc__nom_ss_125C_3v00.sdf",
       "sha256": "7337d0ac10664264487c432b42e7bc1c7eefae63fa8d6de876ebd9a138377fbf"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.nom_ff_n40C_3v60.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/nom_ff_n40C_3v60/tt_um_daiyan_elisa_tdc__nom_ff_n40C_3v60.sdf",
+    "sdf/tt_um_tdc.nom_ff_n40C_3v60.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/nom_ff_n40C_3v60/tt_um_tdc__nom_ff_n40C_3v60.sdf",
       "sha256": "33bd648cc91fd560adc7185a98b892887f566ab4ed56e4b728300cfba53896a6"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.min_tt_025C_3v30.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/min_tt_025C_3v30/tt_um_daiyan_elisa_tdc__min_tt_025C_3v30.sdf",
+    "sdf/tt_um_tdc.min_tt_025C_3v30.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/min_tt_025C_3v30/tt_um_tdc__min_tt_025C_3v30.sdf",
       "sha256": "a74ae22af89f73ab133b6a6370f8ba16bbd43d3e17253603c306daed2e59852e"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.min_ss_125C_3v00.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/min_ss_125C_3v00/tt_um_daiyan_elisa_tdc__min_ss_125C_3v00.sdf",
+    "sdf/tt_um_tdc.min_ss_125C_3v00.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/min_ss_125C_3v00/tt_um_tdc__min_ss_125C_3v00.sdf",
       "sha256": "2a7133a048a4f7fbf64b4a9ace51c8d6148acc7a5ad90b1d19cbc70cdfd54def"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.min_ff_n40C_3v60.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/min_ff_n40C_3v60/tt_um_daiyan_elisa_tdc__min_ff_n40C_3v60.sdf",
+    "sdf/tt_um_tdc.min_ff_n40C_3v60.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/min_ff_n40C_3v60/tt_um_tdc__min_ff_n40C_3v60.sdf",
       "sha256": "3deceac970583bff47ccc2d371e052d16f4c2b992e0ff17ef161d3396cf37775"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.max_tt_025C_3v30.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/max_tt_025C_3v30/tt_um_daiyan_elisa_tdc__max_tt_025C_3v30.sdf",
+    "sdf/tt_um_tdc.max_tt_025C_3v30.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/max_tt_025C_3v30/tt_um_tdc__max_tt_025C_3v30.sdf",
       "sha256": "f498427790ebdfa07e28bb2cdfb972307dd58d52de4070dd42bea0708ed187df"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.max_ss_125C_3v00.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/max_ss_125C_3v00/tt_um_daiyan_elisa_tdc__max_ss_125C_3v00.sdf",
+    "sdf/tt_um_tdc.max_ss_125C_3v00.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/max_ss_125C_3v00/tt_um_tdc__max_ss_125C_3v00.sdf",
       "sha256": "15e077fc789390acfc18f6bfee4631e509ba9614c706e76a6822c6e2872badef"
     },
-    "sdf/tt_um_daiyan_elisa_tdc.max_ff_n40C_3v60.sdf": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/max_ff_n40C_3v60/tt_um_daiyan_elisa_tdc__max_ff_n40C_3v60.sdf",
+    "sdf/tt_um_tdc.max_ff_n40C_3v60.sdf": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/20-openroad-stapostpnr/max_ff_n40C_3v60/tt_um_tdc__max_ff_n40C_3v60.sdf",
       "sha256": "df342df808863d418b6d64ecdb71a6fa583b0120c44a21060cdeaa87a7a6dd79"
     },
     "flow_state.json": {
@@ -5302,256 +5302,256 @@
       "source": "src/runs/tdc_routed_v6/27-magic-drc/reports/drc.magic.rpt",
       "sha256": "eb0805d24674e62c81a4791320aae6643d282022f7efe804c71b9fb2a15ffe60"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_antenna.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_antenna.lyrdb",
+    "klayout_drc/tt_um_tdc_antenna.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_antenna.lyrdb",
       "sha256": "157ce8d52d2b3bc578d619ca5de53eb8bf33b22662c0262e0cf437feb0da46c4"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_comp.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_comp.lyrdb",
+    "klayout_drc/tt_um_tdc_comp.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_comp.lyrdb",
       "sha256": "fdb9fcec3c3e4fc81b64a616a474b3bd2df9d1d7a60cf2a100bffd3775683d86"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_contact.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_contact.lyrdb",
+    "klayout_drc/tt_um_tdc_contact.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_contact.lyrdb",
       "sha256": "f33b4989a57b6dbd8d8ad483e49cbe64e7ea61838be6b0a23b930ef1a2770d50"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_contact_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_contact_split.lyrdb",
+    "klayout_drc/tt_um_tdc_contact_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_contact_split.lyrdb",
       "sha256": "9a97a4e218fe29edbd07aec8216e23f76528df28bc17f47c42a4449795312089"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_cup.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_cup.lyrdb",
+    "klayout_drc/tt_um_tdc_cup.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_cup.lyrdb",
       "sha256": "6b155a28ec242349698e07ebd1867aa500c20981649c840d34dcfc278562a0fc"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dnwell.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dnwell.lyrdb",
+    "klayout_drc/tt_um_tdc_dnwell.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dnwell.lyrdb",
       "sha256": "bf84225abd115c79dfc7d62a61c564223f27f41cd3f59b9354d108c617897be2"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dnwell_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dnwell_split.lyrdb",
+    "klayout_drc/tt_um_tdc_dnwell_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dnwell_split.lyrdb",
       "sha256": "968344b8068e4570726ba7dfc2f02b13f0c534dd0d5e8b61de77a6cedacd8499"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_drc_bjt.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_drc_bjt.lyrdb",
+    "klayout_drc/tt_um_tdc_drc_bjt.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_drc_bjt.lyrdb",
       "sha256": "79dd09ec619fe9ed7b5dd10779e81a9fdc2e00ea958e266a170062985d7aa916"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dualgate.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dualgate.lyrdb",
+    "klayout_drc/tt_um_tdc_dualgate.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dualgate.lyrdb",
       "sha256": "7eb4da034e9b691fb63060d292ae274b86cc55b12a5ee97688bca7ff9259d770"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_comp.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_comp.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_comp.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_comp.lyrdb",
       "sha256": "bf73ad973137b451ee6b1bc32cbc47b5d8f13ef08f96e53975ac00687d4593b3"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_exclude.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_exclude.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_exclude.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_exclude.lyrdb",
       "sha256": "26f538fbb5c486019a56946befdc23ff3bbdaced4b36a631d96177132319c415"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_metal1.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_metal1.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_metal1.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_metal1.lyrdb",
       "sha256": "e3468da0b72b2a42f16e234e1afcc8bb85a39c23fadc2ee8d68cb1cb532fc053"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_metal2.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_metal2.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_metal2.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_metal2.lyrdb",
       "sha256": "21b9c9175dc5f0cae3562c7a7848d08c7e8ab6829e81f103eef19e8f6bac3c51"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_metal3.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_metal3.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_metal3.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_metal3.lyrdb",
       "sha256": "d07050b7d7d3845d2b18ac6c7dd7872e4f7fb9c6d55a2e0da595fba83dbe55f3"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_metal4.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_metal4.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_metal4.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_metal4.lyrdb",
       "sha256": "d02122895cc0c274ccbd0f950823dbfdb735534d83143a830f5859d02dae50ed"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_metal5.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_metal5.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_metal5.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_metal5.lyrdb",
       "sha256": "283f171631a8c63eb5f9374bba357edfc9c4aef5c3b13ab035efd4351f9b6d68"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_dummy_poly2.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_dummy_poly2.lyrdb",
+    "klayout_drc/tt_um_tdc_dummy_poly2.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_dummy_poly2.lyrdb",
       "sha256": "369d7d8b0495443d98ba696da994964447c39d5b0440cb61c87b42694ff50464"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_efuse.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_efuse.lyrdb",
+    "klayout_drc/tt_um_tdc_efuse.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_efuse.lyrdb",
       "sha256": "2604522abd940545310f86c319c7a49f95074e9730a551a4b46780ffa6022dc5"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_esd.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_esd.lyrdb",
+    "klayout_drc/tt_um_tdc_esd.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_esd.lyrdb",
       "sha256": "69ff90304ea312f20cb5de489135c85626bba1e8b32257e85001489d995e939a"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_geom.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_geom.lyrdb",
+    "klayout_drc/tt_um_tdc_geom.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_geom.lyrdb",
       "sha256": "d7915b4ab2a9fb01dd33dc3f36eb176decb908a88f8c4616949c4cedd0ca4168"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_guard_ring.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_guard_ring.lyrdb",
+    "klayout_drc/tt_um_tdc_guard_ring.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_guard_ring.lyrdb",
       "sha256": "7db422f6ec58cf6eff222a802025042752c903128f02852f5b9c028ab3843c09"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_hres.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_hres.lyrdb",
+    "klayout_drc/tt_um_tdc_hres.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_hres.lyrdb",
       "sha256": "c00dd94b9ab221283c4d0dbe116c204cd4a460116ff50c3044e9c32143902257"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_ldnmos.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_ldnmos.lyrdb",
+    "klayout_drc/tt_um_tdc_ldnmos.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_ldnmos.lyrdb",
       "sha256": "19e48bff401bcfbc82b44efd2add81ddd716355921c5152dce892b40c62d49a2"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_ldnmos_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_ldnmos_split.lyrdb",
+    "klayout_drc/tt_um_tdc_ldnmos_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_ldnmos_split.lyrdb",
       "sha256": "0da9ac56450874f37daf5b6b87f42043bcaeb03f619ef14f7cd733e427ac6be6"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_ldpmos.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_ldpmos.lyrdb",
+    "klayout_drc/tt_um_tdc_ldpmos.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_ldpmos.lyrdb",
       "sha256": "6899994ea861ea789b87271d9fa7c3988cbdf58c9bfe0703985c1a7c6fc316c1"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_ldpmos_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_ldpmos_split.lyrdb",
+    "klayout_drc/tt_um_tdc_ldpmos_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_ldpmos_split.lyrdb",
       "sha256": "f826b264c5979af0025a6686173dd4e1b873570521b5aff99dea5aa8b2d4417b"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_lres.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_lres.lyrdb",
+    "klayout_drc/tt_um_tdc_lres.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_lres.lyrdb",
       "sha256": "0e3adf28e9aba4d46c9bc44e127371491735624a9e115154eaf274c802c72cf3"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_lvpwell.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_lvpwell.lyrdb",
+    "klayout_drc/tt_um_tdc_lvpwell.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_lvpwell.lyrdb",
       "sha256": "3b0734ed40acec5d3cbe90c57e4d8e34338a0beddca0646c3e748f45221010eb"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_lvpwell_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_lvpwell_split.lyrdb",
+    "klayout_drc/tt_um_tdc_lvpwell_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_lvpwell_split.lyrdb",
       "sha256": "66ff208a522696fee48a6a3706b442cfd398e7a5ce3293b5878bf484c18a56bd"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_lvs_bjt.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_lvs_bjt.lyrdb",
+    "klayout_drc/tt_um_tdc_lvs_bjt.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_lvs_bjt.lyrdb",
       "sha256": "8a07f13f357ea58953ad0080bff784e34d49454c4fef52854f91367cb58e88af"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_mcell.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_mcell.lyrdb",
+    "klayout_drc/tt_um_tdc_mcell.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_mcell.lyrdb",
       "sha256": "9e1be89e8d9cf53bb2ebb59a3a0ed60ebfa9095cb4bd77b5b197bfbe9755d186"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metal1.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metal1.lyrdb",
+    "klayout_drc/tt_um_tdc_metal1.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metal1.lyrdb",
       "sha256": "652d128d0384bd70720d58982f2541cefedce8a8e8b19574f6157058d682a621"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metal1_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metal1_split.lyrdb",
+    "klayout_drc/tt_um_tdc_metal1_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metal1_split.lyrdb",
       "sha256": "2bfc2cbb7603126a62155e033021983195d32ed990013c793964c688e0f3959c"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metal2.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metal2.lyrdb",
+    "klayout_drc/tt_um_tdc_metal2.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metal2.lyrdb",
       "sha256": "3a4b267e16c72775f3ccb5f8468b7ee71cad2d5f034f98af9d655d2d3334711f"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metal3.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metal3.lyrdb",
+    "klayout_drc/tt_um_tdc_metal3.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metal3.lyrdb",
       "sha256": "4bfa2eb528d65e11bd8f4997a5cc20cf298d265dfe17b74deefc47f195af1e7d"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metal4.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metal4.lyrdb",
+    "klayout_drc/tt_um_tdc_metal4.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metal4.lyrdb",
       "sha256": "181a4d73356d7183efaaa8fcb06a471019d4093eeb8033aecfe6db49eb2ccd9b"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metal5.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metal5.lyrdb",
+    "klayout_drc/tt_um_tdc_metal5.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metal5.lyrdb",
       "sha256": "085453d74157f038f71565aa4bf83f681557377f731b455647eee1962c927491"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metaltop.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metaltop.lyrdb",
+    "klayout_drc/tt_um_tdc_metaltop.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metaltop.lyrdb",
       "sha256": "ad2ce5a03a6e94543eada004eeb02886caa1361f25ff927c21c3ade94008dade"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_metaltop_30k.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_metaltop_30k.lyrdb",
+    "klayout_drc/tt_um_tdc_metaltop_30k.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_metaltop_30k.lyrdb",
       "sha256": "31e004203e97bd30438aa00a5e8a1e3e8455c870e479e0d50ab02cb887c1eeb6"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_mim_a.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_mim_a.lyrdb",
+    "klayout_drc/tt_um_tdc_mim_a.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_mim_a.lyrdb",
       "sha256": "22798a541a96fd836e5225a097f6e6406d586cf11837626ed1ba7a1f219afb89"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_mim_b.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_mim_b.lyrdb",
+    "klayout_drc/tt_um_tdc_mim_b.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_mim_b.lyrdb",
       "sha256": "c88ae6d5e8ac6d114c71024e9b730d41899ef7ac312972c52a45fb1db08b3a57"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_nat.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_nat.lyrdb",
+    "klayout_drc/tt_um_tdc_nat.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_nat.lyrdb",
       "sha256": "dbf749fa4a8d34f4aadd8ceb8bc3656fc72bb5d869aea30492292a8006a136af"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_nat_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_nat_split.lyrdb",
+    "klayout_drc/tt_um_tdc_nat_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_nat_split.lyrdb",
       "sha256": "3974c260108a653ca22afd5138a12c408fffb533a5cef438def372daa9c49b34"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_nplus.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_nplus.lyrdb",
+    "klayout_drc/tt_um_tdc_nplus.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_nplus.lyrdb",
       "sha256": "a7c7b3b34489a8edd4214ed04ac6b6841a1923ddb59c26d2800ae5ef24e6e11f"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_nwell.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_nwell.lyrdb",
+    "klayout_drc/tt_um_tdc_nwell.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_nwell.lyrdb",
       "sha256": "d2304a1d140d8213c589c47c8c6712ee6a74810b0af0812f606464524f14c38e"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_nwell_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_nwell_split.lyrdb",
+    "klayout_drc/tt_um_tdc_nwell_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_nwell_split.lyrdb",
       "sha256": "b615d43de5cc48a2670de932b0cd6ff636df6aabf592cc7ae1ba97c5b666f20e"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_otp_mk.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_otp_mk.lyrdb",
+    "klayout_drc/tt_um_tdc_otp_mk.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_otp_mk.lyrdb",
       "sha256": "f00589f4ab839eb46f58114b3100a890e8ec40cf3f5895e4ed8d289ce7da15a9"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_poly2.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_poly2.lyrdb",
+    "klayout_drc/tt_um_tdc_poly2.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_poly2.lyrdb",
       "sha256": "b80a779b07560ced0849b7e2e2e8ffcb9f8a422cc7c3772e20cce554a47fe2a8"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_pplus.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_pplus.lyrdb",
+    "klayout_drc/tt_um_tdc_pplus.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_pplus.lyrdb",
       "sha256": "6355b5464bcd63c1cc73db7fb3719d84eaa67a38c36e5a6710e6dacce7c2a634"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_pres.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_pres.lyrdb",
+    "klayout_drc/tt_um_tdc_pres.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_pres.lyrdb",
       "sha256": "67245c74ba666b8155252a959ec33961bc45e9fec83d65bd384608bd9375e73e"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_sab.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_sab.lyrdb",
+    "klayout_drc/tt_um_tdc_sab.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_sab.lyrdb",
       "sha256": "d2baa79c5dfc79b9fa0cb5aa8c51e13505bb61ba4a30e3c0dcbc20ceedae202d"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_sram_3p3.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_sram_3p3.lyrdb",
+    "klayout_drc/tt_um_tdc_sram_3p3.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_sram_3p3.lyrdb",
       "sha256": "5f6cc12047516ba3c42e3532f3dbf81820ad6b6048b53e4bb8d3ee01b50c1b11"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_sram_5p0.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_sram_5p0.lyrdb",
+    "klayout_drc/tt_um_tdc_sram_5p0.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_sram_5p0.lyrdb",
       "sha256": "113a7099161dab24d9a34eb6f5a3ad2c035c1cc1ef975c1a397dc6893796df0e"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via1.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via1.lyrdb",
+    "klayout_drc/tt_um_tdc_via1.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via1.lyrdb",
       "sha256": "f053638e239efac1112f44c7b941ecbaf6cd6c17e0620194ce2bebba92d1881c"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via1_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via1_split.lyrdb",
+    "klayout_drc/tt_um_tdc_via1_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via1_split.lyrdb",
       "sha256": "5c970263ce3762f76254883abc7c8b6acfe2aea38a7b01721361ade351c2f0e9"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via2.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via2.lyrdb",
+    "klayout_drc/tt_um_tdc_via2.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via2.lyrdb",
       "sha256": "86d15f1a2ec4a75facfc7b434ee7484f29077a75d07c5b746f94506624e5fd63"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via2_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via2_split.lyrdb",
+    "klayout_drc/tt_um_tdc_via2_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via2_split.lyrdb",
       "sha256": "04ae793fe7e5232525e89a92a8bb09bc16a87c00e8d4c11984a02c0cb5fbe1e4"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via3.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via3.lyrdb",
+    "klayout_drc/tt_um_tdc_via3.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via3.lyrdb",
       "sha256": "e24992ac1ed4fffc294832f91d9012f7e6cf19964a28422c177233c94010867f"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via3_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via3_split.lyrdb",
+    "klayout_drc/tt_um_tdc_via3_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via3_split.lyrdb",
       "sha256": "0d15fd7d7a3ba88b422727f4f25890cf20991d442b33620d064d2c0855723fc7"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via4.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via4.lyrdb",
+    "klayout_drc/tt_um_tdc_via4.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via4.lyrdb",
       "sha256": "eb32a1c8b9858f84ea983c1304e9372b645cf7dff115f9e770396d5438ac3ab8"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via4_split.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via4_split.lyrdb",
+    "klayout_drc/tt_um_tdc_via4_split.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via4_split.lyrdb",
       "sha256": "795ea2fa7b03b33eec5c855506a4130ab2b124e09b16353e3a129f35cb3d5c33"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_via5.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_via5.lyrdb",
+    "klayout_drc/tt_um_tdc_via5.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_via5.lyrdb",
       "sha256": "b709d9c816b776738a21112cc446f02edea8fa4fd4d0ae000c18e513d37d2aa3"
     },
-    "klayout_drc/tt_um_daiyan_elisa_tdc_ymtp_mk.lyrdb": {
-      "source": "build/routed_tdc/evidence_v6/drc/tt_um_daiyan_elisa_tdc_ymtp_mk.lyrdb",
+    "klayout_drc/tt_um_tdc_ymtp_mk.lyrdb": {
+      "source": "build/routed_tdc/evidence_v6/drc/tt_um_tdc_ymtp_mk.lyrdb",
       "sha256": "317ddefe67e3724001c0b2bf88e9fab059fa8e2c9c393789e9bc0751b2db8656"
     },
     "klayout_drc.log": {
@@ -5574,7 +5574,7 @@
       "source": "build/routed_tdc/spice_route_v6/export.json",
       "sha256": "71e79fe01bb0892300111953ea1c30307232dbda19f5414efc026617211a4940"
     },
-    "tt_um_daiyan_elisa_tdc_routed_rc.spice": {
+    "tt_um_tdc_routed_rc.spice": {
       "source": "build/routed_tdc/spice_route_v6/circuit.spice",
       "sha256": "675d5a776493ae146927f243a8bc15603c1a9baf6691f6304602c8c07b09971d"
     },
@@ -5739,7 +5739,7 @@
       "sha256": "f73a1c547adcb921a0cd9af60ea66dfc408efecfe46ac3602cb9b2fd196807e5"
     },
     "lef_check.json": {
-      "source": "build/routed_tdc/interface_lef_v6/tt_um_daiyan_elisa_tdc.lef_check.json",
+      "source": "build/routed_tdc/interface_lef_v6/tt_um_tdc.lef_check.json",
       "sha256": "3fa1be706f770c03e4df7d5f4c828de38de6f917f0277ab836a19e0f463eb21f"
     },
     "interface_checks.json": {
@@ -5864,12 +5864,12 @@
     }
   },
   "staged_views": {
-    "gds/tt_um_daiyan_elisa_tdc.gds": {
-      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds",
+    "gds/tt_um_tdc.gds": {
+      "source": "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_tdc.gds",
       "sha256": "c33b3d32eadf1ac840517a65484b6b81ffcbc1c9efabdc419e5e6b99458e7c02"
     },
-    "lef/tt_um_daiyan_elisa_tdc.lef": {
-      "source": "build/routed_tdc/interface_lef_v6/tt_um_daiyan_elisa_tdc.lef",
+    "lef/tt_um_tdc.lef": {
+      "source": "build/routed_tdc/interface_lef_v6/tt_um_tdc.lef",
       "sha256": "cbb34b8e90208082d3aa4c3d054e071ab6378b7eab3b5b96ea5ef0f11469f494"
     }
   }

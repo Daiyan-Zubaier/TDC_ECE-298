@@ -9,8 +9,8 @@
     "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
     "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
     "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-    "synth/tt_um_daiyan_elisa_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
-    "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+    "synth/tt_um_tdc.spice": "bf077d278e5b44f3e4b2c9d979e70e918e0fd47db7c4bef0ea698b97e88de2d1",
+    "synth/tt_um_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
   },
   "electrical_scope": "prelayout standard-cell transistors, explicit supplies; no pad or routing parasitics",
   "modules": {
@@ -3886,7 +3886,7 @@
         "VGND"
       ]
     },
-    "tt_um_daiyan_elisa_tdc": {
+    "tt_um_tdc": {
       "directions": {
         "VGND": "inout",
         "VPWR": "inout",
@@ -7073,5 +7073,5 @@
     "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
   },
   "tool": "Yosys 0.33 (git sha1 2584903a060)",
-  "top": "tt_um_daiyan_elisa_tdc"
+  "top": "tt_um_tdc"
 }

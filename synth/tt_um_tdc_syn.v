@@ -2553,7 +2553,7 @@ module therm_encoder(therm, code, overflow, bubble, VPWR, VGND);
   assign i[0] = 1'h1;
 endmodule
 
-module tt_um_daiyan_elisa_tdc(VPWR, VGND, ui_in, uo_out, uio_in, uio_out, uio_oe, ua, ena, clk, rst_n);
+module tt_um_tdc(VPWR, VGND, ui_in, uo_out, uio_in, uio_out, uio_oe, ua, ena, clk, rst_n);
   wire _000_;
   wire _001_;
   wire _002_;

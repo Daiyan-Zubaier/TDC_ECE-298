@@ -1,5 +1,5 @@
 * GENERATED from authoritative Verilog; make synth. Do not edit.
-.subckt tt_um_daiyan_elisa_tdc ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VPWR VGND
+.subckt tt_um_tdc ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VPWR VGND
 Vwire_uio_out_3 uio_out_3 VGND 0
 Vwire_uio_out_4 uio_out_4 VGND 0
 Vwire_uio_out_5 uio_out_5 VGND 0
@@ -206,4 +206,4 @@ Xcontroller_stop_decoder_encoder stop_medium_0 stop_medium_1 stop_medium_2 stop_
 Xdemo_vernier demo_launch demo_delayed demo_fine_0 demo_fine_1 demo_fine_2 demo_fine_3 demo_fine_4 demo_fine_5 demo_fine_6 demo_fine_7 demo_fine_8 VPWR VGND tdc_vernier
 Xstimulus demo_launch ua_0 demo_delayed VPWR VGND tdc_vcd
 Xstop_endpoint ui_in_1 _abc_2588_logic_and__work_src_project_v_142_11_Y arm_n clk coarse_0 coarse_1 coarse_2 coarse_3 stop_launched stop_captured_raw stop_coarse_0 stop_coarse_1 stop_coarse_2 stop_coarse_3 stop_medium_0 stop_medium_1 stop_medium_2 stop_medium_3 stop_medium_4 stop_medium_5 stop_medium_6 stop_medium_7 stop_medium_8 stop_medium_9 stop_medium_10 stop_medium_11 stop_medium_12 stop_medium_13 stop_medium_14 stop_medium_15 VPWR VGND tdc_frontend
-.ends tt_um_daiyan_elisa_tdc
+.ends tt_um_tdc

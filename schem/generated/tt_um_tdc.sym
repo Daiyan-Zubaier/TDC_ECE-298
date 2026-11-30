@@ -1,13 +1,13 @@
 v {xschem version=3.4.4 file_version=1.2}
 G {}
 K {type=primitive
-format="@name @pinlist tt_um_daiyan_elisa_tdc"
+format="@name @pinlist tt_um_tdc"
 template="name=X1"}
 V {}
 S {}
 E {}
 B 4 -160 -40 160 696 {fill=false}
-T {tt_um_daiyan_elisa_tdc} -150 -32 0 0 0.22 0.22 {}
+T {tt_um_tdc} -150 -32 0 0 0.22 0.22 {}
 T {@name} -150 -62 0 0 0.2 0.2 {}
 L 4 -180 0 -160 0 {}
 B 5 -182.5 -2.5 -177.5 2.5 {name=ui_in_0 dir=in}

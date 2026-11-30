@@ -39,7 +39,7 @@ def main():
     # Paths are passed inside a Yosys script (not interpolated into shell code).
     macro_path = ROOT / 'layout/tdc_vcd/macro.json'
     macro_lib = ROOT / json.loads(macro_path.read_text())['lib'] if macro_path.exists() else ROOT / 'layout/tdc_vcd/tdc_vcd.lib'
-    commands = f'read_liberty -lib "{lib}"\nread_liberty -lib "{macro_lib}"\nread_verilog "{args.netlist.resolve()}"\nhierarchy -top tt_um_daiyan_elisa_tdc\nwrite_json "{out}/physical.json"\n'
+    commands = f'read_liberty -lib "{lib}"\nread_liberty -lib "{macro_lib}"\nread_verilog "{args.netlist.resolve()}"\nhierarchy -top tt_um_tdc\nwrite_json "{out}/physical.json"\n'
     ys = out / "physical.ys"
     ys.write_text(commands)
     subprocess.run(
@@ -55,7 +55,7 @@ def main():
         stdout=subprocess.DEVNULL,
     )
     allcells = json.loads((out / "physical.json").read_text())["modules"][
-        "tt_um_daiyan_elisa_tdc"
+        "tt_um_tdc"
     ]["cells"]
     # Flatten only for comparison; the canonical generated design keeps hierarchy.
     # Yosys resolves port aliases before emitting the comparison JSON.
@@ -71,7 +71,7 @@ def main():
         stdout=subprocess.DEVNULL,
     )
     golden_top = json.loads((out / "golden_flat.json").read_text())["modules"][
-        "tt_um_daiyan_elisa_tdc"
+        "tt_um_tdc"
     ]["cells"]
     for ep in ("stop_endpoint", "demo_vernier"):
         golden = {
@@ -96,7 +96,7 @@ def main():
         print(
             f"PASS: {ep}: {len(actual)} original cells, identical types and internal signal connections"
         )
-    top = json.loads((out / "physical.json").read_text())["modules"]["tt_um_daiyan_elisa_tdc"]
+    top = json.loads((out / "physical.json").read_text())["modules"]["tt_um_tdc"]
     for name, inn, outn in [
         ("boundary_start", "start_launched_raw", "start_launched"),
         ("boundary_stop", "stop_captured_raw", "stop_captured"),

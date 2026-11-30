@@ -22,8 +22,8 @@
     }
   },
   "files": {
-    "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds": "c33b3d32eadf1ac840517a65484b6b81ffcbc1c9efabdc419e5e6b99458e7c02",
-    "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/interface_lef_v6/tt_um_daiyan_elisa_tdc.lef": "cbb34b8e90208082d3aa4c3d054e071ab6378b7eab3b5b96ea5ef0f11469f494",
+    "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_tdc.gds": "c33b3d32eadf1ac840517a65484b6b81ffcbc1c9efabdc419e5e6b99458e7c02",
+    "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/interface_lef_v6/tt_um_tdc.lef": "cbb34b8e90208082d3aa4c3d054e071ab6378b7eab3b5b96ea5ef0f11469f494",
     "/home/daiyan-zubaier/code/TDC_ECE-298/tt/tech/gf180mcuD/def/analog/tt_analog_1x2.def": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
     "/home/daiyan-zubaier/code/TDC_ECE-298/info.yaml": "785e0bbeda2304de827e400170d4c77206f084e05be1bde13004837cf62beb25",
     "/home/daiyan-zubaier/code/TDC_ECE-298/src/tapeout_interface.v": "d8dcb2347b798664d2f0228ff32c1f467af0d8e5ba2a43ddb594b4a0237b95c0",

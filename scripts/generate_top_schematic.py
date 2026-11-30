@@ -7,7 +7,7 @@ if __name__ == "__main__":
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 header='v {xschem version=3.4.4 file_version=1.2\n}\nG {}\n'
-fmt='@name @@UI[0:7] @@UO[0:7] @@UIO_IN[0:7] @@UIO_OUT[0:7] @@UIO_OE[0:7] @@UA[0:7] @@ENA @@CLK @@RST_N VDD VSS tt_um_daiyan_elisa_tdc'
+fmt='@name @@UI[0:7] @@UO[0:7] @@UIO_IN[0:7] @@UIO_OUT[0:7] @@UIO_OE[0:7] @@UA[0:7] @@ENA @@CLK @@RST_N VDD VSS tt_um_tdc'
 s=header+'K {type=primitive\nformat="'+fmt+'"\ntemplate="name=XDUT"}\nV {}\nS {}\nE {}\n'
 s+='B 4 -150 -180 150 180 {fill=false}\nT {GF180 RAW 4-BIT TDC} -135 -45 0 0 0.25 0.25 {}\nT {@name} -35 -205 0 0 0.25 0.25 {}\n'
 pins=[('UI[0:7]','in',-170,-140),('UIO_IN[0:7]','in',-170,-80),('ENA','in',-170,20),('CLK','in',-170,80),('RST_N','in',-170,140),('UO[0:7]','out',170,-120),('UIO_OUT[0:7]','out',170,0),('UIO_OE[0:7]','out',170,120)]

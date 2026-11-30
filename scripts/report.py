@@ -21,13 +21,13 @@ def read(path):
 def main():
     OUT.mkdir(exist_ok=True)
     baseline = read(OUT/'data/architecture_baseline.json')['immediate_predecessor']
-    modules = read(ROOT/'build/synth/tt_um_daiyan_elisa_tdc.json')['modules']
+    modules = read(ROOT/'build/synth/tt_um_tdc.json')['modules']
 
     def leaves(name):
         return sum(leaves(c['type']) if c['type'] in modules and not int(modules[c['type']].get('attributes', {}).get('blackbox', '0'), 2) else 1
                    for c in modules[name]['cells'].values())
 
-    count = leaves('tt_um_daiyan_elisa_tdc')
+    count = leaves('tt_um_tdc')
     digital = {}
     for name in ('rtl', 'mapped', 'placed'):
         path = ROOT/f'test/results_{name}.xml'

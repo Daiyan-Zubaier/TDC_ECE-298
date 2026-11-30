@@ -1,6 +1,6 @@
 # Authoritative design and simulation workflow
 
-The external architecture and pinout are unchanged. `info.yaml` declares Analog, 1×2, one analog pin, 50 MHz, and `tt_um_daiyan_tdc`. Source lists are checked by `scripts/audit.py`. The custom-GDS submission workflow stays manual and requires actual top-level GDS/LEF; placement abstracts are not fabrication data.
+The external architecture and pinout are unchanged. `info.yaml` declares Analog, 1×2, one analog pin, 50 MHz, and `tt_um_tdc`. Source lists are checked by `scripts/audit.py`. The custom-GDS submission workflow stays manual and requires actual top-level GDS/LEF; placement abstracts are not fabrication data.
 
 ## Repository map
 
@@ -20,7 +20,7 @@ src/                       authoritative behavioral and structural Verilog
   tapeout_interface.v      interface-only custom-GDS packaging stub
   config.json, *.sdc       physical-flow settings and constraints
 synth/                     checked generated electrical definitions
-  *_syn.v                  complete mapped hierarchy (tt_um_daiyan_tdc_syn.v)
+  *_syn.v                  complete mapped hierarchy (tt_um_tdc_syn.v)
   *.spice                  one definition per authoritative module
   tdc_bundle.spice          complete project include closure (no PDK models)
   tdc_vcd_blackbox.v        generated placement interface, never electrical model

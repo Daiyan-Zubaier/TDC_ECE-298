@@ -1,4 +1,4 @@
-module tt_um_daiyan_elisa_tdc (clk,
+module tt_um_tdc (clk,
     ena,
     rst_n,
     ua,
@@ -5104,16 +5104,16 @@ module tt_um_daiyan_elisa_tdc (clk,
  gf180mcu_fd_sc_mcu7t5v0__dffq_1 \stop_endpoint/medium/banks[9].medium_sample  (.D(\stop_endpoint/medium/taps[19] ),
     .CLK(stop_captured_raw),
     .Q(\stop_medium[9] ));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc (.ZN(net));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_27 (.ZN(net27));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_28 (.ZN(net28));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_29 (.ZN(net29));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_30 (.ZN(net30));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_31 (.ZN(net31));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_32 (.ZN(net32));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_33 (.ZN(net33));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_34 (.ZN(net34));
- gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_daiyan_elisa_tdc_35 (.ZN(net35));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc (.ZN(net));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_27 (.ZN(net27));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_28 (.ZN(net28));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_29 (.ZN(net29));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_30 (.ZN(net30));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_31 (.ZN(net31));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_32 (.ZN(net32));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_33 (.ZN(net33));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_34 (.ZN(net34));
+ gf180mcu_fd_sc_mcu7t5v0__tiel tt_um_tdc_35 (.ZN(net35));
  gf180mcu_fd_sc_mcu7t5v0__buf_4 wire21 (.I(net22),
     .Z(net21));
  assign uio_oe[0] = ena;

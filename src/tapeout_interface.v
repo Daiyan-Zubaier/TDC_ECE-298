@@ -1,6 +1,6 @@
 /** Port-only view for the custom GDS. Use project.v for simulation */
 `default_nettype none
-module tt_um_daiyan_elisa_tdc (
+module tt_um_tdc (
     inout wire VPWR,
     inout wire VGND,
     input wire [7:0] ui_in,

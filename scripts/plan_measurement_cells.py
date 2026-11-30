@@ -113,8 +113,8 @@ report = dict(cells=plan, protected_cells=len(plan), overlap_check="PASS",
               source_state=str(args.state.resolve()), source_odb_sha256=hashlib.sha256(Path(state["odb"]).read_bytes()).hexdigest(),
               reuse="Three-row repeated-stage pattern from origin/medium-line-layout; no old GDS imported")
 (out / "placement.json").write_text(json.dumps(report, indent=2)+"\n")
-odb.write_db(db, str(out / "tt_um_daiyan_elisa_tdc.odb"))
-odb.write_def(block, str(out / "tt_um_daiyan_elisa_tdc.def"))
-state.update(odb=str(out / "tt_um_daiyan_elisa_tdc.odb"), **{"def":str(out / "tt_um_daiyan_elisa_tdc.def")})
+odb.write_db(db, str(out / "tt_um_tdc.odb"))
+odb.write_def(block, str(out / "tt_um_tdc.def"))
+state.update(odb=str(out / "tt_um_tdc.odb"), **{"def":str(out / "tt_um_tdc.def")})
 (out / "state.json").write_text(json.dumps(state, indent=2)+"\n")
 print(f"PASS: fixed {len(plan)} critical cells with no fixed-cell/tap/macro overlap: {out}")

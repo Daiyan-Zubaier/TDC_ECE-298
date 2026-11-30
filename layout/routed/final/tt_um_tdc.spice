@@ -1,4 +1,4 @@
-* NGSPICE file created from tt_um_daiyan_elisa_tdc.ext - technology: gf180mcuD
+* NGSPICE file created from tt_um_tdc.ext - technology: gf180mcuD
 
 * Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__fillcap_16 abstract view
 .subckt gf180mcu_fd_sc_mcu7t5v0__fillcap_16 VDD VNW VPW VSS
@@ -272,7 +272,7 @@
 .subckt gf180mcu_fd_sc_mcu7t5v0__oai211_2 A1 A2 B C ZN VDD VNW VPW VSS
 .ends
 
-.subckt tt_um_daiyan_elisa_tdc VGND VPWR clk ena rst_n ua[0] ua[1] ua[2] ua[3] ua[4] ua[5]
+.subckt tt_um_tdc VGND VPWR clk ena rst_n ua[0] ua[1] ua[2] ua[3] ua[4] ua[5]
 + ua[6] ua[7] ui_in[0] ui_in[1] ui_in[2] ui_in[3] ui_in[4] ui_in[5] ui_in[6] ui_in[7]
 + uio_in[0] uio_in[1] uio_in[2] uio_in[3] uio_in[4] uio_in[5] uio_in[6] uio_in[7]
 + uio_oe[0] uio_oe[1] uio_oe[2] uio_oe[3] uio_oe[4] uio_oe[5] uio_oe[6] uio_oe[7]
@@ -580,7 +580,7 @@ Xcontroller_stop_decoder_encoder__115_ controller_stop_decoder_encoder__165_/A1 
 XFILLER_64_174 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_2
 XTAP_TAPCELL_ROW_35_501 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
 XFILLER_37_300 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_2
-Xtt_um_daiyan_elisa_tdc_30 uio_oe[7] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_30 uio_oe[7] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 Xcontroller__219_ controller__174_/B controller__263_/A3 controller__219_/A3 controller__224_/A2
 + VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__nand3_1
 XFILLER_18_591 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_4
@@ -700,7 +700,7 @@ Xcontroller_stop_decoder_encoder__114_ controller_stop_decoder_encoder__166_/A1 
 XFILLER_77_492 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_64
 XTAP_TAPCELL_ROW_35_502 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
 XFILLER_37_345 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_4
-Xtt_um_daiyan_elisa_tdc_31 uio_out[3] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_31 uio_out[3] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 Xcontroller__218_ controller__245_/A1 uio_oe[2] controller__245_/A3 controller__219_/A3
 + VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__nand3_1
 XFILLER_33_562 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_32
@@ -813,7 +813,7 @@ Xcontroller_stop_decoder_encoder__113_ controller_stop_decoder_encoder__154_/A1 
 + controller_stop_decoder_encoder__113_/B controller_stop_decoder_encoder__123_/A1
 + VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__oai21_1
 XTAP_TAPCELL_ROW_9_280 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
-Xtt_um_daiyan_elisa_tdc_32 uio_out[4] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_32 uio_out[4] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 XFILLER_52_349 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_4
 XTAP_TAPCELL_ROW_35_503 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
 Xcontroller__217_ controller__291_/Q controller__178_/B controller__232_/B1 VPWR VPWR
@@ -927,7 +927,7 @@ Xcontroller_stop_decoder_encoder__112_ controller_stop_decoder_encoder__151_/A2 
 + controller_stop_decoder_encoder__113_/B VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__nand2_1
 XTAP_TAPCELL_ROW_9_281 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
 XFILLER_80_604 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
-Xtt_um_daiyan_elisa_tdc_33 uio_out[5] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_33 uio_out[5] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 XFILLER_60_350 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_4
 XFILLER_52_317 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_32
 XTAP_TAPCELL_ROW_35_504 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
@@ -991,7 +991,7 @@ XFILLER_54_209 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_8
 XFILLER_35_456 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_2
 XFILLER_35_489 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
 XTAP_TAPCELL_ROW_72_2_877 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
-Xtt_um_daiyan_elisa_tdc uio_oe[3] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc uio_oe[3] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 XPHY_EDGE_ROW_79_Left_159 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__endcap
 XFILLER_64_518 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_4
 XFILLER_44_253 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
@@ -1036,7 +1036,7 @@ Xcontroller_stop_decoder_encoder__111_ controller_stop_decoder_encoder__125_/B c
 XFILLER_49_142 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_64
 XPHY_EDGE_ROW_32_Left_113 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__endcap
 XFILLER_37_337 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_8
-Xtt_um_daiyan_elisa_tdc_34 uio_out[6] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_34 uio_out[6] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 Xcontroller__215_ _12_/S controller__244_/A1 controller__216_/B VPWR VPWR VGND VGND
 + gf180mcu_fd_sc_mcu7t5v0__nand2_1
 XTAP_TAPCELL_ROW_43_571 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
@@ -1145,7 +1145,7 @@ XFILLER_65_603 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_2
 XFILLER_45_360 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
 XFILLER_37_349 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
 XTAP_TAPCELL_ROW_35_506 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
-Xtt_um_daiyan_elisa_tdc_35 uio_out[7] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_35 uio_out[7] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 Xcontroller__145_ controller__145_/I controller__198_/A2 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 Xcontroller__214_ controller__214_/A1 controller__214_/A2 controller__214_/B1 controller__214_/B2
 + controller__274_/D VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__oai22_1
@@ -1461,7 +1461,7 @@ XFILLER_50_591 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_4
 XFILLER_1_142 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_64
 XFILLER_77_422 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_64
 XTAP_TAPCELL_ROW_9_286 VPWR VGND gf180mcu_fd_sc_mcu7t5v0__filltie
-Xtt_um_daiyan_elisa_tdc_27 uio_oe[4] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_27 uio_oe[4] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 XFILLER_72_171 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
 XFILLER_60_322 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
 XFILLER_60_311 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
@@ -1575,7 +1575,7 @@ XFILLER_64_139 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_2
 XFILLER_49_136 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_4
 Xstop_endpoint_medium_banks\[11\].medium_sample stop_endpoint_medium_banks\[12\].medium_a/I
 + boundary_stop/I controller_stop_decoder_encoder__151_/A1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
-Xtt_um_daiyan_elisa_tdc_28 uio_oe[5] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_28 uio_oe[5] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 XFILLER_60_356 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fill_1
 Xcontroller__141_ controller__294_/Q controller__172_/C VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 Xcontroller__210_ controller__214_/A2 controller__210_/A2 controller__214_/B1 VPWR
@@ -1686,7 +1686,7 @@ XFILLER_54_387 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_64
 XFILLER_42_527 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_64
 XFILLER_10_457 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_64
 XFILLER_45_332 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__fillcap_16
-Xtt_um_daiyan_elisa_tdc_29 uio_oe[6] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
+Xtt_um_tdc_29 uio_oe[6] VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__tiel
 Xcontroller__140_ _23_/A1 controller__243_/A1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 Xcontroller_stop_decoder_encoder__165_ controller_stop_decoder_encoder__165_/A1 controller_stop_decoder_encoder__129_/Z
 + controller_stop_decoder_encoder__165_/A3 controller_stop_decoder_encoder__161_/I

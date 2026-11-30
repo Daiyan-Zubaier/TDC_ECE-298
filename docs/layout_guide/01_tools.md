@@ -22,7 +22,7 @@ make layout-klayout
 make layout-openroad
 ```
 
-The OpenROAD target reads `build/layout/latest/tt_um_daiyan_elisa_tdc.odb`; create a preliminary checkpoint with `make layout-start NETLISTS=prebuilt` if absent. It opens the design for inspection without writing changes. This simple viewer does not load Liberty/SDC; use `make layout-audit` for timing reports.
+The OpenROAD target reads `build/layout/latest/tt_um_tdc.odb`; create a preliminary checkpoint with `make layout-start NETLISTS=prebuilt` if absent. It opens the design for inspection without writing changes. This simple viewer does not load Liberty/SDC; use `make layout-audit` for timing reports.
 
 The equivalent direct commands are:
 

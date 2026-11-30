@@ -18,7 +18,7 @@ out.mkdir(parents=True, exist_ok=True)
 base = json.loads((ROOT / "src/config_merged.json").read_text())
 inputs = [
     state,
-    state.parent / "tt_um_daiyan_elisa_tdc.odb",
+    state.parent / "tt_um_tdc.odb",
     ROOT / "src/config_merged.json",
     ROOT / "src/tdc.sdc",
     ROOT / "src/tdc_base.sdc",
