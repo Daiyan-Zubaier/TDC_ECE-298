@@ -1,0 +1,123 @@
+{
+  "architecture": "raw four-bit conversion, synchronous START, one STOP endpoint",
+  "checkpoint": "src/runs/layout_start_20261118_132641/37-openroad-resizertimingpostcts",
+  "source_sha256": {
+    "src/tdc_frontend.v": "7e546ab4de2e089c3e9f6badc663fe1b527c1f212cfb8ab0cd04fe46fc7d7899",
+    "src/counter.v": "581bc1c0409946f492858781c776023b9b68641e8e489c35ee9a3f102b32874d",
+    "src/tdc.sdc": "31ba8ed65b79366973a7c99c80742d516ff0637fdf7a92f23ac2e59b4823bdf1",
+    "src/tdc_vernier.v": "471e7b8add51d7b6367debf9c6d6995e19929085ce3f6c1b4cbd1e37f0f23549",
+    "src/tdc_decode.v": "2fcadd01e775410a6528b0470cb4dcc07f4ecd325299784fbb6397ba8383678d",
+    "src/tdc_pnr.sdc": "5ac989404ff1fdf96701e23113cd253532861ac192bf1beb116caca3e883487b",
+    "src/tdc_vcd.v": "4a12924e5e8f27ecef22e78bcc5052e8e1e35d895336048c2dd9262a4c81a8f6",
+    "src/project.v": "3c7221a72a449cdda6d5f94a5a5188380c6f1c5b310c7d871543bc7eeb1d5204",
+    "src/tapeout_interface.v": "b935ac9779c2e0c6cdf293ca30a981b7aff3f908fe0342e08eeb47df6ba50215",
+    "src/fine_encoder.v": "46e3581b3e18469966069ce5a8482148e36cdbfb2a333456a008010f273a5dc4",
+    "src/therm_encoder.v": "937ea73feb308369c0a407762ad14f63c58d86166f34fbdd7a687c73f016c90b",
+    "src/tdc_controller.v": "25fccde7285e011ee06e5e2d908a24fbae3536a381293df6811d20d676e9b5f7",
+    "test/tb_controller.v": "1c7c545ce3c59280e80cfbc80472f87fc2829717bb400569fba3d7709acf9213",
+    "test/tb_encoders.v": "3d6775403c5b32ddd958a904f360d02daaea38ead089647beebfce9d7961c663",
+    "test/tb.v": "d507379eb27e0779ea8887cadebd9a22224a488cbd5ca8d4826bef364e6d1a6b",
+    "test/test.py": "5ce3ec6342e3d84ab488e29d83f6f9071be136412558282abb7fb244765f54f4",
+    "test/gf180_timing_models.v": "4e6ca7e72b6a6e20f001b3dec6d1e00f70a57cb90867e86464eefe8b655fccb3",
+    "test/tdc_vcd_model.v": "976bb8bf589d87adfb30c11b33d090c85e8567a732d4ea9b44f73a6aa852dcff",
+    "scripts/synthesize.py": "d53f02ea6538162cdaf0f2cb6b5c3dba64181efca8075733b4ae69b1f49cf9aa",
+    "scripts/spice_common.py": "3864789ed8302483a16562fabd20d37ab9965d5a56d1cfd6f6e2b7ac37b70fb7",
+    "scripts/capture_schematics.sh": "1810558f69eec11235633fe1eb6e408c90cdc4b3018147f0eeb003b72d674f8b",
+    "scripts/prepare_waveform_views.py": "9a25c31fdcc366d8fa54f15c2ec05c5c6c12c424be61ac9f20031d6887b40f87",
+    "scripts/characterize_two_mode.py": "b9c8d283c1a9d58407899f100413dd01597c8d590cbeb27b8e32229b576bc64a",
+    "scripts/presentation_figures.py": "017073605618332786cfa3c50ea0b0bb33ad9ff4207c741e720cf569f53387dc",
+    "scripts/generate_top_schematic.py": "ca37f85ac42d49f8200930630e4b1cb648919949180587dd906af7ac45e8ba46",
+    "scripts/replay_endpoints.py": "53ef5406f9253b9ab5ac2764be71fdb9f97d90cac774373e0c71ef803deafe8f",
+    "scripts/layout_audit.py": "a4acd4e6ad15ea0c190f871a03d47f0532e0bab1dc0b878b243dd69bbc6412b1",
+    "scripts/check_physical.py": "64fb8881c1b41d2efa262e6ca283e9ecd69c808b28008109c104d4d067576d2c",
+    "scripts/frontend_characterize.py": "0adc02006a662842bacc6ebc18f4b8f7bed8d67050aad4174d610ca185072b43",
+    "scripts/presentation_data.py": "086fa311dcc0bfaa1a9e5549d24d771fe50aef3bf4770d3535b455cd569392e8",
+    "scripts/validate_spice.py": "f7502ddd78d0c2cd8ee9e4d25c7bc3bcb509f29df89603b4cac0d8ecdfc29dcf",
+    "scripts/documentation.py": "542413e22d83c5ddacc1f8a94b043a2ad35e3467ada43fd4a55638bf41284e4b",
+    "scripts/report.py": "b712dc86765a60ab72df2a66f8fbc91cc86d136365a306d10e87d4bcb6972d27",
+    "scripts/decode_raw.py": "9d78e15b02ea785f33dbaf308a5bfaa774ae60b0b5a8076aa106be91a91304db",
+    "scripts/validate_demo_schematic.py": "5d2c6e41df04880e7f5ceeff3ea0dac28cf27bd604c63335ad1b925365c4d929",
+    "scripts/netlist.py": "cc9d7dab3a84d1a8542497470acb938fde8ddbee889088ce3272a0796b443aab",
+    "scripts/prepare_analog_layout.py": "6b15a02ee1734c7aeb4890f97a869e48c6efcf7aa7dfd914734616d8acd4825a",
+    "scripts/test_units.sh": "936da4e60d3bcc7487186af67f29ff455eda82b2e039a1b75ee80d53994d9b3b",
+    "schem/tdc.sch": "7541aa33ad0a5301dd49ed59932603cb48ebe770428bd970af38a8d9bd63528c",
+    "schem/tdc_vcd_test.sch": "eb3fb4fe8a578b00d606f30d0b6df60c7927b2ff21f8f548c1ec3156ef61d4fa",
+    "schem/tdc_vcd.sym": "f58a0342f53ffaead8e29b79a697b9f74992d511f393a8e0b10c6174293b7342",
+    "schem/tdc_stages.sch": "5f6b536fe4cd20bf1ec0445f55d1cd40cb8f4f44bc5aa42071154c57bdde434d",
+    "schem/fine_delay_line.sym": "e82b53ac9d734a62bfdc0561052226077fd52b0a858a5d41c54d3ccad1d2cc66",
+    "schem/counter.sym": "4907350cb7837725a6ee3916253010180b57046a4978e046c05a08cf064d0c65",
+    "schem/fine_encoder.sym": "a6f0d3deb2e68b5c194b1c511a55ee1021761639abc53bbf9162dbf4ca02f799",
+    "schem/pdk_supply_cell.sym": "0bef421c3e941b36fa2f532e05a42e82f9ab4f799bc17c53c896bc070fdc9093",
+    "schem/inv_vtc.sch": "55327365569adab1dca655163bbdb47008dd2e7ec542a708161b2a145dfd366b",
+    "schem/fine_delay_line.sch": "2dc26ed0fa7ae8a48b5140c34a4b9b72a086721ce40fc063d8f767b7ab280d62",
+    "schem/pdk_dff.sym": "cf31af33b377efe8774337c6dc48a85ef505902cba5b43a51771bf3f094f03f7",
+    "schem/tdc_vcd.sch": "b45ffd77576c0ada5aa2b5400d60fa7a179075aeeb3f49d6bf0c8f81b5bb48df",
+    "schem/medium_delay_line.sch": "a48c6cf486d0fa907707343a9ca0ffae38703a158b6ffb8ea3a5aae3ebaf8b31",
+    "schem/inv_test.sch": "3fb6f8f61890b92b68d98728dabda91965e0a701954fdafea6fe6f0373e94375",
+    "schem/pdk_delay_cell.sym": "2dacd448f1b0e2b14b8aff3ceafc65708ce759e884453e51db1afdb5e07f6cdd",
+    "schem/medium_encoder.sym": "19444f60715cbf3541d1a9e37c37f1e862e5987a308e6dc882f643a1fd47180f",
+    "schem/pdk_delay_cell_test.sch": "eca15733f97f878ee792bcd0631d2203cc1e54419467849268c37f6daef75651",
+    "schem/slow_delay_cell.sym": "706723ba96f399b502e67b77cc2c0ff745b537b8d73f62455e1a9d33de3df033",
+    "schem/tdc_demo.sch": "91460b23f264279efe97dcc919d542d9ad9cc016cbfb621b0ec7cb6a721a040f",
+    "schem/medium_delay_line_test.sch": "302b8d8c7fdfd5fd0fb6187de8749c9ba4b9be9eefbb6ce9230f041e2bc69a1d",
+    "schem/medium_delay_line.sym": "96efa944d91d94967621cda8b91816714abd6b03686bcd6cbc329c280d3ee554",
+    "schem/inv_vtc.sym": "70dae83469e6ac019fc89e2cf4433d381f285db03913d8479493c9f269773fc9",
+    "schem/fast_delay_cell.sym": "09cdafc28c2f9635b1cd81faf886942237dd3511516b6f38bd546dd18399d177",
+    "schem/tdc_core.sym": "7c37f609fda8e4a782d80cf715f4b59037c140e1dd0c3e334990eff2e342b298",
+    "schem/fine_delay_line_test.sch": "340f3efe3593c52108c00a0d3438ce5709885431e16538a978568260b54e3c8f",
+    "schem/dc_sweep.sch": "238021acc666ecb94ff5a0e37b261c678c2c687d6f5af86f2a6e37254c08dc3d",
+    "info.yaml": "f48adb8c6ecf4a6312da3b909c5d8ec9c0750ab6a28f1a79722454641026192f",
+    "src/config.json": "1927ed94ce257e370b38b5b8baadb3d18a6809380dfa104b66968a6ea05d94e3"
+  },
+  "document_sha256": {
+    "simulation_walkthrough.md": "c912112b884d406db7cdf7b498153a653b3ac91f5a4d90d8318eb689a7a11f8c",
+    "simulation_supplement.md": "eea0d57bdcb0997f742134898d53ab95cc20e452c8055932b56c19305bfc96f7",
+    "schematic_checks.md": "9c94541d095c6cb5c96aa064d0dd7858039a0ac22c3072d1ba1af91479cb77f6",
+    "architecture_changes.md": "ff00b0447f03b08febdc3a662829dfda23aea978d50138cb66828df6f83c6571",
+    "validation.md": "0f99d34ab8fa121ea22bdc1ff9dc146dfc7b38e9d828537bf90ae219bbcc9032"
+  },
+  "data_sha256": {
+    "reports/data/internal_demo.json": "dd40a0863f1612be0c675f58975eb47c1fe794a7b39139a871fa2e5066a10b66",
+    "reports/data/cm_endpoint_boundaries.json": "ae7a485ccf40e24209890b8add97cb9db0a8b208ab522e66166977fb70b94942",
+    "reports/data/configuration_audit.json": "bada0fe746103c419edda5617a045027563ddb5769646e994549702f8e996066",
+    "reports/data/demo_schematic_results.json": "1f6de1c90c66cb77e70040f71aa3164f4abdb2f57852afb0cc62c07291a097a8",
+    "reports/data/cm_coefficients.json": "a79817455c3176657b050e40f8384508aadbd534da9719a1085b5f36f5ace2ae",
+    "reports/data/spice_assertions.json": "b9d68a4bf3e1bb01fc1bcefebe0c5bba95913a7ed8d5ea951ec65a0b3dccc4eb",
+    "reports/data/system_op_results.json": "1c4620b9032bf0dee71fd9f7b2c84e6ee5774bff2971c287ab829b7d7587f7db",
+    "reports/data/cm_endpoint_sweeps.json": "948b0897606fdc6668380ca93fcb5487e5d74409e62996e16350101b629545f4",
+    "reports/data/presentation_waveforms.json": "8fb3fcd8f441094c667eb21b911ce807edd5f5aeadad5399d0d34b5722020dbb",
+    "reports/data/raw_replay.json": "d7c322a3ec9694f64583a5e792b514afaadfb1c3d563af4f6e4058270e359a4d",
+    "reports/data/architecture_baseline.json": "de9637e55be85170f025ea60d9e69e6fac3c24e97c46a3335ed9a49cc8b407b3"
+  },
+  "presentation": {
+    "waveform_checks": {
+      "stage_medium": 6,
+      "stage_fine": 2,
+      "counter_reset": 0,
+      "counter_after_clock": 1
+    },
+    "raw_manifest": {
+      "tdc_stages": {
+        "deck_sha256": "c2a1cdd0007c34f11dff6fa1e26be4b539d3261c184099edeffcbacb15925a81",
+        "raw": "build/walkthrough/tdc_stages.raw",
+        "raw_sha256": "57a065a738c2406dc16e676e985cf8f92be999430613d63066f9ae0e5ccb629c"
+      },
+      "tdc_demo": {
+        "deck_sha256": "b179d46b0a97445bb8f1fadc814513b715e341fa58adc9a68030738e114fb6d8",
+        "raw": "build/walkthrough/tdc_demo.raw",
+        "raw_sha256": "32e61b268eac275d60b17ee970a355438a49d1bbbb150661a7eebceb1a520b39"
+      },
+      "inv_test": {
+        "deck_sha256": "4fc4172071ba9b0f92e2a28f58558879d51c90e8e01d292bb86dd962360ab241",
+        "raw": "build/walkthrough/inv_test.raw",
+        "raw_sha256": "594cd5211570d69cf629bf5f61c0be598742c36f9500061d0ae1c89a8e585d43"
+      },
+      "dc_sweep": {
+        "deck_sha256": "9b3c1d6726185cd4b1630916721dadae214df2ebc69c0fdb2edfee19fee379e4",
+        "raw": "build/walkthrough/dc_sweep.raw",
+        "raw_sha256": "8bfd0f6334d248d2067f891415bcf5fe4625e623a620746a0632657051add056"
+      }
+    }
+  },
+  "note": "Report generation reuses existing verification. Source hashes are report-time hashes, not a claim that all checks were rerun. The unchanged internal-demo sweep is retained; endpoint data and raw host replay are for the four-bit revision."
+}

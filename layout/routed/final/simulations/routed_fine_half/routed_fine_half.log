@@ -1,0 +1,63 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: full routed tdc: interconnect rc + transistor cells + vctrl pex
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Warning: IKK too small - model effect disabled!
+Warning: IKK too small - model effect disabled!
+Using KLU as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Note: True gmin stepping completed
+
+No. of Data Rows : 129550
+
+  Measurements for Transient Analysis
+
+reset_data_0        =  1.046048e-08
+reset_data_1        =  1.046048e-08
+reset_data_2        =  1.046048e-08
+reset_data_3        =  1.046048e-08
+reset_data_4        =  1.046048e-08
+reset_data_5        =  1.046048e-08
+reset_data_6        =  1.046048e-08
+reset_data_7        =  1.046048e-08
+reset_status_0      =  3.364991e-08
+reset_status_1      =  1.039831e-08
+reset_status_2      =  1.046048e-08
+output_enable_0     =  3.300000e+00
+output_enable_1     =  3.300000e+00
+output_enable_2     =  3.300000e+00
+output_enable_3     =  -4.266422e-16
+output_enable_4     =  -3.241920e-16
+output_enable_5     =  8.996839e-17
+output_enable_6     =  1.064626e-16
+output_enable_7     =  8.996839e-17
+busy_0              =  7.491444e-09
+busy_1              =  3.300000e+00
+raw0_0              =  1.046046e-08
+raw0_1              =  1.046046e-08
+raw0_2              =  1.046048e-08
+raw0_3              =  3.300000e+00
+raw0_4              =  1.046048e-08
+raw0_5              =  1.046061e-08
+raw0_6              =  1.046048e-08
+raw0_7              =  1.046048e-08
+status0_0           =  3.300000e+00
+status0_1           =  1.039831e-08
+status0_2           =  1.046046e-08
+held0_0             =  1.046047e-08
+held0_1             =  1.046047e-08
+held0_2             =  1.046048e-08
+held0_3             =  3.300000e+00
+held0_4             =  1.046048e-08
+held0_5             =  1.046048e-08
+held0_6             =  1.046048e-08
+held0_7             =  1.046048e-08
+
+binary raw file "routed_fine_half.raw"
+ngspice-42 done

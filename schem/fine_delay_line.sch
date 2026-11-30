@@ -147,3 +147,7 @@ C {opin.sym} 1000 -40 0 0 {name=p8 lab=D5}
 C {opin.sym} 610 -40 0 0 {name=p9 lab=D6}
 C {opin.sym} 210 -40 0 0 {name=p10 lab=D7}
 C {opin.sym} -190 -40 0 0 {name=p11 lab=D8}
+C {iopin.sym} 3000 -220 0 0 {name=p_vdd lab=VDD}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

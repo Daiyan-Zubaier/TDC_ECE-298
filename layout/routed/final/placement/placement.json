@@ -1,0 +1,720 @@
+{
+  "cells": [
+    {
+      "instance": "stop_endpoint/medium/banks\\[0\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 24.64,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 24.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[0\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 24.64,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 24.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[0\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 24.64,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 24.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[1\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 44.24,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 44.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[1\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 44.24,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 44.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[1\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 44.24,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 44.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[2\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 63.84,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 63.84
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[2\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 63.84,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 63.84
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[2\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 63.84,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 63.84
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[3\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 83.44,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 83.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[3\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 83.44,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 83.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[3\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 83.44,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 83.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[4\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 103.04,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 103.04
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[4\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 103.04,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 103.04
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[4\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 103.04,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 103.04
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[5\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 122.64,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 122.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[5\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 122.64,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 122.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[5\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 122.64,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 122.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[6\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 142.24,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 142.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[6\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 142.24,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 142.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[6\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 142.24,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 142.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[7\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 161.84,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 161.84000000000003
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[7\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 161.84,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 161.84000000000003
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[7\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 161.84,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 161.84000000000003
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[8\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 181.44,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 181.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[8\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 181.44,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 181.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[8\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 181.44,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 181.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[9\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 201.04,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 201.04000000000002
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[9\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 201.04,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 201.04000000000002
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[9\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 201.04,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 201.04000000000002
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[10\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 220.64,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 220.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[10\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 220.64,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 220.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[10\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 220.64,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 220.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[11\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 240.24,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 240.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[11\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 240.24,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 240.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[11\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 240.24,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 240.24
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[12\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 259.84,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 259.84000000000003
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[12\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 259.84,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 259.84000000000003
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[12\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 259.84,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 259.84000000000003
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[13\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 279.44,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 279.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[13\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 279.44,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 279.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[13\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 279.44,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 279.44
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[14\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 299.04,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 299.04
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[14\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 299.04,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 299.04
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[14\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 299.04,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 299.04
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[15\\].medium_a",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 318.64,
+      "y_um": 137.2,
+      "orientation": "R0",
+      "target_x_um": 318.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[15\\].medium_b",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlyc_1",
+      "x_um": 318.64,
+      "y_um": 141.12,
+      "orientation": "MX",
+      "target_x_um": 318.64
+    },
+    {
+      "instance": "stop_endpoint/medium/banks\\[15\\].medium_sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 318.64,
+      "y_um": 145.04,
+      "orientation": "R0",
+      "target_x_um": 318.64
+    },
+    {
+      "instance": "demo_vernier/stages\\[0\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 82.32,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 82.32
+    },
+    {
+      "instance": "demo_vernier/stages\\[0\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 82.32,
+      "y_um": 254.8,
+      "orientation": "R0",
+      "target_x_um": 82.32
+    },
+    {
+      "instance": "demo_vernier/stages\\[0\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 82.32,
+      "y_um": 258.72,
+      "orientation": "MX",
+      "target_x_um": 82.32
+    },
+    {
+      "instance": "demo_vernier/stages\\[1\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 91.84,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 91.83999999999999
+    },
+    {
+      "instance": "demo_vernier/stages\\[1\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 91.84,
+      "y_um": 246.96,
+      "orientation": "R0",
+      "target_x_um": 91.83999999999999
+    },
+    {
+      "instance": "demo_vernier/stages\\[1\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 91.84,
+      "y_um": 231.28,
+      "orientation": "R0",
+      "target_x_um": 91.83999999999999
+    },
+    {
+      "instance": "demo_vernier/stages\\[2\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 101.92,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 101.91999999999999
+    },
+    {
+      "instance": "demo_vernier/stages\\[2\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 101.92,
+      "y_um": 254.8,
+      "orientation": "R0",
+      "target_x_um": 101.91999999999999
+    },
+    {
+      "instance": "demo_vernier/stages\\[2\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 101.92,
+      "y_um": 258.72,
+      "orientation": "MX",
+      "target_x_um": 101.91999999999999
+    },
+    {
+      "instance": "demo_vernier/stages\\[3\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 111.44,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 111.43999999999998
+    },
+    {
+      "instance": "demo_vernier/stages\\[3\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 111.44,
+      "y_um": 246.96,
+      "orientation": "R0",
+      "target_x_um": 111.43999999999998
+    },
+    {
+      "instance": "demo_vernier/stages\\[3\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 111.44,
+      "y_um": 231.28,
+      "orientation": "R0",
+      "target_x_um": 111.43999999999998
+    },
+    {
+      "instance": "demo_vernier/stages\\[4\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 121.52,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 121.52
+    },
+    {
+      "instance": "demo_vernier/stages\\[4\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 121.52,
+      "y_um": 254.8,
+      "orientation": "R0",
+      "target_x_um": 121.52
+    },
+    {
+      "instance": "demo_vernier/stages\\[4\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 121.52,
+      "y_um": 258.72,
+      "orientation": "MX",
+      "target_x_um": 121.52
+    },
+    {
+      "instance": "demo_vernier/stages\\[5\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 131.04,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 131.04
+    },
+    {
+      "instance": "demo_vernier/stages\\[5\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 131.04,
+      "y_um": 246.96,
+      "orientation": "R0",
+      "target_x_um": 131.04
+    },
+    {
+      "instance": "demo_vernier/stages\\[5\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 131.04,
+      "y_um": 231.28,
+      "orientation": "R0",
+      "target_x_um": 131.04
+    },
+    {
+      "instance": "demo_vernier/stages\\[6\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 141.12,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 141.12
+    },
+    {
+      "instance": "demo_vernier/stages\\[6\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 141.12,
+      "y_um": 254.8,
+      "orientation": "R0",
+      "target_x_um": 141.12
+    },
+    {
+      "instance": "demo_vernier/stages\\[6\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 141.12,
+      "y_um": 258.72,
+      "orientation": "MX",
+      "target_x_um": 141.12
+    },
+    {
+      "instance": "demo_vernier/stages\\[7\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 150.64,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 150.64000000000001
+    },
+    {
+      "instance": "demo_vernier/stages\\[7\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 150.64,
+      "y_um": 246.96,
+      "orientation": "R0",
+      "target_x_um": 150.64000000000001
+    },
+    {
+      "instance": "demo_vernier/stages\\[7\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 150.64,
+      "y_um": 231.28,
+      "orientation": "R0",
+      "target_x_um": 150.64000000000001
+    },
+    {
+      "instance": "demo_vernier/stages\\[8\\].fast_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_1",
+      "x_um": 160.72,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 160.72
+    },
+    {
+      "instance": "demo_vernier/stages\\[8\\].compare",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 160.72,
+      "y_um": 254.8,
+      "orientation": "R0",
+      "target_x_um": 160.72
+    },
+    {
+      "instance": "demo_vernier/stages\\[8\\].slow_cell",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dlya_4",
+      "x_um": 160.72,
+      "y_um": 258.72,
+      "orientation": "MX",
+      "target_x_um": 160.72
+    },
+    {
+      "instance": "stop_endpoint/launch_ff",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_4",
+      "x_um": 24.64,
+      "y_um": 129.36,
+      "orientation": "R0",
+      "target_x_um": 24.64
+    },
+    {
+      "instance": "stop_endpoint/capture_ff",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_4",
+      "x_um": 157.36,
+      "y_um": 152.88,
+      "orientation": "R0",
+      "target_x_um": 164.64
+    },
+    {
+      "instance": "boundary_start",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__buf_4",
+      "x_um": 145.6,
+      "y_um": 164.64,
+      "orientation": "MX",
+      "target_x_um": 145.6
+    },
+    {
+      "instance": "boundary_stop",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__buf_4",
+      "x_um": 169.12,
+      "y_um": 160.72,
+      "orientation": "R0",
+      "target_x_um": 169.12
+    },
+    {
+      "instance": "boundary_demo_launch",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__buf_4",
+      "x_um": 8.96,
+      "y_um": 250.88,
+      "orientation": "MX",
+      "target_x_um": 8.96
+    },
+    {
+      "instance": "boundary_demo",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__buf_4",
+      "x_um": 82.32,
+      "y_um": 243.04,
+      "orientation": "MX",
+      "target_x_um": 82.32
+    },
+    {
+      "instance": "stop_endpoint/coarse_latches\\[0\\].sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 141.68,
+      "y_um": 168.56,
+      "orientation": "R0",
+      "target_x_um": 141.68
+    },
+    {
+      "instance": "stop_endpoint/coarse_latches\\[1\\].sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 161.28,
+      "y_um": 168.56,
+      "orientation": "R0",
+      "target_x_um": 161.28
+    },
+    {
+      "instance": "stop_endpoint/coarse_latches\\[2\\].sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 180.88,
+      "y_um": 168.56,
+      "orientation": "R0",
+      "target_x_um": 180.88
+    },
+    {
+      "instance": "stop_endpoint/coarse_latches\\[3\\].sample",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "x_um": 200.48,
+      "y_um": 168.56,
+      "orientation": "R0",
+      "target_x_um": 200.48000000000002
+    }
+  ],
+  "protected_cells": 85,
+  "overlap_check": "PASS",
+  "source_state": "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drive_eco_v5/state.json",
+  "source_odb_sha256": "dc9be6629d6ee880332c50dab141e50e2b1be3fab7015002831ce06e275afab1",
+  "reuse": "Three-row repeated-stage pattern from origin/medium-line-layout; no old GDS imported",
+  "refinement": "9.52/10.08 um fast-chain pitch; alternating comparator/slow rows",
+  "relocated_taps": [
+    {
+      "instance": "TAP_TAPCELL_ROW_62_2_812",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__filltie",
+      "y_um": 246.96,
+      "old_x_um": 99.68,
+      "x_um": 108.64
+    },
+    {
+      "instance": "TAP_TAPCELL_ROW_62_2_813",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__filltie",
+      "y_um": 246.96,
+      "old_x_um": 138.88,
+      "x_um": 147.84
+    },
+    {
+      "instance": "TAP_TAPCELL_ROW_58_2_786",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__filltie",
+      "y_um": 231.28,
+      "old_x_um": 99.68,
+      "x_um": 101.92
+    },
+    {
+      "instance": "TAP_TAPCELL_ROW_58_2_787",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__filltie",
+      "y_um": 231.28,
+      "old_x_um": 138.88,
+      "x_um": 141.12
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "fixed_cells": 85,
+  "fixed_coordinates_and_types": "unchanged",
+  "placement_status_released_by_antenna_repair": [
+    "stop_endpoint/launch_ff"
+  ],
+  "supply_pins_checked": 12462,
+  "unrouted_multi_terminal_signal_nets": [],
+  "odb_sha256": "824cc2a16b32dd94a4afb8ef8e4dcbd5a7271d72e465b4a0856da9d0049c4a16"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "reclassified_as_obstruction": [
+    {
+      "pin": "VGND",
+      "layer": "Metal4",
+      "rect_um": [
+        10.12,
+        223.14,
+        11.72,
+        294.3
+      ]
+    }
+  ],
+  "gds_unchanged": true,
+  "gds_sha256": "c33b3d32eadf1ac840517a65484b6b81ffcbc1c9efabdc419e5e6b99458e7c02",
+  "source_lef_sha256": "e96174717e11767789369a7d922eb3335aa87f69022ee8f2afa0f83b6dc1dc1e",
+  "final_lef_sha256": "cbb34b8e90208082d3aa4c3d054e071ab6378b7eab3b5b96ea5ef0f11469f494"
+}

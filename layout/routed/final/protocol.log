@@ -1,0 +1,31 @@
+cp 'src/runs/tdc_routed_v6/17-openroad-fillinsertion/tt_um_daiyan_elisa_tdc.pnl.v' test/gate_level_netlist.v
+./tools/run make -C test GATES=yes COCOTB_RESULTS_FILE=results_placed.xml
+make: Entering directory '/work/test'
+rm -f results_placed.xml
+/usr/bin/iverilog -o sim_build/gl-1511762145/sim.vvp -s tb -g2012 -DGL_TEST -DFUNCTIONAL -DUSE_POWER_PINS -DSIM -DGF180MCU_FD_SC_MCU7T5V0__DLYA_4_V -DGF180MCU_FD_SC_MCU7T5V0__DLYA_1_V -DGF180MCU_FD_SC_MCU7T5V0__DLYC_1_V -DGF180MCU_FD_SC_MCU7T5V0__DFFQ_1_V -DGF180MCU_FD_SC_MCU7T5V0__DFFRNQ_4_V -I/work/test/../src -f sim_build/gl-1511762145/cmds.f  /pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/primitives.v /pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog/gf180mcu_fd_sc_mcu7t5v0.v /work/test/gf180_timing_models.v /work/test/gate_level_netlist.v /work/test/tdc_vcd_model.v /work/test/tb.v
+rm -f results_placed.xml
+COCOTB_TEST_MODULES=test COCOTB_TESTCASE=  COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog       \
+	 /usr/bin/vvp -m /opt/tdc-venv/lib/python3.12/site-packages/cocotb/libs/libcocotbvpi_icarus.so   sim_build/gl-1511762145/sim.vvp -fst   
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/opt/tdc-venv/lib/python3.12/site-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /opt/tdc-venv/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1795573531
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /opt/tdc-venv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test.test_project (1/2)
+ 49095.00ns INFO     cocotb.regression                  test.test_project passed
+ 49095.00ns INFO     cocotb.regression                  running test.test_start_sampling (2/2)
+                                                            Functional evidence of synchronous START; does not model metastability.
+ 53516.00ns INFO     cocotb.regression                  test.test_start_sampling passed
+ 53516.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test.test_project              PASS       49095.00           0.47     105454.96  **
+                                                        ** test.test_start_sampling       PASS        4421.00           0.03     176616.14  **
+                                                        **************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0              53516.00           0.49     108147.51  **
+                                                        **************************************************************************************
+FST info: dumpfile tb.fst opened for output.
+make: Leaving directory '/work/test'

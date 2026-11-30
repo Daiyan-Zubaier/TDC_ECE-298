@@ -1,0 +1,28 @@
+/* ROUTED MACRO INTERFACE ONLY. Capacitances and limits are placeholders; no characterized timing arcs */
+library(tdc_vcd_interface) {
+ delay_model : table_lookup;
+ input_threshold_pct_rise : 50;
+ input_threshold_pct_fall : 50;
+ output_threshold_pct_rise : 50;
+ output_threshold_pct_fall : 50;
+ slew_lower_threshold_pct_rise : 20;
+ slew_upper_threshold_pct_rise : 80;
+ slew_lower_threshold_pct_fall : 20;
+ slew_upper_threshold_pct_fall : 80;
+ time_unit : "1ns";
+ voltage_unit : "1V";
+ current_unit : "1mA";
+ capacitive_load_unit(1,pf);
+ nom_process : 1;
+ nom_temperature : 25;
+ nom_voltage : 3.3;
+ cell(tdc_vcd) {
+  area : 1600;
+  dont_touch : true;
+  pg_pin(VPWR) { voltage_name : VPWR; pg_type : primary_power; }
+  pg_pin(VGND) { voltage_name : VGND; pg_type : primary_ground; }
+  pin(I) { direction : input; capacitance : 0.01; }
+  pin(VCTRL) { direction : inout; capacitance : 0.01; }
+  pin(Z) { direction : output; max_capacitance : 0.05; }
+ }
+}

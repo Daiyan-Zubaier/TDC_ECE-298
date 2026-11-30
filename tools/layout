@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Launch the pinned layout tools with GF180 configuration and user-owned files."""
+import argparse
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = Path(os.environ.get("TDC_TOOLS_HOME", Path.home() / ".local/share/tdc-tools"))
+IMAGE = os.environ.get("LIBRELANE_IMAGE", "ghcr.io/librelane/librelane:3.0.14")
+
+
+def fail(message):
+    raise SystemExit(message)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--workdir", type=Path, default=ROOT)
+    ap.add_argument(
+        "tool", choices=("magic", "klayout", "netgen", "openroad", "sh", "python3")
+    )
+    ap.add_argument("args", nargs=argparse.REMAINDER)
+    args = ap.parse_args()
+    pdk = Path(os.environ.get("PDK_ROOT", DATA / "pdk")).absolute()
+    magicrc = pdk / "gf180mcuD/libs.tech/magic/gf180mcuD.magicrc"
+    if not magicrc.is_file():
+        fail(
+            f"Missing {magicrc}. Run make setup or set PDK_ROOT to the installed GF180 D PDK."
+        )
+    workdir = args.workdir.resolve()
+    if not workdir.is_dir() or not workdir.is_relative_to(ROOT):
+        fail("--workdir must be an existing directory inside this checkout.")
+    backend = os.environ.get("TDC_LAYOUT_BACKEND", "auto")
+    if backend == "auto":
+        backend = (
+            "docker"
+            if shutil.which("docker")
+            and subprocess.run(
+                ["docker", "image", "inspect", IMAGE],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            ).returncode
+            == 0
+            else "native"
+        )
+    if backend not in ("native", "docker"):
+        fail("TDC_LAYOUT_BACKEND must be auto, docker or native.")
+    command = [
+        (
+            os.environ.get(args.tool.upper(), args.tool)
+            if backend == "native"
+            else args.tool
+        )
+    ]
+    if args.tool == "magic" and not any(
+        x in args.args for x in ("--version", "-version")
+    ):
+        command += ["-rcfile", str(magicrc)]
+    if args.tool == "klayout" and not any(x in args.args for x in ("-v", "-h")):
+        tech = pdk / "gf180mcuD/libs.tech/klayout/tech"
+        command += ["-nn", str(tech / "gf180mcu.lyt"), "-l", str(tech / "gf180mcu.lyp")]
+    command += args.args
+    env = os.environ.copy()
+    env.update(PDK_ROOT=str(pdk), PDK="gf180mcuD", MAGTYPE="mag")
+    extra_python = DATA / "layout-python"
+    env.setdefault("QT_X11_NO_MITSHM", "1")
+    env.setdefault("QT_QPA_PLATFORM", "xcb")
+    env.setdefault("LIBGL_ALWAYS_SOFTWARE", "1")
+    if backend == "native":
+        if extra_python.is_dir():
+            env["PYTHONPATH"] = (
+                str(extra_python) + os.pathsep + env.get("PYTHONPATH", "")
+            )
+        if not shutil.which(command[0]):
+            fail(
+                f"Missing native {command[0]}. Run make layout-tools for the pinned container tools, or install it on the VM; see docs/layout_guide/01_tools.md."
+            )
+        os.chdir(workdir)
+        os.execvpe(command[0], command, env)
+    if not shutil.which("docker"):
+        fail("Docker unavailable. Use TDC_LAYOUT_BACKEND=native with installed tools.")
+    if subprocess.run(
+        ["docker", "image", "inspect", IMAGE],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    ).returncode:
+        fail(f"Missing layout image {IMAGE}. Run make layout-tools.")
+    tool_home = DATA / "layout-home"
+    tool_home.mkdir(parents=True, exist_ok=True)
+    docker = [
+        "docker",
+        "run",
+        "--rm",
+        "-i",
+        "--user",
+        f"{os.getuid()}:{os.getgid()}",
+        "-v",
+        f"{ROOT}:{ROOT}",
+        "-v",
+        f"{pdk}:{pdk}:ro",
+        "-v",
+        f"{tool_home}:/layout-home",
+        "-e",
+        "HOME=/layout-home",
+        "-w",
+        str(workdir),
+    ]
+    if Path("/usr/share/fonts").is_dir():
+        (tool_home / "fonts.conf").write_text(
+            '<?xml version="1.0"?><fontconfig><dir>/layout-fonts</dir><cachedir>/layout-home/font-cache</cachedir></fontconfig>\n'
+        )
+        docker += [
+            "-v",
+            "/usr/share/fonts:/layout-fonts:ro",
+            "-e",
+            "FONTCONFIG_FILE=/layout-home/fonts.conf",
+        ]
+    if sys.stdin.isatty() and sys.stdout.isatty():
+        docker += ["-t"]
+    if extra_python.is_dir():
+        docker += [
+            "-v",
+            f"{extra_python}:/layout-python:ro",
+            "-e",
+            "PYTHONPATH=/layout-python",
+        ]
+    for key in (
+        "PDK_ROOT",
+        "PDK",
+        "MAGTYPE",
+        "QT_X11_NO_MITSHM",
+        "QT_QPA_PLATFORM",
+        "LIBGL_ALWAYS_SOFTWARE",
+        "DISPLAY",
+    ):
+        if env.get(key):
+            docker += ["-e", f"{key}={env[key]}"]
+    # Forward an existing cookie read-only; do not change the X server ACL.
+    auth = Path(env.get("XAUTHORITY", Path.home() / ".Xauthority"))
+    if auth.is_file():
+        docker += [
+            "-v",
+            f"{auth}:/layout-xauthority:ro",
+            "-e",
+            "XAUTHORITY=/layout-xauthority",
+        ]
+    if env.get("DISPLAY") and Path("/tmp/.X11-unix").is_dir():
+        docker += ["-v", "/tmp/.X11-unix:/tmp/.X11-unix:ro"]
+    if env.get("TDC_LAYOUT_HOST_NETWORK") == "1":
+        docker += ["--network", "host"]
+    os.execvp("docker", docker + [IMAGE] + command)
+
+
+if __name__ == "__main__":
+    main()

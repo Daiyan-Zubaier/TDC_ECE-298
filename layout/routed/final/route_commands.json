@@ -1,0 +1,201 @@
+[
+  {
+    "name": "prepare",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "python3",
+      "scripts/prepare_analog_layout.py"
+    ]
+  },
+  {
+    "name": "floorplan",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/.local/share/tdc-tools/venv/bin/librelane",
+      "--docker-no-tty",
+      "--dockerized",
+      "--manual-pdk",
+      "--pdk",
+      "gf180mcuD",
+      "--pdk-root",
+      "/home/daiyan-zubaier/.local/share/tdc-tools/pdk",
+      "--design-dir",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src",
+      "--run-tag",
+      "tdc_reproduce_v6_floorplan",
+      "--condensed",
+      "-j",
+      "2",
+      "--to",
+      "Odb.AddRoutingObstructions",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/config_merged.json"
+    ]
+  },
+  {
+    "name": "plan",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/code/TDC_ECE-298/tools/layout",
+      "openroad",
+      "-python",
+      "-exit",
+      "scripts/plan_measurement_cells.py",
+      "--state",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_floorplan/23-odb-addroutingobstructions/state_out.json",
+      "--out",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/placement"
+    ]
+  },
+  {
+    "name": "placed",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/.local/share/tdc-tools/venv/bin/librelane",
+      "--docker-no-tty",
+      "--dockerized",
+      "--manual-pdk",
+      "--pdk",
+      "gf180mcuD",
+      "--pdk-root",
+      "/home/daiyan-zubaier/.local/share/tdc-tools/pdk",
+      "--design-dir",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src",
+      "--run-tag",
+      "tdc_reproduce_v6_placed",
+      "--condensed",
+      "-j",
+      "2",
+      "--with-initial-state",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/placement/state.json",
+      "--from",
+      "OpenROAD.GlobalPlacementSkipIO",
+      "--to",
+      "OpenROAD.STAMidPNR",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/config_merged.json"
+    ]
+  },
+  {
+    "name": "cts",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/.local/share/tdc-tools/venv/bin/librelane",
+      "--docker-no-tty",
+      "--dockerized",
+      "--manual-pdk",
+      "--pdk",
+      "gf180mcuD",
+      "--pdk-root",
+      "/home/daiyan-zubaier/.local/share/tdc-tools/pdk",
+      "--design-dir",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src",
+      "--run-tag",
+      "tdc_reproduce_v6_cts",
+      "--condensed",
+      "-j",
+      "2",
+      "--with-initial-state",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_placed/08-openroad-stamidpnr/state_out.json",
+      "--from",
+      "OpenROAD.RepairDesignPostGPL",
+      "--to",
+      "OpenROAD.ResizerTimingPostCTS",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/config.json"
+    ]
+  },
+  {
+    "name": "drive_eco",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/code/TDC_ECE-298/tools/layout",
+      "openroad",
+      "-python",
+      "-exit",
+      "scripts/repair_routed_loads.py",
+      "--state",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_cts/06-openroad-resizertimingpostcts/state_out.json",
+      "--out",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/drive_eco"
+    ]
+  },
+  {
+    "name": "refine_fine",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/code/TDC_ECE-298/tools/layout",
+      "openroad",
+      "-python",
+      "-exit",
+      "scripts/refine_fine_placement.py",
+      "--state",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/drive_eco/state.json",
+      "--plan",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/placement/placement.json",
+      "--out",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/fine_refined"
+    ]
+  },
+  {
+    "name": "routed",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/.local/share/tdc-tools/venv/bin/librelane",
+      "--docker-no-tty",
+      "--dockerized",
+      "--manual-pdk",
+      "--pdk",
+      "gf180mcuD",
+      "--pdk-root",
+      "/home/daiyan-zubaier/.local/share/tdc-tools/pdk",
+      "--design-dir",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src",
+      "--run-tag",
+      "tdc_reproduce_v6_routed",
+      "--condensed",
+      "-j",
+      "2",
+      "--with-initial-state",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/fine_refined/state.json",
+      "--from",
+      "OpenROAD.DetailedPlacement",
+      "--skip",
+      "OpenROAD.CTS",
+      "--skip",
+      "OpenROAD.ResizerTimingPostCTS",
+      "--save-views-to",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/views",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/config.json"
+    ]
+  },
+  {
+    "name": "finish_lef",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/code/TDC_ECE-298/tools/layout",
+      "python3",
+      "scripts/finish_top_lef.py",
+      "--gds",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_routed/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds",
+      "--lef",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_routed/25-magic-writelef/tt_um_daiyan_elisa_tdc.lef",
+      "--out",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/views/lef/tt_um_daiyan_elisa_tdc.interface.lef"
+    ]
+  },
+  {
+    "name": "odb_audit",
+    "cwd": "/home/daiyan-zubaier/code/TDC_ECE-298",
+    "command": [
+      "/home/daiyan-zubaier/code/TDC_ECE-298/tools/layout",
+      "openroad",
+      "-python",
+      "-exit",
+      "scripts/check_routed_odb.py",
+      "--state",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_routed/37-misc-reportmanufacturability/state_out.json",
+      "--plan",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/fine_refined/placement.json",
+      "--out",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/odb_audit.json"
+    ]
+  }
+]

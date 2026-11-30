@@ -1,0 +1,189 @@
+24-Nov-2026 22:04:05 | INFO    | Your Klayout version is: KLayout 0.30.7
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['contact_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metaltop_30k.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via3_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['lres.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['poly2.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal4.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['mim_a.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via4.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['esd.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['nat_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metal2.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['ldpmos_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via1.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['lvs_bjt.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['guard_ring.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['hres.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal1.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via4_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['ldnmos.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metal4.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['nwell_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via3.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metal3.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['mim_b.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['sab.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['comp.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['ldpmos.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['nwell.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal2.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['efuse.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['sram_3p3.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dnwell_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['sram_5p0.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['ymtp_mk.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['pres.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['ldnmos_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['drc_bjt.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dualgate.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metal1_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via5.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['pplus.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via2.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['lvpwell_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['nplus.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal3.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via1_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dnwell.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['contact.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['geom.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal5.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metaltop.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metal1.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['nat.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['lvpwell.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['cup.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['via2_split.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_exclude.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['metal5.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_poly2.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_comp.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['mcell.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | ## Generating template with for the following rule tables: ['otp_mk.drc']
+24-Nov-2026 22:04:05 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/drc
+24-Nov-2026 22:04:05 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design antenna on cell tdc_vcd:
+24-Nov-2026 22:04:05 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design contact_split on cell tdc_vcd:
+24-Nov-2026 22:04:05 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metaltop_30k on cell tdc_vcd:
+24-Nov-2026 22:04:05 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via3_split on cell tdc_vcd:
+24-Nov-2026 22:04:08 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design lres on cell tdc_vcd:
+24-Nov-2026 22:04:08 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design poly2 on cell tdc_vcd:
+24-Nov-2026 22:04:08 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_metal4 on cell tdc_vcd:
+24-Nov-2026 22:04:08 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design mim_a on cell tdc_vcd:
+24-Nov-2026 22:04:11 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via4 on cell tdc_vcd:
+24-Nov-2026 22:04:12 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design esd on cell tdc_vcd:
+24-Nov-2026 22:04:12 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design nat_split on cell tdc_vcd:
+24-Nov-2026 22:04:12 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metal2 on cell tdc_vcd:
+24-Nov-2026 22:04:15 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design ldpmos_split on cell tdc_vcd:
+24-Nov-2026 22:04:15 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via1 on cell tdc_vcd:
+24-Nov-2026 22:04:15 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design lvs_bjt on cell tdc_vcd:
+24-Nov-2026 22:04:15 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design guard_ring on cell tdc_vcd:
+24-Nov-2026 22:04:17 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design hres on cell tdc_vcd:
+24-Nov-2026 22:04:17 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_metal1 on cell tdc_vcd:
+24-Nov-2026 22:04:18 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via4_split on cell tdc_vcd:
+24-Nov-2026 22:04:18 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design ldnmos on cell tdc_vcd:
+24-Nov-2026 22:04:20 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metal4 on cell tdc_vcd:
+24-Nov-2026 22:04:20 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design nwell_split on cell tdc_vcd:
+24-Nov-2026 22:04:20 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via3 on cell tdc_vcd:
+24-Nov-2026 22:04:21 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metal3 on cell tdc_vcd:
+24-Nov-2026 22:04:23 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design mim_b on cell tdc_vcd:
+24-Nov-2026 22:04:23 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design sab on cell tdc_vcd:
+24-Nov-2026 22:04:23 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design comp on cell tdc_vcd:
+24-Nov-2026 22:04:24 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design ldpmos on cell tdc_vcd:
+24-Nov-2026 22:04:26 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design nwell on cell tdc_vcd:
+24-Nov-2026 22:04:26 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_metal2 on cell tdc_vcd:
+24-Nov-2026 22:04:26 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design efuse on cell tdc_vcd:
+24-Nov-2026 22:04:27 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design sram_3p3 on cell tdc_vcd:
+24-Nov-2026 22:04:29 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dnwell_split on cell tdc_vcd:
+24-Nov-2026 22:04:29 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design sram_5p0 on cell tdc_vcd:
+24-Nov-2026 22:04:30 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design ymtp_mk on cell tdc_vcd:
+24-Nov-2026 22:04:30 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design pres on cell tdc_vcd:
+24-Nov-2026 22:04:32 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design ldnmos_split on cell tdc_vcd:
+24-Nov-2026 22:04:32 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design drc_bjt on cell tdc_vcd:
+24-Nov-2026 22:04:33 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dualgate on cell tdc_vcd:
+24-Nov-2026 22:04:33 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metal1_split on cell tdc_vcd:
+24-Nov-2026 22:04:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via5 on cell tdc_vcd:
+24-Nov-2026 22:04:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design pplus on cell tdc_vcd:
+24-Nov-2026 22:04:36 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via2 on cell tdc_vcd:
+24-Nov-2026 22:04:36 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design lvpwell_split on cell tdc_vcd:
+24-Nov-2026 22:04:38 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design nplus on cell tdc_vcd:
+24-Nov-2026 22:04:38 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_metal3 on cell tdc_vcd:
+24-Nov-2026 22:04:39 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via1_split on cell tdc_vcd:
+24-Nov-2026 22:04:39 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dnwell on cell tdc_vcd:
+24-Nov-2026 22:04:41 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design contact on cell tdc_vcd:
+24-Nov-2026 22:04:41 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design geom on cell tdc_vcd:
+24-Nov-2026 22:04:42 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_metal5 on cell tdc_vcd:
+24-Nov-2026 22:04:42 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metaltop on cell tdc_vcd:
+24-Nov-2026 22:04:44 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metal1 on cell tdc_vcd:
+24-Nov-2026 22:04:44 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design nat on cell tdc_vcd:
+24-Nov-2026 22:04:45 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design lvpwell on cell tdc_vcd:
+24-Nov-2026 22:04:45 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design cup on cell tdc_vcd:
+24-Nov-2026 22:04:47 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design via2_split on cell tdc_vcd:
+24-Nov-2026 22:04:48 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_exclude on cell tdc_vcd:
+24-Nov-2026 22:04:48 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design metal5 on cell tdc_vcd:
+24-Nov-2026 22:04:48 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_poly2 on cell tdc_vcd:
+24-Nov-2026 22:04:50 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design dummy_comp on cell tdc_vcd:
+24-Nov-2026 22:04:50 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design mcell on cell tdc_vcd:
+24-Nov-2026 22:04:51 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/layout/tdc_vcd/final/tdc_vcd.gds checks on design otp_mk on cell tdc_vcd:
+24-Nov-2026 22:04:53 | INFO    | Klayout DRC run is clean. GDS has no DRC violations.

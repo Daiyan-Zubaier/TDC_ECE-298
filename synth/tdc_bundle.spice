@@ -1,0 +1,9 @@
+* GENERATED include closure; PDK models are supplied by each testbench.
+.include fine_encoder.spice
+.include tdc_coarse_counter.spice
+.include tdc_frontend.spice
+.include tdc_medium.spice
+.include tdc_vcd.spice
+.include tdc_vernier.spice
+.include therm_encoder.spice
+.include tt_um_daiyan_elisa_tdc.spice

@@ -171,8 +171,9 @@ N 4320 -40 4320 10 {
 lab=VSTOP}
 N 1960 -40 2210 -40 {
 lab=VSTOP}
-N 1930 140 2150 140 {
+N 1930 140 1980 140 {
 lab=#net8}
+C {pdk_delay_cell.sym} 2130 180 0 0 {name=X32 model=gf180mcu_fd_sc_mcu7t5v0__dlyc_1}
 C {pdk_dff.sym} -60 50 0 0 {name=X1 model=gf180mcu_fd_sc_mcu7t5v0__dffq_4}
 C {pdk_delay_cell.sym} -230 180 0 0 {name=X2 model=gf180mcu_fd_sc_mcu7t5v0__dlyc_1}
 C {pdk_dff.sym} 240 50 0 0 {name=X3 model=gf180mcu_fd_sc_mcu7t5v0__dffq_4}
@@ -222,3 +223,6 @@ C {opin.sym} 3600 10 0 0 {name=p15 lab=D3}
 C {opin.sym} 3900 10 0 0 {name=p16 lab=D2}
 C {opin.sym} 4200 10 0 0 {name=p17 lab=D1}
 C {opin.sym} 4500 10 0 0 {name=p18 lab=D0}
+
+T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}

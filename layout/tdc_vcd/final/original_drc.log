@@ -1,0 +1,71 @@
+
+Magic 8.3 revision 623 - Compiled on Tue Mar 17 08:19:38 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.572-0-g5443591
+Cell tdc_vcd read from path ../../layout/tdc_vcd/work/original
+Cell gf180mcu_fd_sc_mcu7t5v0__filltie read from path /home/daiyan-zubaier/.local/share/tdc-tools/pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/mag
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 read from path /home/daiyan-zubaier/.local/share/tdc-tools/pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/mag
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Cell gf180mcu_fd_sc_mcu7t5v0__dlya_1 read from path /home/daiyan-zubaier/.local/share/tdc-tools/pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/mag
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Mask-hint property number of values is not divisible by four.  Truncated.
+Loading DRC CIF style.
+DRC_COUNT=7
+DRC_ALL={Metal2 overlap of Via1 < 0.01um (V1.4)} {{2127 1320 2207 1322} {2447 1320 2527 1322} {2127 1242 2129 1322} {2127 1242 2207 1244} {2447 1242 2527 1244} {2525 1242 2527 1322}} {Metal1 spacing < 0.23um (M1.2a)} {{2459 1228 2527 1242}}

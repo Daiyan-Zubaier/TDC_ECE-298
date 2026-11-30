@@ -1,0 +1,11 @@
+{
+  "pdk_files": {
+    "libs.tech/magic/gf180mcuD.tech": "0db2e5c354a2f7c7749f86df4c995127c1564daf51f936030b4e1a5982ad3210",
+    "libs.tech/netgen/gf180mcuD_setup.tcl": "eb6217e33acb2c81680351745bc184a2ee37b31a25d37f4dce423f61ba466fe4",
+    "libs.ref/gf180mcu_fd_sc_mcu7t5v0/gds/gf180mcu_fd_sc_mcu7t5v0.gds": "efa44f076c96508a0dae9afa00448c217d78e1a345b8e04c4f2a9765e79b26c4",
+    "libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664"
+  },
+  "original_layout_sha256": "03172fa6b74d54f401ee3c382f31dcd95000c57b87ea116e3554967aa26051b8",
+  "render_script_sha256": "65b453b61c15c9d331bbdfacdb53005ad7d68e3c19778c4e31c88e6a12f4af46",
+  "checks": "4 extracted-input unit tests and 3 native layout-preparation tests pass"
+}

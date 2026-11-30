@@ -1,47 +1,36 @@
+# Analog submission requires real custom GDS/LEF, not the placement reservation.
 name: gds
-
 on:
-  push:
   workflow_dispatch:
-
 jobs:
   gds:
     runs-on: ubuntu-24.04
     steps:
-      - name: checkout repo
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v4
         with:
           submodules: recursive
-
-      - name: Build GDS
-        uses: TinyTapeout/tt-gds-action@ttgf26c
+      - name: Require completed custom layout
+        run: |
+          test -s gds/tt_um_daiyan_elisa_tdc.gds || { echo 'Complete analog layout and top-level GDS export first.'; exit 1; }
+          test -s lef/tt_um_daiyan_elisa_tdc.lef
+      - name: Package GF26c analog layout
+        uses: TinyTapeout/tt-gds-action/custom_gds@ttgf26c
         with:
+          top_module: tt_um_daiyan_elisa_tdc
+          gds_path: gds/tt_um_daiyan_elisa_tdc.gds
+          lef_path: lef/tt_um_daiyan_elisa_tdc.lef
+          verilog_path: src/tapeout_interface.v
           pdk: gf180mcuD
-
   precheck:
     needs: gds
     runs-on: ubuntu-24.04
     steps:
-      - name: Run Tiny Tapeout Precheck
-        uses: TinyTapeout/tt-gds-action/precheck@ttgf26c
-
-  gl_test:
-    needs: gds
-    runs-on: ubuntu-24.04
-    steps:
-      - name: checkout repo
-        uses: actions/checkout@v6
-        with:
-          submodules: recursive
-
-      - name: GL test
-        uses: TinyTapeout/tt-gds-action/gl_test@ttgf26c
-
+      - uses: TinyTapeout/tt-gds-action/precheck@ttgf26c
   viewer:
     needs: gds
     runs-on: ubuntu-24.04
     permissions:
-      pages: write      # to deploy to Pages
-      id-token: write   # to verify the deployment originates from an appropriate source
+      pages: write
+      id-token: write
     steps:
       - uses: TinyTapeout/tt-gds-action/viewer@ttgf26c

@@ -1,0 +1,103 @@
+{
+  "purpose": "Explain the physical refinement and retain saturated/boundary operating points separately from the valid transaction suite.",
+  "changes": {
+    "measurement_cell_types_and_connectivity": "Unchanged",
+    "fast_chain_pitch_um": [
+      9.52,
+      10.08
+    ],
+    "comparator_rows_um": [
+      254.8,
+      246.96
+    ],
+    "slow_rows_um": [
+      258.72,
+      231.28
+    ],
+    "well_taps_relocated": 4,
+    "maximum_tap_pitch_um": 39.2
+  },
+  "diagnostics": [
+    {
+      "label": "baseline_v5_fine_bias280",
+      "scope": "Complete transaction",
+      "vctrl_v": 2.8,
+      "measurement_valid": false,
+      "shots": [
+        {
+          "raw": 0,
+          "flags": 5,
+          "captured_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "snapshot_code": 9,
+          "snapshot_invalid": true,
+          "rearmed": true,
+          "busy_observed": true
+        }
+      ],
+      "capture_code": null,
+      "result_sha256": "b6eea91014758dfc52f2f445ba4b416443cdcd3e9259e0b0bd69e71363681ce8",
+      "circuit_sha256": "fb21d9a330be38053b874296fe6d5d85775b5b8c2777719718ef90b21362e456"
+    },
+    {
+      "label": "baseline_v5_fine_bias330",
+      "scope": "Complete transaction",
+      "vctrl_v": 3.3,
+      "measurement_valid": false,
+      "shots": [
+        {
+          "raw": 0,
+          "flags": 5,
+          "captured_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "snapshot_code": 9,
+          "snapshot_invalid": true,
+          "rearmed": true,
+          "busy_observed": true
+        }
+      ],
+      "capture_code": null,
+      "result_sha256": "fa8f3e32c33d9b22d44f607f625cc01145e53ed24afe658a4edaa672d49eb30a",
+      "circuit_sha256": "fb21d9a330be38053b874296fe6d5d85775b5b8c2777719718ef90b21362e456"
+    },
+    {
+      "label": "refined_v6_capture_bias280",
+      "scope": "Capture-only diagnostic after reset clearing",
+      "vctrl_v": 2.8,
+      "measurement_valid": false,
+      "shots": null,
+      "capture_code": 9,
+      "result_sha256": "52005eb20e6b51e5e6a4b7013bf2029ea9838565ae4b5fb1a384b0e5efa59558",
+      "circuit_sha256": "675d5a776493ae146927f243a8bc15603c1a9baf6691f6304602c8c07b09971d"
+    },
+    {
+      "label": "refined_v6_capture_bias330",
+      "scope": "Capture-only diagnostic after reset clearing",
+      "vctrl_v": 3.3,
+      "measurement_valid": true,
+      "shots": null,
+      "capture_code": 7,
+      "result_sha256": "903b1a0a30361087c5fb8c3bf0c10a32fbb5ff0a000305503fb5160c743d62fe",
+      "circuit_sha256": "675d5a776493ae146927f243a8bc15603c1a9baf6691f6304602c8c07b09971d"
+    }
+  ],
+  "arrival_time_scope": "Arrival files use 50% crossings at physical driver nodes; they do not establish comparator aperture or a calibrated delay-bin width."
+}

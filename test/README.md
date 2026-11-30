@@ -1,47 +1,28 @@
-# Sample testbench for a Tiny Tapeout project
+# Verification layers
 
-This is a sample testbench for a Tiny Tapeout project. It uses [cocotb](https://docs.cocotb.org/en/stable/) to drive the DUT and check the outputs.
-See below to get started or for more information, check the [website](https://tinytapeout.com/hdl/testing/).
-
-## Setting up
-
-1. Edit [Makefile](Makefile) and modify `PROJECT_SOURCES` to point to your Verilog files.
-2. Edit [tb.v](tb.v) and replace `tt_um_tdc` with your module name.
-
-## How to run
-
-To run the RTL simulation:
+Run from the repository root. `make test` requires Icarus, cocotb and Python; no PDK is needed for RTL protocol tests. `make test-mapped` also uses the foundry functional cell library. Both use deliberately identified timing surrogates and a controllable VCTRL delay model. **Neither is transistor-level timing evidence.**
 
 ```sh
-make -B
+make unit
+make test
+make test-mapped NETLISTS=prebuilt
+make sim-components NETLISTS=prebuilt
+make sim-system NETLISTS=prebuilt
+make sim-system-extended NETLISTS=prebuilt
+make characterize-quick NETLISTS=prebuilt
+make plots
 ```
 
-To run gatelevel simulation, first harden your project and copy `../runs/wokwi/results/final/verilog/gl/{your_module_name}.v` to `gate_level_netlist.v`.
+`tb_encoders.v` exhaustively checks all 65,536 medium patterns, the shared system validity wrapper, and all 512 fine patterns. `tb_controller.v` checks 260 raw transactions, all valid coarse/medium field values, bubbles, saturation, counter-wrap/late capture, timeout and disable. `test_export.py` checks electrical port ordering, capture D/CLK interchange detection, net-ID-independent preservation, VCTRL rail separation, undefined-net rejection and host-calibration arithmetic.
 
-Then run:
+Cocotb `test.py` runs the complete interface with clock-aligned START, asynchronous STOP, 30 nominal interval/phase points, upper range/timeout boundaries, extra edges, held START, previous-result retention, reset/disable, both modes, changing MODE/STOP during a fine shot, saturated and missing fine events, and subsequent external measurements. Its START-sampling test shows that a pulse between rising edges is missed and that requests arriving at different phases have the sampled reference edge as their origin. This is functional sampling evidence, not a metastability/aperture simulation.
 
-```sh
-make -B GATES=yes
-```
+`test/tdc_vcd_model.v` is an explicit **protocol-only** surrogate. The RTL source list substitutes it for structural `tdc_vcd.v`. For mapped tests, `scripts/mapped_protocol.py` removes only that module body from the generated gate hierarchy and places the result in `build/tests/mapped_protocol.v`; the same surrogate is then compiled. SPICE never includes either functional view. `gf180_timing_models.v` supplies representative delays for five timing cell types; other mapped cells use foundry functional Verilog.
 
-If you wish to save the waveform in VCD format instead of FST format, edit tb.v to use `$dumpfile("tb.vcd");` and then run:
+Actual electrical tests live in `scripts/benches.py` and generated `schem/testbenches/`. `scripts/simulate.py` runs ngspice on the real PDK transistor hierarchy, checks result voltages/flags and writes exact decks, logs, raw files, numerical tables and provenance. Component encoder invalid patterns are electrical stimuli, not behavioral substitutes for the encoder. Full-core modes run through actual synthesized control/counter/encoder logic and the three-cell VCTRL implementation.
 
-```sh
-make -B FST=
-```
+Extended full-core decks cover repeated measurements, missing STOP, late STOP, a near-limit STOP, and a six-shot mode-switching sequence including VCTRL saturation/error retention and recovery. Near-edge tests characterize the observed circuit; ideal behavioral edge timing is not an analog acceptance guarantee. `docs/validation.md` records which extended cases actually ran and their results.
 
-This will generate `tb.vcd` instead of `tb.fst`.
+Use `make test-placed PLACED_NETLIST=<current powered netlist>` for a functional check of a placement checkpoint. This still uses timing surrogates and does not establish extracted delay. Rebuild/test a checkpoint after any netlist/hierarchy changes. Per-run XML files are separate for RTL, mapped and placed views. The GitHub test job uses the same `TDC_BACKEND=native make test` entry point; it runs functional tests only and does not certify electrical accuracy.
 
-## How to view the waveform file
-
-Using GTKWave
-
-```sh
-gtkwave tb.fst tb.gtkw
-```
-
-Using Surfer
-
-```sh
-surfer tb.fst
-```
+Tool configuration and school-VM setup are in [environment.md](../docs/environment.md). Circuit behavior, signal naming and Xschem usage are in [components.md](../docs/components.md) and [workflow.md](../docs/workflow.md).

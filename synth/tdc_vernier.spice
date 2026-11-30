@@ -1,0 +1,30 @@
+* GENERATED from authoritative Verilog; make synth. Do not edit.
+.subckt tdc_vernier slow_in fast_in fine_0 fine_1 fine_2 fine_3 fine_4 fine_5 fine_6 fine_7 fine_8 VPWR VGND
+Xstages_0__compare fast_0 slow_0 fine_0 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_0__fast_cell fast_in fast_0 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_0__slow_cell slow_in slow_0 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_1__compare fast_1 slow_1 fine_1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_1__fast_cell fast_0 fast_1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_1__slow_cell slow_0 slow_1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_2__compare fast_2 slow_2 fine_2 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_2__fast_cell fast_1 fast_2 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_2__slow_cell slow_1 slow_2 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_3__compare fast_3 slow_3 fine_3 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_3__fast_cell fast_2 fast_3 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_3__slow_cell slow_2 slow_3 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_4__compare fast_4 slow_4 fine_4 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_4__fast_cell fast_3 fast_4 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_4__slow_cell slow_3 slow_4 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_5__compare fast_5 slow_5 fine_5 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_5__fast_cell fast_4 fast_5 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_5__slow_cell slow_4 slow_5 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_6__compare fast_6 slow_6 fine_6 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_6__fast_cell fast_5 fast_6 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_6__slow_cell slow_5 slow_6 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_7__compare fast_7 slow_7 fine_7 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_7__fast_cell fast_6 fast_7 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_7__slow_cell slow_6 slow_7 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+Xstages_8__compare fast_8 slow_8 fine_8 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xstages_8__fast_cell fast_7 fast_8 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_1
+Xstages_8__slow_cell slow_7 slow_8 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dlya_4
+.ends tdc_vernier

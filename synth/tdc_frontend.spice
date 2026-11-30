@@ -1,0 +1,10 @@
+* GENERATED from authoritative Verilog; make synth. Do not edit.
+.subckt tdc_frontend event_in accept_event arm_n clk coarse_0 coarse_1 coarse_2 coarse_3 launched captured coarse_sample_0 coarse_sample_1 coarse_sample_2 coarse_sample_3 medium_taps_0 medium_taps_1 medium_taps_2 medium_taps_3 medium_taps_4 medium_taps_5 medium_taps_6 medium_taps_7 medium_taps_8 medium_taps_9 medium_taps_10 medium_taps_11 medium_taps_12 medium_taps_13 medium_taps_14 medium_taps_15 VPWR VGND
+Xcapture_ff launched arm_n clk captured VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffrnq_4
+Xcoarse_latches_0__sample coarse_0 captured coarse_sample_0 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xcoarse_latches_1__sample coarse_1 captured coarse_sample_1 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xcoarse_latches_2__sample coarse_2 captured coarse_sample_2 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xcoarse_latches_3__sample coarse_3 captured coarse_sample_3 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xlaunch_ff accept_event arm_n event_in launched VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__dffrnq_4
+Xmedium launched captured medium_taps_0 medium_taps_1 medium_taps_2 medium_taps_3 medium_taps_4 medium_taps_5 medium_taps_6 medium_taps_7 medium_taps_8 medium_taps_9 medium_taps_10 medium_taps_11 medium_taps_12 medium_taps_13 medium_taps_14 medium_taps_15 VPWR VGND tdc_medium
+.ends tdc_frontend

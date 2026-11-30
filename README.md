@@ -1,42 +1,34 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+# GF180 raw TDC and internal Vernier demonstration
 
-# Tiny Tapeout Verilog Project Template
+This project preserves the four-bit coarse counter, synchronous START / asynchronous STOP, nine-stage fine Vernier, adjustable-supply delay generator, and eight-bit raw interface. MODE=0 returns `CCCCMMMM`; MODE=1 returns `0000FFFF`. DONE, BUSY and ERROR are UIO0–2. Calibration stays on the host. The intended Tiny Tapeout allocation is **1×2 tiles and one analog pin**, VCTRL on UA0, with a 50 MHz reference and the GF180MCU D 7-track standard-cell library.
 
-- [Read the documentation for project](docs/info.md)
+**Verilog in `src/` is the electrical source of truth.** Component and system transistor benches use the same generated definitions in `synth/`. Hand-drawn schematics are preserved as reference material. The fine demonstration is independent of the external coarse-medium measurement.
 
-## What is Tiny Tapeout?
+**Layout:** [labeled floorplan](layout/routed/floorplan.png), [routed metal view](layout/routed/final/preview.png), and [deliverables / verification](layout/routed/README.md). Open the packaged layout with `make layout-final-open`.
 
-Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
+```sh
+make doctor                         # report tools and PDK detection
+make setup                          # existing Docker flow; native option below
+make synth netlist                  # map, audit, generate SPICE and Xschem views
+make test test-mapped                # functional protocol / exhaustive digital tests
+make sim-components                 # actual GF180 transistor component tests
+make sim-system                     # complete transistor transactions, both modes
+make characterize-quick             # sampled transfer / PVT / VCTRL characterization
+make plots                          # report figures + underlying numerical data
+make xschem BENCH=demo              # embedded graphs, click LOAD WAVES after simulation
+```
 
-To learn more and get started, visit https://tinytapeout.com.
+On a school VM, use `TDC_BACKEND=native` with user-installed tools and `PDK_ROOT`. `NETLISTS=prebuilt` skips Yosys after checking that the saved generated circuits match their sources. There is no behavioral-model fallback for electrical simulations. See [environment setup](docs/environment.md).
 
-## Set up your Verilog project
+| Start here | Contents |
+|---|---|
+| [Workflow and repository map](docs/workflow.md) | Source files, generated outputs, exact commands, Xschem integration |
+| [Component guide](docs/components.md) | Circuit topology, polarity, loading, test coverage |
+| [Architecture](docs/architecture.md) / [pinout and operation](docs/info.md) | Modes, START timing, raw output, calibration |
+| [Verification and current results](docs/validation.md) | Executed checks, evidence classes, limitations |
+| [Physical requirements](docs/layout.md) / [constraints](docs/configuration.md) | Supply isolation, placement, extraction and signoff tasks |
+| [Beginner layout guide](docs/layout_guide/README.md) | Install/open Magic and the layout tools; step-by-step practice, VCTRL island, placement, routing and verification |
+| [Audit and discrepancies](docs/refactor_audit.md) | Original mismatches, changes, remaining concerns |
+| [Historical material](docs/legacy.md) | Original drawings and previous reports, clearly separated |
 
-1. Add your Verilog files to the `src` folder.
-2. Edit the [info.yaml](info.yaml) and update information about your project, paying special attention to the `source_files` and `top_module` properties. If you are upgrading an existing Tiny Tapeout project, check out our [online info.yaml migration tool](https://tinytapeout.github.io/tt-yaml-upgrade-tool/).
-3. Edit [docs/info.md](docs/info.md) and add a description of your project.
-4. Adapt the testbench to your design. See [test/README.md](test/README.md) for more information.
-
-The GitHub action will automatically build the ASIC files using [LibreLane](https://www.zerotoasiccourse.com/terminology/librelane/).
-
-## Enable GitHub actions to build the results page
-
-- [Enabling GitHub Pages](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
-
-## Resources
-
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-- [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
-
-## What next?
-
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
+`make help` lists every target. The full verification commands and limitations are in [validation.md](docs/validation.md); `make evidence` saves a compact checked snapshot in `reports/refactor_validation.json`. Current reproducible figures are generated into `reports/current/`; each has source measurements beside it. Original `reports/walkthrough/`, its ZIP and `reports/validation.json` remain historical evidence and are not current physical validation. The top-level block now has [completed routing and local physical verification](layout/routed/README.md), including DRC/LVS and extracted digital timing. Analog calibration, pad/power analysis and shuttle signoff remain.
