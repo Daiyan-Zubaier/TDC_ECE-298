@@ -57,7 +57,7 @@ assert checks['lef']['final_lef_sha256'] == sha(a.lef)
 snapshot_reports = list(a.run.glob('*-openroad-stapostpnr/*/snapshot_paths.rpt'))
 assert len(snapshot_reports) == 9
 for p in snapshot_reports:
-    assert 'SNAPSHOT_PATH_SUMMARY captures=29 destinations=9 missing=0 violations=0' in p.read_text(), p
+    assert 'SNAPSHOT_PATH_SUMMARY captures=33 destinations=9 missing=0 violations=0' in p.read_text(), p
 sim_inputs = json.loads((a.circuit.parent/'export.json').read_text())
 assert sim_inputs['hashes'][state['odb']] == sha(state['odb'])
 assert checks['simulations']['runs']

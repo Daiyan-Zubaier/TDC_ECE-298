@@ -13,7 +13,7 @@ module tdc_controller #(
     input wire [3:0] stop_coarse,
     input wire [15:0] stop_medium,
     input wire mode_req,
-    input wire [8:0] demo_fine,
+    input wire [12:0] demo_fine,
     output reg mode_active,
     output wire arm_n,
     output reg [7:0] result,

@@ -58,7 +58,7 @@ def placement(record):
             continue
         group = next((group for prefix, group in [('stop_endpoint/', 'STOP endpoint'), ('demo_vernier/', 'Vernier chain'), ('stimulus', 'Supply-island reservation')] if name.startswith(prefix)), 'Digital / physical cells')
         groups[group].append(Rectangle((int(x)/units, int(y)/units), *sizes[cell]))
-    assert len(groups['STOP endpoint']) == 54 and len(groups['Vernier chain']) == 27
+    assert len(groups['STOP endpoint']) == 54 and len(groups['Vernier chain']) == 39
     fig, ax = plt.subplots(figsize=(8, 7), layout='constrained')
     for group, color in colors.items():
         ax.add_collection(PatchCollection(groups[group], facecolor=color, edgecolor='white', linewidth=.15))

@@ -11,7 +11,7 @@ from project import ROOT, SC, TOP, digest, executable, pdk_root, sources
 BUILD = ROOT / "build/synth"
 OUT = ROOT / "synth"
 PG = ("VPWR", "VGND")
-SENSITIVE = {"tdc_frontend": 7, "tdc_medium": 48, "tdc_vernier": 27, "tdc_vcd": 3}
+SENSITIVE = {"tdc_frontend": 7, "tdc_medium": 48, "tdc_vernier": 39, "tdc_vcd": 3}
 
 
 def safe(name):
@@ -216,6 +216,7 @@ synth -noabc -flatten -top {TOP}
 dfflibmap -liberty "{liberty}"
 abc -liberty "{liberty}"
 clean
+delete t:$scopeinfo
 check -assert
 write_json "{BUILD}/mapped.json"
 stat -liberty "{liberty}"

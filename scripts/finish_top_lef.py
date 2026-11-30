@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Expose boundary power straps, retaining internal straps as LEF obstructions.
 
-Magic exports an internal macro-region ground strap as another top-level PORT.
+Magic may export an internal macro-region strap as another top-level PORT.
 Tiny Tapeout requires each exported power strap to span almost the full height.
 This changes only the abstract's access classification, never GDS geometry.
 """
@@ -44,17 +44,20 @@ for pin in ('VPWR', 'VGND'):
             retained += 1
     assert retained >= 1, pin
     text = text[:match.start()] + block + text[match.end():]
-assert removed, 'Expected an internal PDN strap to reclassify; review changed source LEF'
-obstructions = re.search(r'  OBS\n.*?    END\n', text, re.S)
-if not obstructions:
-    obstructions = re.search(r'  OBS\n.*?  END\n', text, re.S)
-assert obstructions
-extra = '      LAYER Metal4 ;\n' + ''.join('        RECT ' + ' '.join(f'{v:.3f}' for v in p['rect_um']) + ' ;\n' for p in removed)
-insert_at = obstructions.end() - len(obstructions[0].splitlines(keepends=True)[-1])
-text = text[:insert_at] + extra + text[insert_at:]
+# Some macro positions produce only full-height power ports. In that case
+# the source LEF already has the right access classification: keep it intact.
+# The GDS coverage and retained-port checks above still apply to both cases.
+if removed:
+    obstructions = re.search(r'  OBS\n.*?    END\n', text, re.S)
+    if not obstructions:
+        obstructions = re.search(r'  OBS\n.*?  END\n', text, re.S)
+    assert obstructions
+    extra = '      LAYER Metal4 ;\n' + ''.join('        RECT ' + ' '.join(f'{v:.3f}' for v in p['rect_um']) + ' ;\n' for p in removed)
+    insert_at = obstructions.end() - len(obstructions[0].splitlines(keepends=True)[-1])
+    text = text[:insert_at] + extra + text[insert_at:]
 a.out.parent.mkdir(parents=True, exist_ok=True)
 a.out.write_text(text)
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 a.out.with_suffix('.lef_check.json').write_text(json.dumps(dict(status='PASS', reclassified_as_obstruction=removed,
     gds_unchanged=True, gds_sha256=sha(a.gds), source_lef_sha256=sha(a.lef), final_lef_sha256=sha(a.out)),indent=2)+'\n')
-print('PASS: internal ground access is an obstruction; boundary power pins retained and covered by GDS')
+print(f'PASS: {len(removed)} internal power ports reclassified; boundary power pins retained and covered by GDS')

@@ -85,7 +85,7 @@ for corner in ["nom_tt_025C_3v30", "nom_ff_n40C_3v60", "nom_ss_125C_3v00"]:
         snapshot_text,
     )
     assert (
-        len(captures) == 29 and "missing=0 violations=0" in snapshot_text
+        len(captures) == 33 and "missing=0 violations=0" in snapshot_text
     ), snapshot_text
     snapshot_results[corner] = {
         name: dict(

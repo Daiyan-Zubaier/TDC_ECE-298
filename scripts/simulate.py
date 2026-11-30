@@ -12,7 +12,7 @@ import subprocess
 import time
 import numpy as np
 from project import ROOT, manifest, executable, digest, pdk_root
-from benches import defaults, prepare_models, system, system_sequence
+from benches import defaults, prepare_models, system, system_sequence, FINE_STAGES
 
 OUT = ROOT / "build/simulations"
 # Freeze the loaded verification version, even if a long simulation outlives
@@ -120,7 +120,7 @@ def run(b, xschem=False):
     if b.metadata.get("kind") in ("fine", "medium", "demo"):
         fine = b.metadata["kind"] != "medium"
         prefix = "fine" if fine else "therm"
-        n = 9 if fine else 16
+        n = FINE_STAGES if fine else 16
         bits = [logic(values[f"{prefix}_{i}"], b.vdd) for i in range(n)]
         code = decode(values, "code", 4, b.vdd)
         overflow = logic(values["overflow"], b.vdd)
@@ -136,10 +136,10 @@ def run(b, xschem=False):
             invalid=bool(overflow or bubble),
         )
     if b.metadata.get("kind") == "system_capture":
-        bits = [logic(values[f"comparison_{i}"], b.vdd) for i in range(9)]
+        bits = [logic(values[f"comparison_{i}"], b.vdd) for i in range(FINE_STAGES)]
         record.update(
             captured_bits=bits,
-            code=9 - sum(bits),
+            code=FINE_STAGES - sum(bits),
             invalid=not any(bits) or bits != sorted(bits),
         )
     if b.metadata.get("kind") in ("vcd", "demo"):
@@ -188,7 +188,7 @@ def run(b, xschem=False):
         with table_path.open() as table_file:
             columns = table_file.readline().lower().split()
         snapshot_nodes = [f"v(xdut.stop_medium_{i})" for i in range(16)]
-        snapshot_nodes += [f"v(xdut.demo_fine_{i})" for i in range(9)]
+        snapshot_nodes += [f"v(xdut.demo_fine_{i})" for i in range(FINE_STAGES)]
         snapshot_nodes += ["v(uio_out_0)", "v(uio_out_1)", "v(xdut.start_launched)"]
         # Routed RC benches observe physical driver nodes through an explicit
         # name map; schematic benches retain their original hierarchy names.
@@ -222,14 +222,16 @@ def run(b, xschem=False):
                 )[1]
             )
             sample = snapshots[np.argmin(abs(snapshots[:, 0] - sample_ns * 1e-9))]
-            voltages = sample[17:26] if shot["mode"] else sample[1:17]
+            voltages = sample[17 : 17 + FINE_STAGES] if shot["mode"] else sample[1:17]
             raw = decode(values, f"raw{i}", 8, b.vdd)
             flags = decode(values, f"status{i}", 3, b.vdd)
             try:
                 bits = [logic(v, b.vdd) for v in voltages]
-                snapshot_code = 9 - sum(bits) if shot["mode"] else sum(bits)
+                snapshot_code = (
+                    FINE_STAGES - sum(bits) if shot["mode"] else sum(bits)
+                )
                 snapshot_bad = snapshot_code == (
-                    9 if shot["mode"] else 16
+                    FINE_STAGES if shot["mode"] else 16
                 ) or bits != sorted(bits, reverse=not shot["mode"])
             except AssertionError:
                 # Rejected external shots may never clock these unreset flops.

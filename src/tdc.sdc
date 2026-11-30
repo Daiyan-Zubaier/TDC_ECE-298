@@ -97,8 +97,8 @@ set snapshots [tdc_pins {.*(endpoint/.*(medium_sample|sample)|demo_vernier/.*com
 set raw_outputs [tdc_registers {(^|/)(result|error)(\[|$)}]
 set raw_d [tdc_data_pins $raw_outputs]
 
-# Expect 4 coarse + 16 medium + 9 fine snapshots, and 8 result bits + 1 error bit.
-if {[llength $snapshots] != 29 || [llength $raw_d] != 9} {
+# Expect 4 coarse + 16 medium + 13 fine snapshots, and 8 result bits + 1 error bit.
+if {[llength $snapshots] != 33 || [llength $raw_d] != 9} {
     error "Snapshot or raw-result collections do not match the physical architecture"
 }
 

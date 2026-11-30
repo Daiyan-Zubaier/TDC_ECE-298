@@ -6,22 +6,24 @@
 `define TDC_PG
 `endif
 
-/** Compare the fast and slow edges at nine taps, as in fine_delay_line.sch */
-/** fine[0] is the first tap, labeled D8 in the schematic */
+/** Compare the fast and slow edges at thirteen taps, extending fine_delay_line.sch */
+/** fine[0] is the first tap, labeled D8 in the original nine-tap schematic */
 (* keep_hierarchy = 1 *)
-module tdc_vernier (
+module tdc_vernier #(
+    parameter integer STAGES = 13
+) (
 `ifdef USE_POWER_PINS
     inout wire VPWR,
     inout wire VGND,
 `endif
     input wire slow_in,
     input wire fast_in,
-    output wire [8:0] fine
+    output wire [STAGES - 1:0] fine
 );
-    wire [8:0] slow, fast;
+    wire [STAGES - 1:0] slow, fast;
     genvar j;
 
-    for (j = 0; j < 9; j = j + 1) begin : stages
+    for (j = 0; j < STAGES; j = j + 1) begin : stages
         (* keep = 1 *) gf180mcu_fd_sc_mcu7t5v0__dlya_4 slow_cell (
             `TDC_PG
             .I(j == 0 ? slow_in : slow[j - 1]),

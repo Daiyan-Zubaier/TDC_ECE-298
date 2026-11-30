@@ -24,6 +24,6 @@ foreach pin $audit_snapshots {
 puts "SNAPSHOT_PATH_SUMMARY captures=[llength $audit_snapshots] destinations=[llength $audit_destinations] missing=$audit_missing violations=$audit_violations"
 puts "%OL_END_REPORT"
 
-if {[llength $audit_snapshots] != 29 || [llength $audit_destinations] != 9 || $audit_missing || $audit_violations} {
+if {[llength $audit_snapshots] != 33 || [llength $audit_destinations] != 9 || $audit_missing || $audit_violations} {
     error "Bundled-data path audit failed; inspect snapshot_paths.rpt"
 }

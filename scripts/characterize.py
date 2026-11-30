@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from project import ROOT
-from benches import medium, fine, vcd, system
+from benches import medium, fine, vcd, system, FINE_STAGES
 from simulate import run
 from numerics import evaluate as numerical_checks
 
@@ -122,7 +122,7 @@ def main():
             for line in capture.measures
             if not any((" " + p) in line for p in ("raw0_", "status0_", "held0_"))
         ]
-        for i in range(9):
+        for i in range(FINE_STAGES):
             capture.sample(f"comparison_{i}", f"xdut.demo_fine_{i}", 740)
         jobs.append(capture)
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:

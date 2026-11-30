@@ -87,9 +87,9 @@ class CalibrationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             decode_medium(0x07, 2195)
         self.assertEqual(decode_lut(0x35, [i * 2000 for i in range(16)]), 50000)
-        self.assertEqual(decode_lut(7, [i * 150 for i in range(9)], "fine"), 1050)
+        self.assertEqual(decode_lut(7, [i * 150 for i in range(13)], "fine"), 1050)
         with self.assertRaises(ValueError):
-            decode_lut(0x17, [0] * 9, "fine")
+            decode_lut(0x17, [0] * 13, "fine")
         with self.assertRaises(ValueError):
             decode_lut(0x35, [0] * 15)
         with self.assertRaises(ValueError):

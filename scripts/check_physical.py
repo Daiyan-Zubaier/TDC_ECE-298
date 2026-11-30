@@ -63,7 +63,7 @@ def main():
         raise SystemExit(
             "Physical comparison requires the elaborated electrical JSON; run make synth first."
         )
-    golden_script = f'read_json "{ROOT}/build/synth/electrical.json"\nsetattr -mod -unset keep_hierarchy\nsetattr -unset keep_hierarchy\nflatten\nwrite_json "{out}/golden_flat.json"\n'
+    golden_script = f'read_json "{ROOT}/build/synth/electrical.json"\nsetattr -mod -unset keep_hierarchy\nsetattr -unset keep_hierarchy\nflatten\ndelete t:$scopeinfo\nwrite_json "{out}/golden_flat.json"\n'
     (out / "golden.ys").write_text(golden_script)
     subprocess.run(
         [executable("yosys"), "-Q", "-T", "-s", str(out / "golden.ys")],
@@ -123,7 +123,7 @@ def main():
             {
                 "cells_per_endpoint": 54,
                 "endpoints": 1,
-                "vernier_cells": 27,
+                "vernier_cells": 39,
                 "boundary_buffers": 4,
                 "internal_connectivity_preserved": True,
                 "direct_adjustable_supply_connection": True,

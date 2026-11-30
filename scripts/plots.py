@@ -612,7 +612,7 @@ def main():
             )
         valid = [r for r in system_fine_rows if r["flags"] == 1]
         axs[1].scatter([r["vctrl"] for r in valid], [r["raw_byte"] for r in valid])
-        axs[0].set_ylabel("Code from nine captured comparisons")
+        axs[0].set_ylabel("Code from thirteen captured comparisons")
         axs[1].set_ylabel("Accepted raw 0000FFFF byte")
         axs[0].legend()
         for ax in axs:

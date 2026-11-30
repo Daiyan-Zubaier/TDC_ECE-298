@@ -10,6 +10,10 @@ import re
 import math
 from project import ROOT, manifest, pdk_root, SC, digest
 
+# Fine Vernier stage count. Extended from 9 to 13 to widen the catch-up range;
+# keep this the single source for fine tap/encoder widths in the benches.
+FINE_STAGES = 13
+
 
 @dataclass
 class Bench:
@@ -170,30 +174,34 @@ def medium(interval=7, corner="typical", vdd=3.3, temp=25, name="medium"):
 
 def fine(interval=0.4, corner="typical", vdd=3.3, temp=25, name="fine"):
     b = conditions(
-        Bench(name, "Nine-stage Vernier and shared encoder", 45, 0.005),
+        Bench(name, "Thirteen-stage Vernier and shared encoder", 45, 0.005),
         corner,
         vdd,
         temp,
     )
     b.add("Xdut", "tdc_vernier")
-    b.add("Xencoder", "fine_encoder", **{f"therm_{i}": f"fine_{i}" for i in range(9)})
+    b.add(
+        "Xencoder",
+        "fine_encoder",
+        **{f"therm_{i}": f"fine_{i}" for i in range(FINE_STAGES)},
+    )
     b.lines = [
         pulse("slow_in", 5, 25, 100, vdd),
         pulse("fast_in", 5 + interval, 25, 100, vdd),
     ]
     b.graphs = [
         ("Input edges", volt(["slow_in", "fast_in"])),
-        ("Slow path", volt([f"xdut.slow_{i}" for i in range(9)])),
-        ("Fast path", volt([f"xdut.fast_{i}" for i in range(9)])),
-        ("All comparator outputs", volt(bus("fine", 9))),
+        ("Slow path", volt([f"xdut.slow_{i}" for i in range(FINE_STAGES)])),
+        ("Fast path", volt([f"xdut.fast_{i}" for i in range(FINE_STAGES)])),
+        ("All comparator outputs", volt(bus("fine", FINE_STAGES))),
         ("Code and validity", volt(bus("code", 4) + ["overflow", "bubble"])),
     ]
     for path in ("slow", "fast"):
-        for i in range(9):
+        for i in range(FINE_STAGES):
             b.measures.append(
                 f".meas tran {path}{i} WHEN v(xdut.{path}_{i})={vdd/2} RISE=1"
             )
-    for p in bus("fine", 9) + bus("code", 4) + ["overflow", "bubble"]:
+    for p in bus("fine", FINE_STAGES) + bus("code", 4) + ["overflow", "bubble"]:
         b.sample(p, p, 25)
     b.metadata = {"interval_ns": interval, "kind": "fine"}
     return b
@@ -221,10 +229,12 @@ def vcd(bias=2.8, corner="typical", vdd=3.3, temp=25, loaded=False, name="vcd"):
     if loaded:
         b.add("Xdut", "tdc_vernier", slow_in="launch", fast_in="delayed")
         b.add(
-            "Xencoder", "fine_encoder", **{f"therm_{i}": f"fine_{i}" for i in range(9)}
+            "Xencoder",
+            "fine_encoder",
+            **{f"therm_{i}": f"fine_{i}" for i in range(FINE_STAGES)},
         )
         b.lines.append(f"Xstatus delayed status VDD VDD VSS VSS {SC}__buf_4")
-        for p in bus("fine", 9) + bus("code", 4) + ["overflow", "bubble"]:
+        for p in bus("fine", FINE_STAGES) + bus("code", 4) + ["overflow", "bubble"]:
             b.sample(p, p, 50)
     else:
         b.lines.append("Cload delayed 0 5f")
@@ -241,9 +251,9 @@ def vcd(bias=2.8, corner="typical", vdd=3.3, temp=25, loaded=False, name="vcd"):
     ]
     if loaded:
         b.graphs += [
-            ("All nine comparisons", volt(bus("fine", 9))),
-            ("Slow chain", volt([f"xdut.slow_{i}" for i in range(9)])),
-            ("Fast chain", volt([f"xdut.fast_{i}" for i in range(9)])),
+            ("All comparisons", volt(bus("fine", FINE_STAGES))),
+            ("Slow chain", volt([f"xdut.slow_{i}" for i in range(FINE_STAGES)])),
+            ("Fast chain", volt([f"xdut.fast_{i}" for i in range(FINE_STAGES)])),
             ("Code and status", volt(bus("code", 4) + ["overflow", "bubble"])),
         ]
     b.measures += [
@@ -289,9 +299,10 @@ def encoders():
         },
     )
     patterns = [
-        ((1 << i) - 1, ((1 << 9) - 1) ^ ((1 << min(i, 9)) - 1)) for i in range(17)
-    ] + [(0x000A, 0x105), (0x5555, 0x155), (0xFFFF, 0), (0, 0x1FF)]
-    for prefix, width, index in [("m", 16, 0), ("f", 9, 1)]:
+        ((1 << i) - 1, ((1 << FINE_STAGES) - 1) ^ ((1 << min(i, FINE_STAGES)) - 1))
+        for i in range(17)
+    ] + [(0x000A, 0x1514), (0x5555, 0x1555), (0xFFFF, 0), (0, (1 << FINE_STAGES) - 1)]
+    for prefix, width, index in [("m", 16, 0), ("f", FINE_STAGES, 1)]:
         for bit in range(width):
             points = ["0 0"]
             for j, p in enumerate(patterns):
@@ -314,10 +325,10 @@ def encoders():
         )
     for j, (m, f) in enumerate(patterns):
         mb = any(not (m >> i & 1) and (m >> (i + 1) & 1) for i in range(15))
-        fb = any((f >> i & 1) and not (f >> (i + 1) & 1) for i in range(8))
+        fb = any((f >> i & 1) and not (f >> (i + 1) & 1) for i in range(FINE_STAGES - 1))
         for prefix, code, overflow, bubble in [
             ("m", m.bit_count() % 16, m == 65535, mb),
-            ("f", 9 - f.bit_count(), f == 0, fb),
+            ("f", FINE_STAGES - f.bit_count(), f == 0, fb),
         ]:
             b.bitcheck(
                 f"{prefix}_pattern{j}",
@@ -382,7 +393,7 @@ def system(
         ),
         ("Four-bit coarse count", volt([f"xdut.coarse_{i}" for i in range(4)])),
         ("Medium snapshots", volt([f"xdut.stop_medium_{i}" for i in range(16)])),
-        ("Fine snapshots", volt([f"xdut.demo_fine_{i}" for i in range(9)])),
+        ("Fine snapshots", volt([f"xdut.demo_fine_{i}" for i in range(FINE_STAGES)])),
         ("Raw byte", volt(bus("uo_out", 8))),
         ("DONE, BUSY, ERROR", volt(bus("uio_out", 3))),
         ("Supply currents", ["i(VDD)", "i(Vctrl)"]),
@@ -395,11 +406,11 @@ def system(
         ),
         (
             "Fine slow propagation",
-            volt([f"xdut.xdemo_vernier.slow_{i}" for i in range(9)]),
+            volt([f"xdut.xdemo_vernier.slow_{i}" for i in range(FINE_STAGES)]),
         ),
         (
             "Fine fast propagation",
-            volt([f"xdut.xdemo_vernier.fast_{i}" for i in range(9)]),
+            volt([f"xdut.xdemo_vernier.fast_{i}" for i in range(FINE_STAGES)]),
         ),
     ]
     b.bitcheck("reset_data", bus("uo_out", 8), 30, 0)

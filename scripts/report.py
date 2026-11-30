@@ -83,10 +83,10 @@ This evidence applies to the clock-aligned START revision in [architecture.md](a
 | Protocol | Clock-aligned START, held START, extra edges, unused SEL/calibration pins, fine mode, mode changes, reset |
 | Stage and DC SPICE | Medium=6, fine=2, four-bit counter reset/count, inverter and NFET checks |
 | Full-core reset OP | Data/status/output enables checked in mapped transistor hierarchy |
-| Demo SPICE | Existing supply-controlled delay and loaded nine-comparator chain checked |
+| Demo SPICE | Existing supply-controlled delay and loaded thirteen-comparator chain checked |
 | STOP endpoint SPICE | {record['endpoint_points']} phase/PVT points with the four-bit endpoint |
 | Host conversion | {record['host_replays']} sampled endpoint replays; no on-chip arithmetic |
-| Physical preservation | One 54-cell endpoint and 27 Vernier cells retain types and internal connections |
+| Physical preservation | One 54-cell endpoint and 39 Vernier cells retain types and internal connections |
 
 Synthesis maps to **{count} leaf instances versus 2,053 before ({record['mapped_reduction_percent']:.1f}% fewer)**, counting the three-cell analog generator as one macro in both totals. This is a like-for-like synthesis comparison; physical filler/tap/clock cells are not included.
 

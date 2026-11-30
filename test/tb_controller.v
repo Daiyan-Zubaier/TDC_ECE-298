@@ -11,7 +11,7 @@ module tb_controller;
     reg [15:0] stop_medium = 16'hffff;
     reg mode_req = 0;
     wire mode_active;
-    reg [8:0] demo_fine = 9'h1ff;
+    reg [12:0] demo_fine = 13'h1fff;
     wire arm_n, done, busy, error;
     wire [7:0] result;
     integer cases = 0;

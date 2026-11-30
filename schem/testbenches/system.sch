@@ -96,7 +96,7 @@ Vzero_ui_in_5 ui_in_5 0 0
 Vzero_ui_in_7 ui_in_7 0 0
 Vui_in_1 ui_in_1 0 PULSE(0 3.3 657.4n 20p 20p 80n 10000n)
 .tran 0.1n 1600n 0 0.1n
-.save v(clk) v(ui_in_0) v(ui_in_1) v(ui_in_6) v(rst_n) v(xdut.start_launched) v(xdut.stop_launched) v(xdut.stop_captured) v(xdut.demo_launch) v(xdut.demo_delayed) v(xdut.coarse_0) v(xdut.coarse_1) v(xdut.coarse_2) v(xdut.coarse_3) v(xdut.stop_medium_0) v(xdut.stop_medium_1) v(xdut.stop_medium_2) v(xdut.stop_medium_3) v(xdut.stop_medium_4) v(xdut.stop_medium_5) v(xdut.stop_medium_6) v(xdut.stop_medium_7) v(xdut.stop_medium_8) v(xdut.stop_medium_9) v(xdut.stop_medium_10) v(xdut.stop_medium_11) v(xdut.stop_medium_12) v(xdut.stop_medium_13) v(xdut.stop_medium_14) v(xdut.stop_medium_15) v(xdut.demo_fine_0) v(xdut.demo_fine_1) v(xdut.demo_fine_2) v(xdut.demo_fine_3) v(xdut.demo_fine_4) v(xdut.demo_fine_5) v(xdut.demo_fine_6) v(xdut.demo_fine_7) v(xdut.demo_fine_8) v(uo_out_0) v(uo_out_1) v(uo_out_2) v(uo_out_3) v(uo_out_4) v(uo_out_5) v(uo_out_6) v(uo_out_7) v(uio_out_0) v(uio_out_1) v(uio_out_2) i(VDD) i(Vctrl) v(ua_0) v(xdut.xstop_endpoint.xmedium.taps_1) v(xdut.xstop_endpoint.xmedium.taps_7) v(xdut.xstop_endpoint.xmedium.taps_15) v(xdut.xstop_endpoint.xmedium.taps_23) v(xdut.xstop_endpoint.xmedium.taps_31) v(xdut.xdemo_vernier.slow_0) v(xdut.xdemo_vernier.slow_1) v(xdut.xdemo_vernier.slow_2) v(xdut.xdemo_vernier.slow_3) v(xdut.xdemo_vernier.slow_4) v(xdut.xdemo_vernier.slow_5) v(xdut.xdemo_vernier.slow_6) v(xdut.xdemo_vernier.slow_7) v(xdut.xdemo_vernier.slow_8) v(xdut.xdemo_vernier.fast_0) v(xdut.xdemo_vernier.fast_1) v(xdut.xdemo_vernier.fast_2) v(xdut.xdemo_vernier.fast_3) v(xdut.xdemo_vernier.fast_4) v(xdut.xdemo_vernier.fast_5) v(xdut.xdemo_vernier.fast_6) v(xdut.xdemo_vernier.fast_7) v(xdut.xdemo_vernier.fast_8) v(uio_oe_0) v(uio_oe_1) v(uio_oe_2) v(uio_oe_3) v(uio_oe_4) v(uio_oe_5) v(uio_oe_6) v(uio_oe_7)
+.save v(clk) v(ui_in_0) v(ui_in_1) v(ui_in_6) v(rst_n) v(xdut.start_launched) v(xdut.stop_launched) v(xdut.stop_captured) v(xdut.demo_launch) v(xdut.demo_delayed) v(xdut.coarse_0) v(xdut.coarse_1) v(xdut.coarse_2) v(xdut.coarse_3) v(xdut.stop_medium_0) v(xdut.stop_medium_1) v(xdut.stop_medium_2) v(xdut.stop_medium_3) v(xdut.stop_medium_4) v(xdut.stop_medium_5) v(xdut.stop_medium_6) v(xdut.stop_medium_7) v(xdut.stop_medium_8) v(xdut.stop_medium_9) v(xdut.stop_medium_10) v(xdut.stop_medium_11) v(xdut.stop_medium_12) v(xdut.stop_medium_13) v(xdut.stop_medium_14) v(xdut.stop_medium_15) v(xdut.demo_fine_0) v(xdut.demo_fine_1) v(xdut.demo_fine_2) v(xdut.demo_fine_3) v(xdut.demo_fine_4) v(xdut.demo_fine_5) v(xdut.demo_fine_6) v(xdut.demo_fine_7) v(xdut.demo_fine_8) v(xdut.demo_fine_9) v(xdut.demo_fine_10) v(xdut.demo_fine_11) v(xdut.demo_fine_12) v(uo_out_0) v(uo_out_1) v(uo_out_2) v(uo_out_3) v(uo_out_4) v(uo_out_5) v(uo_out_6) v(uo_out_7) v(uio_out_0) v(uio_out_1) v(uio_out_2) i(VDD) i(Vctrl) v(ua_0) v(xdut.xstop_endpoint.xmedium.taps_1) v(xdut.xstop_endpoint.xmedium.taps_7) v(xdut.xstop_endpoint.xmedium.taps_15) v(xdut.xstop_endpoint.xmedium.taps_23) v(xdut.xstop_endpoint.xmedium.taps_31) v(xdut.xdemo_vernier.slow_0) v(xdut.xdemo_vernier.slow_1) v(xdut.xdemo_vernier.slow_2) v(xdut.xdemo_vernier.slow_3) v(xdut.xdemo_vernier.slow_4) v(xdut.xdemo_vernier.slow_5) v(xdut.xdemo_vernier.slow_6) v(xdut.xdemo_vernier.slow_7) v(xdut.xdemo_vernier.slow_8) v(xdut.xdemo_vernier.slow_9) v(xdut.xdemo_vernier.slow_10) v(xdut.xdemo_vernier.slow_11) v(xdut.xdemo_vernier.slow_12) v(xdut.xdemo_vernier.fast_0) v(xdut.xdemo_vernier.fast_1) v(xdut.xdemo_vernier.fast_2) v(xdut.xdemo_vernier.fast_3) v(xdut.xdemo_vernier.fast_4) v(xdut.xdemo_vernier.fast_5) v(xdut.xdemo_vernier.fast_6) v(xdut.xdemo_vernier.fast_7) v(xdut.xdemo_vernier.fast_8) v(xdut.xdemo_vernier.fast_9) v(xdut.xdemo_vernier.fast_10) v(xdut.xdemo_vernier.fast_11) v(xdut.xdemo_vernier.fast_12) v(uio_oe_0) v(uio_oe_1) v(uio_oe_2) v(uio_oe_3) v(uio_oe_4) v(uio_oe_5) v(uio_oe_6) v(uio_oe_7)
 .meas tran reset_data_0 FIND v(uo_out_0) AT=30n
 .meas tran reset_data_1 FIND v(uo_out_1) AT=30n
 .meas tran reset_data_2 FIND v(uo_out_2) AT=30n
@@ -144,7 +144,7 @@ run
 write system.raw
 set wr_singlescale
 set wr_vecnames
-wrdata system.dat v(clk) v(ui_in_0) v(ui_in_1) v(ui_in_6) v(rst_n) v(xdut.start_launched) v(xdut.stop_launched) v(xdut.stop_captured) v(xdut.demo_launch) v(xdut.demo_delayed) v(xdut.coarse_0) v(xdut.coarse_1) v(xdut.coarse_2) v(xdut.coarse_3) v(xdut.stop_medium_0) v(xdut.stop_medium_1) v(xdut.stop_medium_2) v(xdut.stop_medium_3) v(xdut.stop_medium_4) v(xdut.stop_medium_5) v(xdut.stop_medium_6) v(xdut.stop_medium_7) v(xdut.stop_medium_8) v(xdut.stop_medium_9) v(xdut.stop_medium_10) v(xdut.stop_medium_11) v(xdut.stop_medium_12) v(xdut.stop_medium_13) v(xdut.stop_medium_14) v(xdut.stop_medium_15) v(xdut.demo_fine_0) v(xdut.demo_fine_1) v(xdut.demo_fine_2) v(xdut.demo_fine_3) v(xdut.demo_fine_4) v(xdut.demo_fine_5) v(xdut.demo_fine_6) v(xdut.demo_fine_7) v(xdut.demo_fine_8) v(uo_out_0) v(uo_out_1) v(uo_out_2) v(uo_out_3) v(uo_out_4) v(uo_out_5) v(uo_out_6) v(uo_out_7) v(uio_out_0) v(uio_out_1) v(uio_out_2) i(VDD) i(Vctrl) v(ua_0) v(xdut.xstop_endpoint.xmedium.taps_1) v(xdut.xstop_endpoint.xmedium.taps_7) v(xdut.xstop_endpoint.xmedium.taps_15) v(xdut.xstop_endpoint.xmedium.taps_23) v(xdut.xstop_endpoint.xmedium.taps_31) v(xdut.xdemo_vernier.slow_0) v(xdut.xdemo_vernier.slow_1) v(xdut.xdemo_vernier.slow_2) v(xdut.xdemo_vernier.slow_3) v(xdut.xdemo_vernier.slow_4) v(xdut.xdemo_vernier.slow_5) v(xdut.xdemo_vernier.slow_6) v(xdut.xdemo_vernier.slow_7) v(xdut.xdemo_vernier.slow_8) v(xdut.xdemo_vernier.fast_0) v(xdut.xdemo_vernier.fast_1) v(xdut.xdemo_vernier.fast_2) v(xdut.xdemo_vernier.fast_3) v(xdut.xdemo_vernier.fast_4) v(xdut.xdemo_vernier.fast_5) v(xdut.xdemo_vernier.fast_6) v(xdut.xdemo_vernier.fast_7) v(xdut.xdemo_vernier.fast_8) v(uio_oe_0) v(uio_oe_1) v(uio_oe_2) v(uio_oe_3) v(uio_oe_4) v(uio_oe_5) v(uio_oe_6) v(uio_oe_7)
+wrdata system.dat v(clk) v(ui_in_0) v(ui_in_1) v(ui_in_6) v(rst_n) v(xdut.start_launched) v(xdut.stop_launched) v(xdut.stop_captured) v(xdut.demo_launch) v(xdut.demo_delayed) v(xdut.coarse_0) v(xdut.coarse_1) v(xdut.coarse_2) v(xdut.coarse_3) v(xdut.stop_medium_0) v(xdut.stop_medium_1) v(xdut.stop_medium_2) v(xdut.stop_medium_3) v(xdut.stop_medium_4) v(xdut.stop_medium_5) v(xdut.stop_medium_6) v(xdut.stop_medium_7) v(xdut.stop_medium_8) v(xdut.stop_medium_9) v(xdut.stop_medium_10) v(xdut.stop_medium_11) v(xdut.stop_medium_12) v(xdut.stop_medium_13) v(xdut.stop_medium_14) v(xdut.stop_medium_15) v(xdut.demo_fine_0) v(xdut.demo_fine_1) v(xdut.demo_fine_2) v(xdut.demo_fine_3) v(xdut.demo_fine_4) v(xdut.demo_fine_5) v(xdut.demo_fine_6) v(xdut.demo_fine_7) v(xdut.demo_fine_8) v(xdut.demo_fine_9) v(xdut.demo_fine_10) v(xdut.demo_fine_11) v(xdut.demo_fine_12) v(uo_out_0) v(uo_out_1) v(uo_out_2) v(uo_out_3) v(uo_out_4) v(uo_out_5) v(uo_out_6) v(uo_out_7) v(uio_out_0) v(uio_out_1) v(uio_out_2) i(VDD) i(Vctrl) v(ua_0) v(xdut.xstop_endpoint.xmedium.taps_1) v(xdut.xstop_endpoint.xmedium.taps_7) v(xdut.xstop_endpoint.xmedium.taps_15) v(xdut.xstop_endpoint.xmedium.taps_23) v(xdut.xstop_endpoint.xmedium.taps_31) v(xdut.xdemo_vernier.slow_0) v(xdut.xdemo_vernier.slow_1) v(xdut.xdemo_vernier.slow_2) v(xdut.xdemo_vernier.slow_3) v(xdut.xdemo_vernier.slow_4) v(xdut.xdemo_vernier.slow_5) v(xdut.xdemo_vernier.slow_6) v(xdut.xdemo_vernier.slow_7) v(xdut.xdemo_vernier.slow_8) v(xdut.xdemo_vernier.slow_9) v(xdut.xdemo_vernier.slow_10) v(xdut.xdemo_vernier.slow_11) v(xdut.xdemo_vernier.slow_12) v(xdut.xdemo_vernier.fast_0) v(xdut.xdemo_vernier.fast_1) v(xdut.xdemo_vernier.fast_2) v(xdut.xdemo_vernier.fast_3) v(xdut.xdemo_vernier.fast_4) v(xdut.xdemo_vernier.fast_5) v(xdut.xdemo_vernier.fast_6) v(xdut.xdemo_vernier.fast_7) v(xdut.xdemo_vernier.fast_8) v(xdut.xdemo_vernier.fast_9) v(xdut.xdemo_vernier.fast_10) v(xdut.xdemo_vernier.fast_11) v(xdut.xdemo_vernier.fast_12) v(uio_oe_0) v(uio_oe_1) v(uio_oe_2) v(uio_oe_3) v(uio_oe_4) v(uio_oe_5) v(uio_oe_6) v(uio_oe_7)
 quit
 .endc
 "}
@@ -276,7 +276,7 @@ unity=1
 xlabmag=1
 ylabmag=1
 dataset=-1
-color="4 5 6 7 8 9 10 11 12"
+color="4 5 6 7 8 9 10 11 12 13 14 15 4"
 node="xdut.demo_fine_0
 xdut.demo_fine_1
 xdut.demo_fine_2
@@ -285,7 +285,11 @@ xdut.demo_fine_4
 xdut.demo_fine_5
 xdut.demo_fine_6
 xdut.demo_fine_7
-xdut.demo_fine_8"
+xdut.demo_fine_8
+xdut.demo_fine_9
+xdut.demo_fine_10
+xdut.demo_fine_11
+xdut.demo_fine_12"
 digital=1
 rainbow=1}
 T {Raw byte} 600 1372 0 0 0.23 0.23 {}
@@ -424,7 +428,7 @@ unity=1
 xlabmag=1
 ylabmag=1
 dataset=-1
-color="4 5 6 7 8 9 10 11 12"
+color="4 5 6 7 8 9 10 11 12 13 14 15 4"
 node="xdut.xdemo_vernier.slow_0
 xdut.xdemo_vernier.slow_1
 xdut.xdemo_vernier.slow_2
@@ -433,7 +437,11 @@ xdut.xdemo_vernier.slow_4
 xdut.xdemo_vernier.slow_5
 xdut.xdemo_vernier.slow_6
 xdut.xdemo_vernier.slow_7
-xdut.xdemo_vernier.slow_8"
+xdut.xdemo_vernier.slow_8
+xdut.xdemo_vernier.slow_9
+xdut.xdemo_vernier.slow_10
+xdut.xdemo_vernier.slow_11
+xdut.xdemo_vernier.slow_12"
 digital=0
 rainbow=0}
 T {Fine fast propagation} 600 3052 0 0 0.23 0.23 {}
@@ -453,7 +461,7 @@ unity=1
 xlabmag=1
 ylabmag=1
 dataset=-1
-color="4 5 6 7 8 9 10 11 12"
+color="4 5 6 7 8 9 10 11 12 13 14 15 4"
 node="xdut.xdemo_vernier.fast_0
 xdut.xdemo_vernier.fast_1
 xdut.xdemo_vernier.fast_2
@@ -462,6 +470,10 @@ xdut.xdemo_vernier.fast_4
 xdut.xdemo_vernier.fast_5
 xdut.xdemo_vernier.fast_6
 xdut.xdemo_vernier.fast_7
-xdut.xdemo_vernier.fast_8"
+xdut.xdemo_vernier.fast_8
+xdut.xdemo_vernier.fast_9
+xdut.xdemo_vernier.fast_10
+xdut.xdemo_vernier.fast_11
+xdut.xdemo_vernier.fast_12"
 digital=0
 rainbow=0}

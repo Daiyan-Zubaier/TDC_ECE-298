@@ -30,14 +30,14 @@ def decode_lut(word, delays_ps, mode="external", offset_ps=0, period_ps=20000):
         raise ValueError("Mode must be external or fine")
     if not math.isfinite(offset_ps) or not math.isfinite(period_ps) or period_ps <= 0:
         raise ValueError("Offset must be finite; period must be finite and positive")
-    size = 16 if mode == "external" else 9
+    size = 16 if mode == "external" else 13
     if len(delays_ps) != size or not all(math.isfinite(x) for x in delays_ps):
         raise ValueError(f"{mode} lookup table must contain {size} finite values in ps")
     if any(a > b for a, b in zip(delays_ps, delays_ps[1:])):
         raise ValueError("Calibration table must follow increasing physical code order")
     if mode == "fine":
-        if word > 8:
-            raise ValueError("Fine result must be 0000FFFF with F=0..8")
+        if word > 12:
+            raise ValueError("Fine result must be 0000FFFF with F=0..12")
         return delays_ps[word] + offset_ps
     if not 1 <= word >> 4 <= 15:
         raise ValueError("External coarse field must be 1..15")
@@ -55,7 +55,7 @@ def main():
     group.add_argument(
         "--lut",
         type=Path,
-        help="JSON array of 16 medium or 9 fine bin representative delays in ps",
+        help="JSON array of 16 medium or 13 fine bin representative delays in ps",
     )
     ap.add_argument("--offset-ps", type=float, default=0)
     ap.add_argument("--period-ps", type=float, default=20000)

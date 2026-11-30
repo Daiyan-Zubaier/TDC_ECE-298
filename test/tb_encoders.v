@@ -26,7 +26,7 @@ module tb_encoders;
     );
 
     fine_encoder fin (
-        .therm(therm[8:0]),
+        .therm(therm[12:0]),
         .code(fine_code),
         .overflow(fine_overflow),
         .bubble(fine_bubble)
@@ -52,12 +52,12 @@ module tb_encoders;
             end
 
             /** Fine code counts zeros; a 1-to-0 step is a bubble */
-            for (bit_index = 0; bit_index < 9; bit_index = bit_index + 1) begin
+            for (bit_index = 0; bit_index < 13; bit_index = bit_index + 1) begin
                 if (!((pattern >> bit_index) & 1)) begin
                     low_taps = low_taps + 1;
                 end
             end
-            for (bit_index = 0; bit_index < 8; bit_index = bit_index + 1) begin
+            for (bit_index = 0; bit_index < 12; bit_index = bit_index + 1) begin
                 if (((pattern >> bit_index) & 1) && !((pattern >> (bit_index + 1)) & 1)) begin
                     expected_fine_bubble = 1;
                 end
@@ -73,12 +73,12 @@ module tb_encoders;
                 $fatal(1, "medium pattern %h", therm);
             end
             if (fine_code !== low_taps ||
-                fine_overflow !== (low_taps == 9) ||
+                fine_overflow !== (low_taps == 13) ||
                 fine_bubble !== (expected_fine_bubble != 0)) begin
-                $fatal(1, "fine pattern %h", therm[8:0]);
+                $fatal(1, "fine pattern %h", therm[12:0]);
             end
         end
-        $display("PASS: exhaustive 16-bit medium and 9-bit fine encoders");
+        $display("PASS: exhaustive 16-bit medium and 13-bit fine encoders");
         $finish;
     end
 endmodule

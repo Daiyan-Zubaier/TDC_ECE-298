@@ -27,7 +27,7 @@ module tt_um_tdc (
     wire [15:0] stop_medium;
     wire [7:0] result;
     wire mode_active, demo_captured;
-    wire [8:0] demo_fine;
+    wire [12:0] demo_fine;
     reg start_previous;
     wire [3:0] coarse;
     wire demo_request = mode_active && start_launched_raw;
