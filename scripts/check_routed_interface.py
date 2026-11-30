@@ -33,7 +33,7 @@ template = str(ROOT/'tt/tech/gf180mcuD/def/analog/tt_analog_1x2.def')
 info = yaml.safe_load((ROOT/'info.yaml').read_text())
 p.REPORTS_PATH = str(out)
 checks = {
-    'pins': lambda:p.pin_check(gds, lef, template, 'tt_um_daiyan_tdc', False, 'gf180mcuD'),
+    'pins': lambda:p.pin_check(gds, lef, template, 'tt_um_daiyan_elisa_tdc', False, 'gf180mcuD'),
     'boundary':lambda:p.boundary_check(gds, template, 'gf180mcuD'),
     'power_pins':lambda:p.power_pin_check(str(ROOT/'src/tapeout_interface.v'), lef, False),
     'layers':lambda:p.layer_check(gds, 'gf180mcuD'),

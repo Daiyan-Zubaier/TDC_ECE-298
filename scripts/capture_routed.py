@@ -40,13 +40,13 @@ b.metadata = dict(kind='system_capture', vctrl=a.bias, accepted_start_ns=410,
                   integration='gear2', matrix_solver='KLU', observation_nodes=observations,
                   fine_window_ns=[390,490], fine_step_ns=a.step,
                   scope='Capture only after real reset clearing; no completed DONE transaction')
-ports = manifest()['modules']['tt_um_daiyan_tdc']['ports']
+ports = manifest()['modules']['tt_um_daiyan_elisa_tdc']['ports']
 nets = b.instances[0][2]
 deck = ('Routed capture diagnostic, early launch, no complete transaction\n'
         + '.option klu noinit method=gear maxord=2\n.include pdk_models.spice\n'
         + f'.lib "{pdk_root()}/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" diode_{b.corner}\n'
         + a.circuit.read_text() + '\n' + b.body(include=False)
-        + 'Xdut ' + ' '.join(nets[p] for p in ports) + ' tt_um_daiyan_tdc_routed\n'
+        + 'Xdut ' + ' '.join(nets[p] for p in ports) + ' tt_um_daiyan_elisa_tdc_routed\n'
         + b.simulation() + '.end\n')
 deck = re.sub(r'v\([^)]+\)', lambda m:observations.get(m[0].lower(),m[0]),deck,flags=re.I)
 b.deck = lambda:deck

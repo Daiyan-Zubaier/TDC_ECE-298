@@ -133,14 +133,14 @@
 25-Nov-2026 02:18:27 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6
 25-Nov-2026 02:18:27 | INFO    | ## Generating template with for the following rule tables: ['otp_mk.drc']
 25-Nov-2026 02:18:27 | INFO    | ## Your run dir located at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6
-25-Nov-2026 02:18:27 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design antenna on cell tt_um_daiyan_tdc:
-25-Nov-2026 02:18:27 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design contact_split on cell tt_um_daiyan_tdc:
-2026-11-25 02:18:31 +0000: Memory Usage (421748K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:18:27 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design antenna on cell tt_um_daiyan_elisa_tdc:
+25-Nov-2026 02:18:27 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design contact_split on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:18:31 +0000: Memory Usage (421748K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:18:31 +0000: Memory Usage (421876K) : Ruby Version for klayout: 3.3.10
-2026-11-25 02:18:31 +0000: Memory Usage (422272K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:18:31 +0000: Memory Usage (422272K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:18:31 +0000: Memory Usage (422272K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:18:31 +0000: Memory Usage (425332K) : Loading database to memory is complete.
-2026-11-25 02:18:31 +0000: Memory Usage (425332K) : GF180MCU Klayout antenna DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_antenna.lyrdb
+2026-11-25 02:18:31 +0000: Memory Usage (425332K) : GF180MCU Klayout antenna DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_antenna.lyrdb
 2026-11-25 02:18:31 +0000: Memory Usage (425332K) : Evaluate switches.
 2026-11-25 02:18:31 +0000: Memory Usage (425332K) : Number of threads to use 2
 2026-11-25 02:18:31 +0000: Memory Usage (425332K) : Verbose mode: false
@@ -150,7 +150,7 @@
 2026-11-25 02:18:31 +0000: Memory Usage (425332K) : MIM Option selected: B
 2026-11-25 02:18:31 +0000: Memory Usage (425332K) : Read in polygons from layers.
 2026-11-25 02:18:31 +0000: Memory Usage (425600K) : Loading database to memory is complete.
-2026-11-25 02:18:31 +0000: Memory Usage (425600K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_contact_split.lyrdb
+2026-11-25 02:18:31 +0000: Memory Usage (425600K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_contact_split.lyrdb
 2026-11-25 02:18:31 +0000: Memory Usage (425600K) : Evaluate switches.
 2026-11-25 02:18:31 +0000: Memory Usage (425600K) : table_name selected  contact_split
 2026-11-25 02:18:31 +0000: Memory Usage (425600K) : CONNECTIVITY_RULES enabled: false
@@ -309,18 +309,18 @@
 2026-11-25 02:18:34 +0000: Memory Usage (457308K) : fusetop has 0 polygons
 2026-11-25 02:18:34 +0000: Memory Usage (457308K) : No polygons on fusetop layer, MIM antenna checks will be skipped.
 2026-11-25 02:18:34 +0000: Memory Usage (457308K) : Starting GF180MCU ANTENNA layer derivations.
-25-Nov-2026 02:18:34 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metaltop_30k on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:18:34 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metaltop_30k on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:18:35 +0000: Memory Usage (467932K) : No polygons on thin_gate derived layer, thin gates antenna checks will be skipped.
 2026-11-25 02:18:35 +0000: Memory Usage (467932K) : Starting GF180MCU ANTENNA DRC rules.
 2026-11-25 02:18:35 +0000: Memory Usage (467932K) : Construct connectivity for POLY
 2026-11-25 02:18:35 +0000: Memory Usage (468572K) : Executing rule ANT.1
 2026-11-25 02:18:36 +0000: Memory Usage (489180K) : Construct connectivity for CONTACT
 2026-11-25 02:18:36 +0000: Memory Usage (489180K) : Executing rule ANT.8
-2026-11-25 02:18:38 +0000: Memory Usage (421768K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:18:38 +0000: Memory Usage (421768K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:18:38 +0000: Memory Usage (421768K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:18:38 +0000: Memory Usage (554716K) : Construct connectivity for METAL1
 2026-11-25 02:18:39 +0000: Memory Usage (425096K) : Loading database to memory is complete.
-2026-11-25 02:18:39 +0000: Memory Usage (425096K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metaltop_30k.lyrdb
+2026-11-25 02:18:39 +0000: Memory Usage (425096K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metaltop_30k.lyrdb
 2026-11-25 02:18:39 +0000: Memory Usage (425224K) : Evaluate switches.
 2026-11-25 02:18:39 +0000: Memory Usage (425224K) : table_name selected  metaltop_30k
 2026-11-25 02:18:39 +0000: Memory Usage (425224K) : CONNECTIVITY_RULES enabled: false
@@ -448,13 +448,13 @@
 2026-11-25 02:18:42 +0000: Memory Usage (465488K) : Running all FEOL rules
 2026-11-25 02:18:42 +0000: Memory Usage (465488K) : Running all BEOL rules
 2026-11-25 02:18:42 +0000: Memory Usage (465488K) : metaltop_30k DRC Total Run time 3.747083134 seconds
-25-Nov-2026 02:18:43 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via3_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:18:43 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via3_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:18:45 +0000: Memory Usage (549936K) : Construct connectivity for METAL2
 2026-11-25 02:18:45 +0000: Memory Usage (549936K) : Executing rule ANT.16_ii_ANT.3
-2026-11-25 02:18:47 +0000: Memory Usage (422288K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:18:47 +0000: Memory Usage (422288K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:18:47 +0000: Memory Usage (422288K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:18:47 +0000: Memory Usage (425616K) : Loading database to memory is complete.
-2026-11-25 02:18:47 +0000: Memory Usage (425616K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via3_split.lyrdb
+2026-11-25 02:18:47 +0000: Memory Usage (425616K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via3_split.lyrdb
 2026-11-25 02:18:47 +0000: Memory Usage (425616K) : Evaluate switches.
 2026-11-25 02:18:47 +0000: Memory Usage (425616K) : table_name selected  via3_split
 2026-11-25 02:18:47 +0000: Memory Usage (425616K) : CONNECTIVITY_RULES enabled: false
@@ -579,13 +579,13 @@
 2026-11-25 02:18:49 +0000: Memory Usage (437904K) : Running all FEOL rules
 2026-11-25 02:18:49 +0000: Memory Usage (437904K) : Running all BEOL rules
 2026-11-25 02:18:49 +0000: Memory Usage (437904K) : via3_split DRC Total Run time 1.792869563 seconds
-25-Nov-2026 02:18:49 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design lres on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:18:49 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design lres on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:18:51 +0000: Memory Usage (550064K) : Construct connectivity for METAL3
 2026-11-25 02:18:51 +0000: Memory Usage (550064K) : Executing rule ANT.16_ii_ANT.4
-2026-11-25 02:18:53 +0000: Memory Usage (421896K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:18:53 +0000: Memory Usage (421896K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:18:53 +0000: Memory Usage (422024K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:18:53 +0000: Memory Usage (425352K) : Loading database to memory is complete.
-2026-11-25 02:18:53 +0000: Memory Usage (425352K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_lres.lyrdb
+2026-11-25 02:18:53 +0000: Memory Usage (425352K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_lres.lyrdb
 2026-11-25 02:18:53 +0000: Memory Usage (425352K) : Evaluate switches.
 2026-11-25 02:18:53 +0000: Memory Usage (425352K) : table_name selected  lres
 2026-11-25 02:18:53 +0000: Memory Usage (425352K) : CONNECTIVITY_RULES enabled: false
@@ -721,13 +721,13 @@
 2026-11-25 02:18:57 +0000: Memory Usage (475100K) : Executing rule LRES.9a
 2026-11-25 02:18:57 +0000: Memory Usage (475100K) : Executing rule LRES.9b
 2026-11-25 02:18:57 +0000: Memory Usage (475100K) : lres DRC Total Run time 4.327460112 seconds
-25-Nov-2026 02:18:57 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design poly2 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:18:57 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design poly2 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:18:58 +0000: Memory Usage (550192K) : Construct connectivity for METAL4
 2026-11-25 02:18:58 +0000: Memory Usage (550192K) : Executing rule ANT.16_ii_ANT.5
-2026-11-25 02:19:01 +0000: Memory Usage (421980K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:01 +0000: Memory Usage (421980K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:01 +0000: Memory Usage (422108K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:01 +0000: Memory Usage (425436K) : Loading database to memory is complete.
-2026-11-25 02:19:01 +0000: Memory Usage (425436K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_poly2.lyrdb
+2026-11-25 02:19:01 +0000: Memory Usage (425436K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_poly2.lyrdb
 2026-11-25 02:19:01 +0000: Memory Usage (425436K) : Evaluate switches.
 2026-11-25 02:19:01 +0000: Memory Usage (425436K) : table_name selected  poly2
 2026-11-25 02:19:01 +0000: Memory Usage (425436K) : CONNECTIVITY_RULES enabled: false
@@ -871,16 +871,16 @@
 2026-11-25 02:19:08 +0000: Memory Usage (550192K) : Antenna DRC total Run time: 37.008976973 seconds
 2026-11-25 02:19:09 +0000: Memory Usage (505116K) : Executing rule PL.7_LV
 2026-11-25 02:19:09 +0000: Memory Usage (505116K) : Executing rule PL.7_MV
-25-Nov-2026 02:19:09 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_metal4 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:09 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_metal4 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:09 +0000: Memory Usage (485292K) : Executing rule PL.9
 2026-11-25 02:19:09 +0000: Memory Usage (485292K) : Executing rule PL.11
 2026-11-25 02:19:09 +0000: Memory Usage (485292K) : Executing rule PL.12
 2026-11-25 02:19:10 +0000: Memory Usage (495020K) : poly2 DRC Total Run time 9.024556411 seconds
-25-Nov-2026 02:19:11 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design mim_a on cell tt_um_daiyan_tdc:
-2026-11-25 02:19:12 +0000: Memory Usage (421768K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:19:11 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design mim_a on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:19:12 +0000: Memory Usage (421768K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:12 +0000: Memory Usage (421896K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:12 +0000: Memory Usage (425224K) : Loading database to memory is complete.
-2026-11-25 02:19:12 +0000: Memory Usage (425224K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_metal4.lyrdb
+2026-11-25 02:19:12 +0000: Memory Usage (425224K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_metal4.lyrdb
 2026-11-25 02:19:12 +0000: Memory Usage (425352K) : Evaluate switches.
 2026-11-25 02:19:12 +0000: Memory Usage (425352K) : table_name selected  dummy_metal4
 2026-11-25 02:19:12 +0000: Memory Usage (425352K) : CONNECTIVITY_RULES enabled: false
@@ -998,10 +998,10 @@
 2026-11-25 02:19:13 +0000: Memory Usage (440024K) : border has 0 polygons
 2026-11-25 02:19:13 +0000: Memory Usage (440024K) : Total no. of polygons in the design is 72132
 2026-11-25 02:19:13 +0000: Memory Usage (440024K) : Starting deriving base layers.
-2026-11-25 02:19:14 +0000: Memory Usage (422244K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:14 +0000: Memory Usage (422244K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:14 +0000: Memory Usage (422244K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:14 +0000: Memory Usage (425444K) : Loading database to memory is complete.
-2026-11-25 02:19:14 +0000: Memory Usage (425444K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_mim_a.lyrdb
+2026-11-25 02:19:14 +0000: Memory Usage (425444K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_mim_a.lyrdb
 2026-11-25 02:19:14 +0000: Memory Usage (425444K) : Evaluate switches.
 2026-11-25 02:19:14 +0000: Memory Usage (425444K) : table_name selected  mim_a
 2026-11-25 02:19:14 +0000: Memory Usage (425444K) : CONNECTIVITY_RULES enabled: false
@@ -1126,17 +1126,17 @@
 2026-11-25 02:19:16 +0000: Memory Usage (440140K) : border has 0 polygons
 2026-11-25 02:19:16 +0000: Memory Usage (440140K) : Total no. of polygons in the design is 79445
 2026-11-25 02:19:16 +0000: Memory Usage (440140K) : Starting deriving base layers.
-25-Nov-2026 02:19:16 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via4 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:16 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via4 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:18 +0000: Memory Usage (462156K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:19:18 +0000: Memory Usage (462156K) : Starting GF180MCU DRC rules.
 2026-11-25 02:19:18 +0000: Memory Usage (462156K) : Running all FEOL rules
 2026-11-25 02:19:18 +0000: Memory Usage (462156K) : Running all BEOL rules
 2026-11-25 02:19:18 +0000: Memory Usage (462156K) : mim_a DRC Total Run time 3.642674476 seconds
-25-Nov-2026 02:19:18 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design esd on cell tt_um_daiyan_tdc:
-2026-11-25 02:19:19 +0000: Memory Usage (421976K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:19:18 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design esd on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:19:19 +0000: Memory Usage (421976K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:19 +0000: Memory Usage (422104K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:19 +0000: Memory Usage (425688K) : Loading database to memory is complete.
-2026-11-25 02:19:19 +0000: Memory Usage (425688K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via4.lyrdb
+2026-11-25 02:19:19 +0000: Memory Usage (425688K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via4.lyrdb
 2026-11-25 02:19:19 +0000: Memory Usage (425688K) : Evaluate switches.
 2026-11-25 02:19:19 +0000: Memory Usage (425688K) : table_name selected  via4
 2026-11-25 02:19:19 +0000: Memory Usage (425688K) : CONNECTIVITY_RULES enabled: false
@@ -1254,10 +1254,10 @@
 2026-11-25 02:19:21 +0000: Memory Usage (440292K) : border has 0 polygons
 2026-11-25 02:19:21 +0000: Memory Usage (440292K) : Total no. of polygons in the design is 72132
 2026-11-25 02:19:21 +0000: Memory Usage (440292K) : Starting deriving base layers.
-2026-11-25 02:19:22 +0000: Memory Usage (421640K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:22 +0000: Memory Usage (421640K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:22 +0000: Memory Usage (421640K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:22 +0000: Memory Usage (425096K) : Loading database to memory is complete.
-2026-11-25 02:19:22 +0000: Memory Usage (425096K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_esd.lyrdb
+2026-11-25 02:19:22 +0000: Memory Usage (425096K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_esd.lyrdb
 2026-11-25 02:19:22 +0000: Memory Usage (425096K) : Evaluate switches.
 2026-11-25 02:19:22 +0000: Memory Usage (425096K) : table_name selected  esd
 2026-11-25 02:19:22 +0000: Memory Usage (425096K) : CONNECTIVITY_RULES enabled: false
@@ -1367,7 +1367,7 @@
 2026-11-25 02:19:24 +0000: Memory Usage (439808K) : metal4_drawn has 78 polygons
 2026-11-25 02:19:24 +0000: Memory Usage (439808K) : metal4_dummy has 0 polygons
 2026-11-25 02:19:24 +0000: Memory Usage (439808K) : metal4_label has 70 polygons
-25-Nov-2026 02:19:24 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design nat_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:24 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design nat_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:24 +0000: Memory Usage (439808K) : metal4_slot has 0 polygons
 2026-11-25 02:19:24 +0000: Memory Usage (439808K) : metal4_blk has 0 polygons
 2026-11-25 02:19:24 +0000: Memory Usage (439808K) : via4 has 0 polygons
@@ -1410,10 +1410,10 @@
 2026-11-25 02:19:27 +0000: Memory Usage (493596K) : Executing rule ESD.9
 2026-11-25 02:19:27 +0000: Memory Usage (493596K) : Executing rule ESD.10
 2026-11-25 02:19:27 +0000: Memory Usage (493596K) : esd DRC Total Run time 5.508888837 seconds
-2026-11-25 02:19:28 +0000: Memory Usage (421876K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:28 +0000: Memory Usage (421876K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:28 +0000: Memory Usage (421876K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:28 +0000: Memory Usage (425460K) : Loading database to memory is complete.
-2026-11-25 02:19:28 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_nat_split.lyrdb
+2026-11-25 02:19:28 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_nat_split.lyrdb
 2026-11-25 02:19:28 +0000: Memory Usage (425460K) : Evaluate switches.
 2026-11-25 02:19:28 +0000: Memory Usage (425460K) : table_name selected  nat_split
 2026-11-25 02:19:28 +0000: Memory Usage (425460K) : CONNECTIVITY_RULES enabled: true
@@ -1486,7 +1486,7 @@
 2026-11-25 02:19:28 +0000: Memory Usage (429172K) : ymtp_mk has 0 polygons
 2026-11-25 02:19:28 +0000: Memory Usage (429300K) : dev_wf_mk has 0 polygons
 2026-11-25 02:19:28 +0000: Memory Usage (429300K) : comp_label has 0 polygons
-25-Nov-2026 02:19:28 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metal2 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:28 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metal2 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:28 +0000: Memory Usage (429300K) : poly2_label has 0 polygons
 2026-11-25 02:19:28 +0000: Memory Usage (429428K) : mdiode has 0 polygons
 2026-11-25 02:19:28 +0000: Memory Usage (429428K) : ndmy has 0 polygons
@@ -1539,11 +1539,11 @@
 2026-11-25 02:19:29 +0000: Memory Usage (438644K) : Running all FEOL rules
 2026-11-25 02:19:29 +0000: Memory Usage (438644K) : Running all BEOL rules
 2026-11-25 02:19:29 +0000: Memory Usage (438644K) : nat_split DRC Total Run time 1.647318257 seconds
-25-Nov-2026 02:19:30 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design ldpmos_split on cell tt_um_daiyan_tdc:
-2026-11-25 02:19:31 +0000: Memory Usage (421612K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:19:30 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design ldpmos_split on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:19:31 +0000: Memory Usage (421612K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:31 +0000: Memory Usage (421612K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:31 +0000: Memory Usage (425068K) : Loading database to memory is complete.
-2026-11-25 02:19:31 +0000: Memory Usage (425068K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metal2.lyrdb
+2026-11-25 02:19:31 +0000: Memory Usage (425068K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metal2.lyrdb
 2026-11-25 02:19:31 +0000: Memory Usage (425068K) : Evaluate switches.
 2026-11-25 02:19:31 +0000: Memory Usage (425068K) : table_name selected  metal2
 2026-11-25 02:19:31 +0000: Memory Usage (425068K) : CONNECTIVITY_RULES enabled: false
@@ -1661,10 +1661,10 @@
 2026-11-25 02:19:32 +0000: Memory Usage (439740K) : border has 0 polygons
 2026-11-25 02:19:32 +0000: Memory Usage (439740K) : Total no. of polygons in the design is 72132
 2026-11-25 02:19:32 +0000: Memory Usage (439740K) : Starting deriving base layers.
-2026-11-25 02:19:33 +0000: Memory Usage (422104K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:33 +0000: Memory Usage (422104K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:33 +0000: Memory Usage (422104K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:33 +0000: Memory Usage (425432K) : Loading database to memory is complete.
-2026-11-25 02:19:33 +0000: Memory Usage (425432K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_ldpmos_split.lyrdb
+2026-11-25 02:19:33 +0000: Memory Usage (425432K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_ldpmos_split.lyrdb
 2026-11-25 02:19:33 +0000: Memory Usage (425432K) : Evaluate switches.
 2026-11-25 02:19:33 +0000: Memory Usage (425432K) : table_name selected  ldpmos_split
 2026-11-25 02:19:33 +0000: Memory Usage (425432K) : CONNECTIVITY_RULES enabled: true
@@ -1793,17 +1793,17 @@
 2026-11-25 02:19:34 +0000: Memory Usage (464444K) : metal2 DRC Total Run time 3.172552618 seconds
 2026-11-25 02:19:35 +0000: Memory Usage (437336K) : Construct connectivity for the design.
 2026-11-25 02:19:35 +0000: Memory Usage (437464K) : Connectivity rules enabled, Netlist object will be generated.
-25-Nov-2026 02:19:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via1 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via1 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:35 +0000: Memory Usage (437592K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:19:35 +0000: Memory Usage (437592K) : Starting GF180MCU DRC rules.
 2026-11-25 02:19:35 +0000: Memory Usage (437592K) : Running all FEOL rules
 2026-11-25 02:19:35 +0000: Memory Usage (437592K) : Running all BEOL rules
 2026-11-25 02:19:35 +0000: Memory Usage (437592K) : ldpmos_split DRC Total Run time 1.616872754 seconds
-25-Nov-2026 02:19:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design lvs_bjt on cell tt_um_daiyan_tdc:
-2026-11-25 02:19:38 +0000: Memory Usage (422264K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:19:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design lvs_bjt on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:19:38 +0000: Memory Usage (422264K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:38 +0000: Memory Usage (422264K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:38 +0000: Memory Usage (425592K) : Loading database to memory is complete.
-2026-11-25 02:19:38 +0000: Memory Usage (425592K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via1.lyrdb
+2026-11-25 02:19:38 +0000: Memory Usage (425592K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via1.lyrdb
 2026-11-25 02:19:38 +0000: Memory Usage (425592K) : Evaluate switches.
 2026-11-25 02:19:38 +0000: Memory Usage (425592K) : table_name selected  via1
 2026-11-25 02:19:38 +0000: Memory Usage (425592K) : CONNECTIVITY_RULES enabled: false
@@ -1827,10 +1827,10 @@
 2026-11-25 02:19:38 +0000: Memory Usage (431204K) : nwell has 50 polygons
 2026-11-25 02:19:38 +0000: Memory Usage (431204K) : lvpwell has 51 polygons
 2026-11-25 02:19:38 +0000: Memory Usage (431460K) : dualgate has 3 polygons
-2026-11-25 02:19:38 +0000: Memory Usage (422128K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:38 +0000: Memory Usage (422128K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:38 +0000: Memory Usage (422128K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:38 +0000: Memory Usage (425584K) : Loading database to memory is complete.
-2026-11-25 02:19:38 +0000: Memory Usage (425584K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_lvs_bjt.lyrdb
+2026-11-25 02:19:38 +0000: Memory Usage (425584K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_lvs_bjt.lyrdb
 2026-11-25 02:19:38 +0000: Memory Usage (425584K) : Evaluate switches.
 2026-11-25 02:19:38 +0000: Memory Usage (425584K) : table_name selected  lvs_bjt
 2026-11-25 02:19:38 +0000: Memory Usage (425584K) : CONNECTIVITY_RULES enabled: false
@@ -2058,12 +2058,12 @@
 2026-11-25 02:19:41 +0000: Memory Usage (464888K) : Executing rule LVS_BJT.1
 2026-11-25 02:19:41 +0000: Memory Usage (465016K) : lvs_bjt DRC Total Run time 2.795893435 seconds
 2026-11-25 02:19:41 +0000: Memory Usage (473160K) : Executing rule V1.3c
-25-Nov-2026 02:19:41 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design guard_ring on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:41 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design guard_ring on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:43 +0000: Memory Usage (511432K) : Executing rule V1.3d
-2026-11-25 02:19:44 +0000: Memory Usage (422120K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:44 +0000: Memory Usage (422120K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:44 +0000: Memory Usage (422120K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:44 +0000: Memory Usage (425576K) : Loading database to memory is complete.
-2026-11-25 02:19:44 +0000: Memory Usage (425576K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_guard_ring.lyrdb
+2026-11-25 02:19:44 +0000: Memory Usage (425576K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_guard_ring.lyrdb
 2026-11-25 02:19:44 +0000: Memory Usage (425576K) : Evaluate switches.
 2026-11-25 02:19:44 +0000: Memory Usage (425576K) : table_name selected  guard_ring
 2026-11-25 02:19:44 +0000: Memory Usage (425576K) : CONNECTIVITY_RULES enabled: false
@@ -2190,12 +2190,12 @@
 2026-11-25 02:19:47 +0000: Memory Usage (467396K) : Running all BEOL rules
 2026-11-25 02:19:47 +0000: Memory Usage (467396K) : guard_ring DRC Total Run time 2.721602944 seconds
 2026-11-25 02:19:47 +0000: Memory Usage (513736K) : via1 DRC Total Run time 9.03798922 seconds
-25-Nov-2026 02:19:47 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design hres on cell tt_um_daiyan_tdc:
-25-Nov-2026 02:19:47 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_metal1 on cell tt_um_daiyan_tdc:
-2026-11-25 02:19:50 +0000: Memory Usage (421452K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:19:47 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design hres on cell tt_um_daiyan_elisa_tdc:
+25-Nov-2026 02:19:47 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_metal1 on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:19:50 +0000: Memory Usage (421452K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:50 +0000: Memory Usage (421580K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:50 +0000: Memory Usage (424908K) : Loading database to memory is complete.
-2026-11-25 02:19:50 +0000: Memory Usage (424908K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_hres.lyrdb
+2026-11-25 02:19:50 +0000: Memory Usage (424908K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_hres.lyrdb
 2026-11-25 02:19:50 +0000: Memory Usage (425036K) : Evaluate switches.
 2026-11-25 02:19:50 +0000: Memory Usage (425036K) : table_name selected  hres
 2026-11-25 02:19:50 +0000: Memory Usage (425036K) : CONNECTIVITY_RULES enabled: false
@@ -2214,10 +2214,10 @@
 2026-11-25 02:19:50 +0000: Memory Usage (425164K) : DUMMY enabled: false
 2026-11-25 02:19:50 +0000: Memory Usage (425164K) : SLOW_VIA enabled: false
 2026-11-25 02:19:50 +0000: Memory Usage (425164K) : Read in polygons from layers.
-2026-11-25 02:19:50 +0000: Memory Usage (421732K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:50 +0000: Memory Usage (421732K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:50 +0000: Memory Usage (421732K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:50 +0000: Memory Usage (424932K) : Loading database to memory is complete.
-2026-11-25 02:19:50 +0000: Memory Usage (424932K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_metal1.lyrdb
+2026-11-25 02:19:50 +0000: Memory Usage (424932K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_metal1.lyrdb
 2026-11-25 02:19:50 +0000: Memory Usage (425060K) : Evaluate switches.
 2026-11-25 02:19:50 +0000: Memory Usage (425060K) : table_name selected  dummy_metal1
 2026-11-25 02:19:50 +0000: Memory Usage (425060K) : CONNECTIVITY_RULES enabled: false
@@ -2440,7 +2440,7 @@
 2026-11-25 02:19:53 +0000: Memory Usage (464816K) : Running all FEOL rules
 2026-11-25 02:19:53 +0000: Memory Usage (464816K) : Running all BEOL rules
 2026-11-25 02:19:53 +0000: Memory Usage (464816K) : dummy_metal1 DRC Total Run time 2.749522646 seconds
-25-Nov-2026 02:19:53 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via4_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:53 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via4_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:53 +0000: Memory Usage (476540K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:19:53 +0000: Memory Usage (476540K) : Starting GF180MCU DRC rules.
 2026-11-25 02:19:53 +0000: Memory Usage (476540K) : Running all FEOL rules
@@ -2459,11 +2459,11 @@
 2026-11-25 02:19:53 +0000: Memory Usage (481148K) : Executing rule HRES.12a
 2026-11-25 02:19:53 +0000: Memory Usage (484092K) : Executing rule HRES.12b
 2026-11-25 02:19:53 +0000: Memory Usage (484092K) : hres DRC Total Run time 3.586016007 seconds
-25-Nov-2026 02:19:54 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design ldnmos on cell tt_um_daiyan_tdc:
-2026-11-25 02:19:55 +0000: Memory Usage (421680K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:19:54 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design ldnmos on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:19:55 +0000: Memory Usage (421680K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:55 +0000: Memory Usage (421680K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:56 +0000: Memory Usage (425136K) : Loading database to memory is complete.
-2026-11-25 02:19:56 +0000: Memory Usage (425136K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via4_split.lyrdb
+2026-11-25 02:19:56 +0000: Memory Usage (425136K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via4_split.lyrdb
 2026-11-25 02:19:56 +0000: Memory Usage (425264K) : Evaluate switches.
 2026-11-25 02:19:56 +0000: Memory Usage (425264K) : table_name selected  via4_split
 2026-11-25 02:19:56 +0000: Memory Usage (425264K) : CONNECTIVITY_RULES enabled: false
@@ -2581,10 +2581,10 @@
 2026-11-25 02:19:56 +0000: Memory Usage (431664K) : border has 0 polygons
 2026-11-25 02:19:56 +0000: Memory Usage (431664K) : Total no. of polygons in the design is 135746
 2026-11-25 02:19:56 +0000: Memory Usage (431664K) : Starting deriving base layers.
-2026-11-25 02:19:56 +0000: Memory Usage (422476K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:19:56 +0000: Memory Usage (422476K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:19:56 +0000: Memory Usage (422476K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:19:56 +0000: Memory Usage (425804K) : Loading database to memory is complete.
-2026-11-25 02:19:56 +0000: Memory Usage (425804K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_ldnmos.lyrdb
+2026-11-25 02:19:56 +0000: Memory Usage (425804K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_ldnmos.lyrdb
 2026-11-25 02:19:56 +0000: Memory Usage (425804K) : Evaluate switches.
 2026-11-25 02:19:56 +0000: Memory Usage (425804K) : table_name selected  ldnmos
 2026-11-25 02:19:56 +0000: Memory Usage (425804K) : CONNECTIVITY_RULES enabled: true
@@ -2666,7 +2666,7 @@
 2026-11-25 02:19:57 +0000: Memory Usage (437680K) : Running all FEOL rules
 2026-11-25 02:19:57 +0000: Memory Usage (437680K) : Running all BEOL rules
 2026-11-25 02:19:57 +0000: Memory Usage (437680K) : via4_split DRC Total Run time 1.356822974 seconds
-25-Nov-2026 02:19:57 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metal4 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:19:57 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metal4 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:19:57 +0000: Memory Usage (449472K) : contact has 109393 polygons
 2026-11-25 02:19:58 +0000: Memory Usage (459072K) : metal1_drawn has 21771 polygons
 2026-11-25 02:19:58 +0000: Memory Usage (459072K) : metal1_dummy has 0 polygons
@@ -2711,10 +2711,10 @@
 2026-11-25 02:19:58 +0000: Memory Usage (459072K) : Starting deriving base layers.
 2026-11-25 02:19:59 +0000: Memory Usage (474944K) : Construct connectivity for the design.
 2026-11-25 02:20:00 +0000: Memory Usage (477120K) : Connectivity rules enabled, Netlist object will be generated.
-2026-11-25 02:20:00 +0000: Memory Usage (421624K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:00 +0000: Memory Usage (421624K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:00 +0000: Memory Usage (421624K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:00 +0000: Memory Usage (425080K) : Loading database to memory is complete.
-2026-11-25 02:20:00 +0000: Memory Usage (425080K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metal4.lyrdb
+2026-11-25 02:20:00 +0000: Memory Usage (425080K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metal4.lyrdb
 2026-11-25 02:20:00 +0000: Memory Usage (425080K) : Evaluate switches.
 2026-11-25 02:20:00 +0000: Memory Usage (425080K) : table_name selected  metal4
 2026-11-25 02:20:00 +0000: Memory Usage (425080K) : CONNECTIVITY_RULES enabled: false
@@ -2878,18 +2878,18 @@
 2026-11-25 02:20:03 +0000: Memory Usage (519488K) : Executing rule MDN.13a
 2026-11-25 02:20:03 +0000: Memory Usage (519488K) : Executing rule MDN.13b
 2026-11-25 02:20:03 +0000: Memory Usage (519488K) : Executing rule MDN.13c
-25-Nov-2026 02:20:03 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design nwell_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:03 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design nwell_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:04 +0000: Memory Usage (519488K) : Executing rule MDN.13d
 2026-11-25 02:20:04 +0000: Memory Usage (519488K) : Executing rule MDN.14
 2026-11-25 02:20:04 +0000: Memory Usage (519488K) : Executing rule MDN.15a
 2026-11-25 02:20:04 +0000: Memory Usage (519488K) : Executing rule MDN.15b
 2026-11-25 02:20:04 +0000: Memory Usage (519488K) : Executing rule MDN.17
 2026-11-25 02:20:04 +0000: Memory Usage (519488K) : ldnmos DRC Total Run time 7.781920866 seconds
-25-Nov-2026 02:20:04 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via3 on cell tt_um_daiyan_tdc:
-2026-11-25 02:20:07 +0000: Memory Usage (422132K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:20:04 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via3 on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:20:07 +0000: Memory Usage (422132K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:07 +0000: Memory Usage (422132K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:07 +0000: Memory Usage (425460K) : Loading database to memory is complete.
-2026-11-25 02:20:07 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_nwell_split.lyrdb
+2026-11-25 02:20:07 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_nwell_split.lyrdb
 2026-11-25 02:20:07 +0000: Memory Usage (425460K) : Evaluate switches.
 2026-11-25 02:20:07 +0000: Memory Usage (425460K) : table_name selected  nwell_split
 2026-11-25 02:20:07 +0000: Memory Usage (425460K) : CONNECTIVITY_RULES enabled: true
@@ -3007,10 +3007,10 @@
 2026-11-25 02:20:07 +0000: Memory Usage (431988K) : border has 0 polygons
 2026-11-25 02:20:07 +0000: Memory Usage (431988K) : Total no. of polygons in the design is 135746
 2026-11-25 02:20:07 +0000: Memory Usage (431988K) : Starting deriving base layers.
-2026-11-25 02:20:07 +0000: Memory Usage (421668K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:07 +0000: Memory Usage (421668K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:07 +0000: Memory Usage (421668K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:07 +0000: Memory Usage (424996K) : Loading database to memory is complete.
-2026-11-25 02:20:07 +0000: Memory Usage (424996K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via3.lyrdb
+2026-11-25 02:20:07 +0000: Memory Usage (424996K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via3.lyrdb
 2026-11-25 02:20:07 +0000: Memory Usage (424996K) : Evaluate switches.
 2026-11-25 02:20:07 +0000: Memory Usage (424996K) : table_name selected  via3
 2026-11-25 02:20:07 +0000: Memory Usage (424996K) : CONNECTIVITY_RULES enabled: false
@@ -3135,7 +3135,7 @@
 2026-11-25 02:20:09 +0000: Memory Usage (439616K) : border has 0 polygons
 2026-11-25 02:20:09 +0000: Memory Usage (439616K) : Total no. of polygons in the design is 72132
 2026-11-25 02:20:09 +0000: Memory Usage (439616K) : Starting deriving base layers.
-25-Nov-2026 02:20:09 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metal3 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:09 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metal3 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:10 +0000: Memory Usage (463168K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:20:10 +0000: Memory Usage (463168K) : Starting GF180MCU DRC rules.
 2026-11-25 02:20:10 +0000: Memory Usage (463168K) : Running all FEOL rules
@@ -3150,11 +3150,11 @@
 2026-11-25 02:20:11 +0000: Memory Usage (467648K) : Executing rule V3.4b
 2026-11-25 02:20:11 +0000: Memory Usage (467648K) : Executing rule V3.4c
 2026-11-25 02:20:11 +0000: Memory Usage (467648K) : via3 DRC Total Run time 3.625415673 seconds
-25-Nov-2026 02:20:11 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design mim_b on cell tt_um_daiyan_tdc:
-2026-11-25 02:20:12 +0000: Memory Usage (421748K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:20:11 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design mim_b on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:20:12 +0000: Memory Usage (421748K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:12 +0000: Memory Usage (421876K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:12 +0000: Memory Usage (425332K) : Loading database to memory is complete.
-2026-11-25 02:20:12 +0000: Memory Usage (425332K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metal3.lyrdb
+2026-11-25 02:20:12 +0000: Memory Usage (425332K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metal3.lyrdb
 2026-11-25 02:20:12 +0000: Memory Usage (425460K) : Evaluate switches.
 2026-11-25 02:20:12 +0000: Memory Usage (425460K) : table_name selected  metal3
 2026-11-25 02:20:12 +0000: Memory Usage (425460K) : CONNECTIVITY_RULES enabled: false
@@ -3272,10 +3272,10 @@
 2026-11-25 02:20:13 +0000: Memory Usage (438976K) : border has 0 polygons
 2026-11-25 02:20:13 +0000: Memory Usage (438976K) : Total no. of polygons in the design is 72132
 2026-11-25 02:20:13 +0000: Memory Usage (438976K) : Starting deriving base layers.
-2026-11-25 02:20:14 +0000: Memory Usage (422004K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:14 +0000: Memory Usage (422004K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:14 +0000: Memory Usage (422004K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:14 +0000: Memory Usage (425460K) : Loading database to memory is complete.
-2026-11-25 02:20:14 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_mim_b.lyrdb
+2026-11-25 02:20:14 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_mim_b.lyrdb
 2026-11-25 02:20:14 +0000: Memory Usage (425460K) : Evaluate switches.
 2026-11-25 02:20:14 +0000: Memory Usage (425460K) : table_name selected  mim_b
 2026-11-25 02:20:14 +0000: Memory Usage (425460K) : CONNECTIVITY_RULES enabled: false
@@ -3361,7 +3361,7 @@
 2026-11-25 02:20:15 +0000: Memory Usage (435156K) : mdiode has 0 polygons
 2026-11-25 02:20:15 +0000: Memory Usage (435156K) : ndmy has 0 polygons
 2026-11-25 02:20:15 +0000: Memory Usage (435156K) : pmndmy has 0 polygons
-25-Nov-2026 02:20:15 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design sab on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:15 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design sab on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:15 +0000: Memory Usage (438492K) : metal1_drawn has 21771 polygons
 2026-11-25 02:20:15 +0000: Memory Usage (438492K) : metal1_dummy has 0 polygons
 2026-11-25 02:20:15 +0000: Memory Usage (438492K) : metal1_label has 0 polygons
@@ -3423,11 +3423,11 @@
 2026-11-25 02:20:17 +0000: Memory Usage (465948K) : Executing rule MIMTM.10
 2026-11-25 02:20:17 +0000: Memory Usage (465948K) : Executing rule MIMTM.11
 2026-11-25 02:20:17 +0000: Memory Usage (465948K) : mim_b DRC Total Run time 2.741680496 seconds
-25-Nov-2026 02:20:17 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design comp on cell tt_um_daiyan_tdc:
-2026-11-25 02:20:17 +0000: Memory Usage (422228K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:20:17 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design comp on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:20:17 +0000: Memory Usage (422228K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:17 +0000: Memory Usage (422228K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:17 +0000: Memory Usage (425556K) : Loading database to memory is complete.
-2026-11-25 02:20:17 +0000: Memory Usage (425556K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_sab.lyrdb
+2026-11-25 02:20:17 +0000: Memory Usage (425556K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_sab.lyrdb
 2026-11-25 02:20:17 +0000: Memory Usage (425556K) : Evaluate switches.
 2026-11-25 02:20:17 +0000: Memory Usage (425556K) : table_name selected  sab
 2026-11-25 02:20:17 +0000: Memory Usage (425556K) : CONNECTIVITY_RULES enabled: false
@@ -3546,10 +3546,10 @@
 2026-11-25 02:20:19 +0000: Memory Usage (459212K) : border has 0 polygons
 2026-11-25 02:20:19 +0000: Memory Usage (459212K) : Total no. of polygons in the design is 181525
 2026-11-25 02:20:19 +0000: Memory Usage (459212K) : Starting deriving base layers.
-2026-11-25 02:20:20 +0000: Memory Usage (422072K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:20 +0000: Memory Usage (422072K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:20 +0000: Memory Usage (422200K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:20 +0000: Memory Usage (425784K) : Loading database to memory is complete.
-2026-11-25 02:20:20 +0000: Memory Usage (425784K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_comp.lyrdb
+2026-11-25 02:20:20 +0000: Memory Usage (425784K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_comp.lyrdb
 2026-11-25 02:20:20 +0000: Memory Usage (425912K) : Evaluate switches.
 2026-11-25 02:20:20 +0000: Memory Usage (425912K) : table_name selected  comp
 2026-11-25 02:20:20 +0000: Memory Usage (425912K) : CONNECTIVITY_RULES enabled: false
@@ -3692,7 +3692,7 @@
 2026-11-25 02:20:21 +0000: Memory Usage (499276K) : Executing rule SB.15b
 2026-11-25 02:20:21 +0000: Memory Usage (499276K) : Executing rule SB.16
 2026-11-25 02:20:21 +0000: Memory Usage (499276K) : sab DRC Total Run time 3.78635612 seconds
-25-Nov-2026 02:20:22 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design ldpmos on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:22 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design ldpmos on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:22 +0000: Memory Usage (465268K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:20:22 +0000: Memory Usage (465268K) : Starting GF180MCU DRC rules.
 2026-11-25 02:20:22 +0000: Memory Usage (465268K) : Running all FEOL rules
@@ -3703,10 +3703,10 @@
 2026-11-25 02:20:23 +0000: Memory Usage (473460K) : Executing rule DF.1c
 2026-11-25 02:20:23 +0000: Memory Usage (473460K) : Executing rule DF.2a_LV
 2026-11-25 02:20:23 +0000: Memory Usage (473588K) : Executing rule DF.2a_MV
-2026-11-25 02:20:24 +0000: Memory Usage (422336K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:24 +0000: Memory Usage (422336K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:24 +0000: Memory Usage (422464K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:24 +0000: Memory Usage (425536K) : Loading database to memory is complete.
-2026-11-25 02:20:24 +0000: Memory Usage (425536K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_ldpmos.lyrdb
+2026-11-25 02:20:24 +0000: Memory Usage (425536K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_ldpmos.lyrdb
 2026-11-25 02:20:24 +0000: Memory Usage (425536K) : Evaluate switches.
 2026-11-25 02:20:24 +0000: Memory Usage (425536K) : table_name selected  ldpmos
 2026-11-25 02:20:24 +0000: Memory Usage (425536K) : CONNECTIVITY_RULES enabled: true
@@ -3866,7 +3866,7 @@
 2026-11-25 02:20:27 +0000: Memory Usage (498548K) : Executing rule DF.19_LV
 2026-11-25 02:20:27 +0000: Memory Usage (498548K) : Executing rule DF.19_MV
 2026-11-25 02:20:27 +0000: Memory Usage (498548K) : comp DRC Total Run time 6.949102123 seconds
-25-Nov-2026 02:20:27 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design nwell on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:27 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design nwell on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:27 +0000: Memory Usage (475384K) : Construct connectivity for the design.
 2026-11-25 02:20:28 +0000: Memory Usage (477560K) : Connectivity rules enabled, Netlist object will be generated.
 2026-11-25 02:20:29 +0000: Memory Usage (510456K) : Total area of the design is 112782.7904 um^2.
@@ -3883,10 +3883,10 @@
 2026-11-25 02:20:29 +0000: Memory Usage (510968K) : Executing rule MDP.3c
 2026-11-25 02:20:29 +0000: Memory Usage (510968K) : Executing rule MDP.3d
 2026-11-25 02:20:29 +0000: Memory Usage (510968K) : Executing rule MDP.4
-2026-11-25 02:20:30 +0000: Memory Usage (421952K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:30 +0000: Memory Usage (421952K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:30 +0000: Memory Usage (421952K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:30 +0000: Memory Usage (425408K) : Loading database to memory is complete.
-2026-11-25 02:20:30 +0000: Memory Usage (425408K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_nwell.lyrdb
+2026-11-25 02:20:30 +0000: Memory Usage (425408K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_nwell.lyrdb
 2026-11-25 02:20:30 +0000: Memory Usage (425408K) : Evaluate switches.
 2026-11-25 02:20:30 +0000: Memory Usage (425408K) : table_name selected  nwell
 2026-11-25 02:20:30 +0000: Memory Usage (425408K) : CONNECTIVITY_RULES enabled: true
@@ -4037,7 +4037,7 @@
 2026-11-25 02:20:32 +0000: Memory Usage (521976K) : Executing rule MDP.17a
 2026-11-25 02:20:32 +0000: Memory Usage (521976K) : Executing rule MDP.17c
 2026-11-25 02:20:32 +0000: Memory Usage (521976K) : ldpmos DRC Total Run time 7.960281473 seconds
-25-Nov-2026 02:20:32 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_metal2 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:32 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_metal2 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:33 +0000: Memory Usage (476972K) : Construct connectivity for the design.
 2026-11-25 02:20:33 +0000: Memory Usage (478508K) : Connectivity rules enabled, Netlist object will be generated.
 2026-11-25 02:20:35 +0000: Memory Usage (515372K) : Total area of the design is 112782.7904 um^2.
@@ -4060,10 +4060,10 @@
 2026-11-25 02:20:35 +0000: Memory Usage (516396K) : Executing rule NW.5_MV
 2026-11-25 02:20:35 +0000: Memory Usage (516396K) : Executing rule NW.6
 2026-11-25 02:20:35 +0000: Memory Usage (516396K) : nwell DRC Total Run time 5.1310949 seconds
-2026-11-25 02:20:35 +0000: Memory Usage (422120K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:35 +0000: Memory Usage (422120K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:35 +0000: Memory Usage (422120K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:35 +0000: Memory Usage (425576K) : Loading database to memory is complete.
-2026-11-25 02:20:35 +0000: Memory Usage (425576K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_metal2.lyrdb
+2026-11-25 02:20:35 +0000: Memory Usage (425576K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_metal2.lyrdb
 2026-11-25 02:20:35 +0000: Memory Usage (425576K) : Evaluate switches.
 2026-11-25 02:20:35 +0000: Memory Usage (425576K) : table_name selected  dummy_metal2
 2026-11-25 02:20:35 +0000: Memory Usage (425576K) : CONNECTIVITY_RULES enabled: false
@@ -4089,7 +4089,7 @@
 2026-11-25 02:20:35 +0000: Memory Usage (431424K) : dualgate has 3 polygons
 2026-11-25 02:20:35 +0000: Memory Usage (433136K) : poly2 has 21259 polygons
 2026-11-25 02:20:35 +0000: Memory Usage (435056K) : nplus has 51 polygons
-25-Nov-2026 02:20:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design efuse on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:35 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design efuse on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:35 +0000: Memory Usage (435056K) : pplus has 936 polygons
 2026-11-25 02:20:35 +0000: Memory Usage (435056K) : sab has 0 polygons
 2026-11-25 02:20:35 +0000: Memory Usage (435056K) : esd has 0 polygons
@@ -4187,10 +4187,10 @@
 2026-11-25 02:20:38 +0000: Memory Usage (465264K) : Running all FEOL rules
 2026-11-25 02:20:38 +0000: Memory Usage (465264K) : Running all BEOL rules
 2026-11-25 02:20:38 +0000: Memory Usage (465264K) : dummy_metal2 DRC Total Run time 2.719555473 seconds
-2026-11-25 02:20:38 +0000: Memory Usage (422356K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:38 +0000: Memory Usage (422356K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:38 +0000: Memory Usage (422356K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:38 +0000: Memory Usage (425556K) : Loading database to memory is complete.
-2026-11-25 02:20:38 +0000: Memory Usage (425556K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_efuse.lyrdb
+2026-11-25 02:20:38 +0000: Memory Usage (425556K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_efuse.lyrdb
 2026-11-25 02:20:38 +0000: Memory Usage (425684K) : Evaluate switches.
 2026-11-25 02:20:38 +0000: Memory Usage (425684K) : table_name selected  efuse
 2026-11-25 02:20:38 +0000: Memory Usage (425684K) : CONNECTIVITY_RULES enabled: false
@@ -4216,7 +4216,7 @@
 2026-11-25 02:20:38 +0000: Memory Usage (431308K) : dualgate has 3 polygons
 2026-11-25 02:20:38 +0000: Memory Usage (433016K) : poly2 has 21259 polygons
 2026-11-25 02:20:38 +0000: Memory Usage (434936K) : nplus has 51 polygons
-25-Nov-2026 02:20:38 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design sram_3p3 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:38 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design sram_3p3 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:38 +0000: Memory Usage (434936K) : pplus has 936 polygons
 2026-11-25 02:20:38 +0000: Memory Usage (435064K) : sab has 0 polygons
 2026-11-25 02:20:38 +0000: Memory Usage (435064K) : esd has 0 polygons
@@ -4310,10 +4310,10 @@
 2026-11-25 02:20:39 +0000: Memory Usage (458208K) : border has 0 polygons
 2026-11-25 02:20:39 +0000: Memory Usage (458208K) : Total no. of polygons in the design is 181525
 2026-11-25 02:20:39 +0000: Memory Usage (458208K) : Starting deriving base layers.
-2026-11-25 02:20:41 +0000: Memory Usage (422040K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:41 +0000: Memory Usage (422040K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:41 +0000: Memory Usage (422040K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:41 +0000: Memory Usage (425240K) : Loading database to memory is complete.
-2026-11-25 02:20:41 +0000: Memory Usage (425240K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_sram_3p3.lyrdb
+2026-11-25 02:20:41 +0000: Memory Usage (425240K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_sram_3p3.lyrdb
 2026-11-25 02:20:41 +0000: Memory Usage (425368K) : Evaluate switches.
 2026-11-25 02:20:41 +0000: Memory Usage (425368K) : table_name selected  sram_3p3
 2026-11-25 02:20:41 +0000: Memory Usage (425368K) : CONNECTIVITY_RULES enabled: false
@@ -4423,7 +4423,7 @@
 2026-11-25 02:20:41 +0000: Memory Usage (435296K) : mdiode has 0 polygons
 2026-11-25 02:20:41 +0000: Memory Usage (435296K) : ndmy has 0 polygons
 2026-11-25 02:20:41 +0000: Memory Usage (435296K) : pmndmy has 0 polygons
-25-Nov-2026 02:20:41 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dnwell_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:41 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dnwell_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:42 +0000: Memory Usage (447684K) : contact has 109393 polygons
 2026-11-25 02:20:42 +0000: Memory Usage (459076K) : metal1_drawn has 21771 polygons
 2026-11-25 02:20:42 +0000: Memory Usage (459076K) : metal1_dummy has 0 polygons
@@ -4473,10 +4473,10 @@
 2026-11-25 02:20:44 +0000: Memory Usage (476996K) : Starting 3.3V SRAM derivations
 2026-11-25 02:20:44 +0000: Memory Usage (476996K) : Executing rule S.DF.4c_LV
 2026-11-25 02:20:44 +0000: Memory Usage (477380K) : Executing rule S.DF.16_LV
-2026-11-25 02:20:44 +0000: Memory Usage (421888K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:44 +0000: Memory Usage (421888K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:44 +0000: Memory Usage (421888K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:44 +0000: Memory Usage (425344K) : Loading database to memory is complete.
-2026-11-25 02:20:44 +0000: Memory Usage (425344K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dnwell_split.lyrdb
+2026-11-25 02:20:44 +0000: Memory Usage (425344K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dnwell_split.lyrdb
 2026-11-25 02:20:44 +0000: Memory Usage (425472K) : Evaluate switches.
 2026-11-25 02:20:44 +0000: Memory Usage (425472K) : table_name selected  dnwell_split
 2026-11-25 02:20:44 +0000: Memory Usage (425472K) : CONNECTIVITY_RULES enabled: true
@@ -4599,7 +4599,7 @@
 2026-11-25 02:20:44 +0000: Memory Usage (431872K) : border has 0 polygons
 2026-11-25 02:20:44 +0000: Memory Usage (431872K) : Total no. of polygons in the design is 135746
 2026-11-25 02:20:44 +0000: Memory Usage (431872K) : Starting deriving base layers.
-25-Nov-2026 02:20:44 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design sram_5p0 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:44 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design sram_5p0 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:45 +0000: Memory Usage (437504K) : Construct connectivity for the design.
 2026-11-25 02:20:45 +0000: Memory Usage (437632K) : Connectivity rules enabled, Netlist object will be generated.
 2026-11-25 02:20:45 +0000: Memory Usage (437632K) : Total area of the design is 112782.7904 um^2.
@@ -4607,11 +4607,11 @@
 2026-11-25 02:20:45 +0000: Memory Usage (437632K) : Running all FEOL rules
 2026-11-25 02:20:45 +0000: Memory Usage (437632K) : Running all BEOL rules
 2026-11-25 02:20:45 +0000: Memory Usage (437632K) : dnwell_split DRC Total Run time 1.423228584 seconds
-25-Nov-2026 02:20:46 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design ymtp_mk on cell tt_um_daiyan_tdc:
-2026-11-25 02:20:47 +0000: Memory Usage (422232K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:20:46 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design ymtp_mk on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:20:47 +0000: Memory Usage (422232K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:47 +0000: Memory Usage (422232K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:47 +0000: Memory Usage (425560K) : Loading database to memory is complete.
-2026-11-25 02:20:47 +0000: Memory Usage (425560K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_sram_5p0.lyrdb
+2026-11-25 02:20:47 +0000: Memory Usage (425560K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_sram_5p0.lyrdb
 2026-11-25 02:20:47 +0000: Memory Usage (425560K) : Evaluate switches.
 2026-11-25 02:20:47 +0000: Memory Usage (425560K) : table_name selected  sram_5p0
 2026-11-25 02:20:47 +0000: Memory Usage (425560K) : CONNECTIVITY_RULES enabled: false
@@ -4689,7 +4689,7 @@
 2026-11-25 02:20:47 +0000: Memory Usage (436316K) : ndmy has 0 polygons
 2026-11-25 02:20:47 +0000: Memory Usage (436444K) : pmndmy has 0 polygons
 2026-11-25 02:20:48 +0000: Memory Usage (450768K) : contact has 109393 polygons
-2026-11-25 02:20:48 +0000: Memory Usage (422380K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:48 +0000: Memory Usage (422380K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:48 +0000: Memory Usage (422380K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:48 +0000: Memory Usage (459216K) : metal1_drawn has 21771 polygons
 2026-11-25 02:20:48 +0000: Memory Usage (459216K) : metal1_dummy has 0 polygons
@@ -4697,7 +4697,7 @@
 2026-11-25 02:20:48 +0000: Memory Usage (459216K) : metal1_slot has 0 polygons
 2026-11-25 02:20:48 +0000: Memory Usage (459216K) : metal1_blk has 0 polygons
 2026-11-25 02:20:48 +0000: Memory Usage (425708K) : Loading database to memory is complete.
-2026-11-25 02:20:48 +0000: Memory Usage (425708K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_ymtp_mk.lyrdb
+2026-11-25 02:20:48 +0000: Memory Usage (425708K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_ymtp_mk.lyrdb
 2026-11-25 02:20:48 +0000: Memory Usage (425708K) : Evaluate switches.
 2026-11-25 02:20:48 +0000: Memory Usage (425708K) : table_name selected  ymtp_mk
 2026-11-25 02:20:48 +0000: Memory Usage (425708K) : CONNECTIVITY_RULES enabled: false
@@ -4865,7 +4865,7 @@
 2026-11-25 02:20:50 +0000: Memory Usage (478160K) : Executing rule S.PL.5b_MV
 2026-11-25 02:20:50 +0000: Memory Usage (478160K) : Executing rule S.CO.4_MV
 2026-11-25 02:20:50 +0000: Memory Usage (478160K) : sram_5p0 DRC Total Run time 2.745102312 seconds
-25-Nov-2026 02:20:50 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design pres on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:50 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design pres on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:51 +0000: Memory Usage (465772K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:20:51 +0000: Memory Usage (465772K) : Starting GF180MCU DRC rules.
 2026-11-25 02:20:51 +0000: Memory Usage (465772K) : Running all FEOL rules
@@ -4886,11 +4886,11 @@
 2026-11-25 02:20:51 +0000: Memory Usage (466540K) : Executing rule Y.PL.5b_LV
 2026-11-25 02:20:51 +0000: Memory Usage (466540K) : Executing rule Y.PL.5b_MV
 2026-11-25 02:20:51 +0000: Memory Usage (466540K) : ymtp_mk DRC Total Run time 2.569760272 seconds
-25-Nov-2026 02:20:51 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design ldnmos_split on cell tt_um_daiyan_tdc:
-2026-11-25 02:20:53 +0000: Memory Usage (421916K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:20:51 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design ldnmos_split on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:20:53 +0000: Memory Usage (421916K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:53 +0000: Memory Usage (421916K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:53 +0000: Memory Usage (425244K) : Loading database to memory is complete.
-2026-11-25 02:20:53 +0000: Memory Usage (425244K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_pres.lyrdb
+2026-11-25 02:20:53 +0000: Memory Usage (425244K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_pres.lyrdb
 2026-11-25 02:20:53 +0000: Memory Usage (425244K) : Evaluate switches.
 2026-11-25 02:20:53 +0000: Memory Usage (425244K) : table_name selected  pres
 2026-11-25 02:20:53 +0000: Memory Usage (425244K) : CONNECTIVITY_RULES enabled: false
@@ -4967,10 +4967,10 @@
 2026-11-25 02:20:53 +0000: Memory Usage (435168K) : mdiode has 0 polygons
 2026-11-25 02:20:53 +0000: Memory Usage (435168K) : ndmy has 0 polygons
 2026-11-25 02:20:53 +0000: Memory Usage (435168K) : pmndmy has 0 polygons
-2026-11-25 02:20:54 +0000: Memory Usage (422028K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:54 +0000: Memory Usage (422028K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:54 +0000: Memory Usage (422028K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:54 +0000: Memory Usage (425356K) : Loading database to memory is complete.
-2026-11-25 02:20:54 +0000: Memory Usage (425356K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_ldnmos_split.lyrdb
+2026-11-25 02:20:54 +0000: Memory Usage (425356K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_ldnmos_split.lyrdb
 2026-11-25 02:20:54 +0000: Memory Usage (425356K) : Evaluate switches.
 2026-11-25 02:20:54 +0000: Memory Usage (425356K) : table_name selected  ldnmos_split
 2026-11-25 02:20:54 +0000: Memory Usage (425356K) : CONNECTIVITY_RULES enabled: true
@@ -5137,7 +5137,7 @@
 2026-11-25 02:20:55 +0000: Memory Usage (437516K) : Running all FEOL rules
 2026-11-25 02:20:55 +0000: Memory Usage (437516K) : Running all BEOL rules
 2026-11-25 02:20:55 +0000: Memory Usage (437516K) : ldnmos_split DRC Total Run time 1.369693407 seconds
-25-Nov-2026 02:20:55 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design drc_bjt on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:20:55 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design drc_bjt on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:20:56 +0000: Memory Usage (478628K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:20:56 +0000: Memory Usage (478628K) : Starting GF180MCU DRC rules.
 2026-11-25 02:20:56 +0000: Memory Usage (478628K) : Running all FEOL rules
@@ -5153,11 +5153,11 @@
 2026-11-25 02:20:56 +0000: Memory Usage (478756K) : Executing rule PRES.9a
 2026-11-25 02:20:56 +0000: Memory Usage (479140K) : Executing rule PRES.9b
 2026-11-25 02:20:56 +0000: Memory Usage (479140K) : pres DRC Total Run time 3.396474089 seconds
-25-Nov-2026 02:20:57 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dualgate on cell tt_um_daiyan_tdc:
-2026-11-25 02:20:58 +0000: Memory Usage (421792K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:20:57 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dualgate on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:20:58 +0000: Memory Usage (421792K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:58 +0000: Memory Usage (421792K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:58 +0000: Memory Usage (425248K) : Loading database to memory is complete.
-2026-11-25 02:20:58 +0000: Memory Usage (425248K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_drc_bjt.lyrdb
+2026-11-25 02:20:58 +0000: Memory Usage (425248K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_drc_bjt.lyrdb
 2026-11-25 02:20:58 +0000: Memory Usage (425248K) : Evaluate switches.
 2026-11-25 02:20:58 +0000: Memory Usage (425248K) : table_name selected  drc_bjt
 2026-11-25 02:20:58 +0000: Memory Usage (425248K) : CONNECTIVITY_RULES enabled: false
@@ -5275,10 +5275,10 @@
 2026-11-25 02:20:59 +0000: Memory Usage (438336K) : border has 0 polygons
 2026-11-25 02:20:59 +0000: Memory Usage (438336K) : Total no. of polygons in the design is 72132
 2026-11-25 02:20:59 +0000: Memory Usage (438336K) : Starting deriving base layers.
-2026-11-25 02:20:59 +0000: Memory Usage (422048K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:20:59 +0000: Memory Usage (422048K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:20:59 +0000: Memory Usage (422048K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:20:59 +0000: Memory Usage (425376K) : Loading database to memory is complete.
-2026-11-25 02:20:59 +0000: Memory Usage (425376K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dualgate.lyrdb
+2026-11-25 02:20:59 +0000: Memory Usage (425376K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dualgate.lyrdb
 2026-11-25 02:20:59 +0000: Memory Usage (425376K) : Evaluate switches.
 2026-11-25 02:20:59 +0000: Memory Usage (425376K) : table_name selected  dualgate
 2026-11-25 02:20:59 +0000: Memory Usage (425376K) : CONNECTIVITY_RULES enabled: false
@@ -5404,7 +5404,7 @@
 2026-11-25 02:21:01 +0000: Memory Usage (464960K) : Executing rule BJT.2
 2026-11-25 02:21:01 +0000: Memory Usage (465344K) : Executing rule BJT.3
 2026-11-25 02:21:01 +0000: Memory Usage (465600K) : drc_bjt DRC Total Run time 2.778639412 seconds
-25-Nov-2026 02:21:01 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metal1_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:21:01 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metal1_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:21:02 +0000: Memory Usage (465500K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:21:02 +0000: Memory Usage (465500K) : Starting GF180MCU DRC rules.
 2026-11-25 02:21:02 +0000: Memory Usage (465500K) : Running all FEOL rules
@@ -5418,11 +5418,11 @@
 2026-11-25 02:21:03 +0000: Memory Usage (478428K) : Executing rule DV.8
 2026-11-25 02:21:03 +0000: Memory Usage (478556K) : Executing rule DV.9
 2026-11-25 02:21:03 +0000: Memory Usage (478556K) : dualgate DRC Total Run time 4.074409292 seconds
-2026-11-25 02:21:04 +0000: Memory Usage (421808K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:21:04 +0000: Memory Usage (421808K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:04 +0000: Memory Usage (421936K) : Ruby Version for klayout: 3.3.10
-25-Nov-2026 02:21:04 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via5 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:21:04 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via5 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:21:04 +0000: Memory Usage (425392K) : Loading database to memory is complete.
-2026-11-25 02:21:04 +0000: Memory Usage (425392K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metal1_split.lyrdb
+2026-11-25 02:21:04 +0000: Memory Usage (425392K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metal1_split.lyrdb
 2026-11-25 02:21:04 +0000: Memory Usage (425392K) : Evaluate switches.
 2026-11-25 02:21:04 +0000: Memory Usage (425392K) : table_name selected  metal1_split
 2026-11-25 02:21:04 +0000: Memory Usage (425392K) : CONNECTIVITY_RULES enabled: false
@@ -5545,11 +5545,11 @@
 2026-11-25 02:21:05 +0000: Memory Usage (437040K) : Running all FEOL rules
 2026-11-25 02:21:05 +0000: Memory Usage (437040K) : Running all BEOL rules
 2026-11-25 02:21:05 +0000: Memory Usage (437040K) : metal1_split DRC Total Run time 1.291688017 seconds
-25-Nov-2026 02:21:05 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design pplus on cell tt_um_daiyan_tdc:
-2026-11-25 02:21:06 +0000: Memory Usage (421552K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:21:05 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design pplus on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:21:06 +0000: Memory Usage (421552K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:06 +0000: Memory Usage (421680K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:06 +0000: Memory Usage (425008K) : Loading database to memory is complete.
-2026-11-25 02:21:06 +0000: Memory Usage (425008K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via5.lyrdb
+2026-11-25 02:21:06 +0000: Memory Usage (425008K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via5.lyrdb
 2026-11-25 02:21:06 +0000: Memory Usage (425136K) : Evaluate switches.
 2026-11-25 02:21:06 +0000: Memory Usage (425136K) : table_name selected  via5
 2026-11-25 02:21:06 +0000: Memory Usage (425136K) : CONNECTIVITY_RULES enabled: false
@@ -5667,10 +5667,10 @@
 2026-11-25 02:21:07 +0000: Memory Usage (438784K) : border has 0 polygons
 2026-11-25 02:21:07 +0000: Memory Usage (438784K) : Total no. of polygons in the design is 72132
 2026-11-25 02:21:07 +0000: Memory Usage (438784K) : Starting deriving base layers.
-2026-11-25 02:21:08 +0000: Memory Usage (422416K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:21:08 +0000: Memory Usage (422416K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:08 +0000: Memory Usage (422416K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:08 +0000: Memory Usage (425744K) : Loading database to memory is complete.
-2026-11-25 02:21:08 +0000: Memory Usage (425744K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_pplus.lyrdb
+2026-11-25 02:21:08 +0000: Memory Usage (425744K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_pplus.lyrdb
 2026-11-25 02:21:08 +0000: Memory Usage (425744K) : Evaluate switches.
 2026-11-25 02:21:08 +0000: Memory Usage (425744K) : table_name selected  pplus
 2026-11-25 02:21:08 +0000: Memory Usage (425744K) : CONNECTIVITY_RULES enabled: false
@@ -5793,7 +5793,7 @@
 2026-11-25 02:21:09 +0000: Memory Usage (439616K) : border has 0 polygons
 2026-11-25 02:21:09 +0000: Memory Usage (439616K) : Total no. of polygons in the design is 72132
 2026-11-25 02:21:09 +0000: Memory Usage (439616K) : Starting deriving base layers.
-25-Nov-2026 02:21:09 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via2 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:21:09 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via2 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:21:10 +0000: Memory Usage (465368K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:21:10 +0000: Memory Usage (465368K) : Starting GF180MCU DRC rules.
 2026-11-25 02:21:10 +0000: Memory Usage (465368K) : Running all FEOL rules
@@ -5811,10 +5811,10 @@
 2026-11-25 02:21:11 +0000: Memory Usage (467928K) : Executing rule PP.4a
 2026-11-25 02:21:11 +0000: Memory Usage (467928K) : Executing rule PP.4b
 2026-11-25 02:21:12 +0000: Memory Usage (481368K) : Executing rule PP.5a
-2026-11-25 02:21:12 +0000: Memory Usage (422004K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:21:12 +0000: Memory Usage (422004K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:12 +0000: Memory Usage (422004K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:12 +0000: Memory Usage (425332K) : Loading database to memory is complete.
-2026-11-25 02:21:12 +0000: Memory Usage (425332K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via2.lyrdb
+2026-11-25 02:21:12 +0000: Memory Usage (425332K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via2.lyrdb
 2026-11-25 02:21:12 +0000: Memory Usage (425460K) : Evaluate switches.
 2026-11-25 02:21:12 +0000: Memory Usage (425460K) : table_name selected  via2
 2026-11-25 02:21:12 +0000: Memory Usage (425460K) : CONNECTIVITY_RULES enabled: false
@@ -5947,7 +5947,7 @@
 2026-11-25 02:21:13 +0000: Memory Usage (439116K) : border has 0 polygons
 2026-11-25 02:21:13 +0000: Memory Usage (439116K) : Total no. of polygons in the design is 75669
 2026-11-25 02:21:13 +0000: Memory Usage (439116K) : Starting deriving base layers.
-25-Nov-2026 02:21:13 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design lvpwell_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:21:13 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design lvpwell_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:21:14 +0000: Memory Usage (465560K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:21:14 +0000: Memory Usage (465560K) : Starting GF180MCU DRC rules.
 2026-11-25 02:21:14 +0000: Memory Usage (465560K) : Running all FEOL rules
@@ -5962,11 +5962,11 @@
 2026-11-25 02:21:15 +0000: Memory Usage (468248K) : Executing rule V2.4b
 2026-11-25 02:21:15 +0000: Memory Usage (468248K) : Executing rule V2.4c
 2026-11-25 02:21:15 +0000: Memory Usage (469016K) : via2 DRC Total Run time 3.60580652 seconds
-25-Nov-2026 02:21:16 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design nplus on cell tt_um_daiyan_tdc:
-2026-11-25 02:21:16 +0000: Memory Usage (422280K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:21:16 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design nplus on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:21:16 +0000: Memory Usage (422280K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:16 +0000: Memory Usage (422280K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:16 +0000: Memory Usage (425736K) : Loading database to memory is complete.
-2026-11-25 02:21:16 +0000: Memory Usage (425736K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_lvpwell_split.lyrdb
+2026-11-25 02:21:16 +0000: Memory Usage (425736K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_lvpwell_split.lyrdb
 2026-11-25 02:21:16 +0000: Memory Usage (425736K) : Evaluate switches.
 2026-11-25 02:21:16 +0000: Memory Usage (425736K) : table_name selected  lvpwell_split
 2026-11-25 02:21:16 +0000: Memory Usage (425736K) : CONNECTIVITY_RULES enabled: true
@@ -6091,11 +6091,11 @@
 2026-11-25 02:21:17 +0000: Memory Usage (438536K) : Running all FEOL rules
 2026-11-25 02:21:17 +0000: Memory Usage (438536K) : Running all BEOL rules
 2026-11-25 02:21:17 +0000: Memory Usage (438536K) : lvpwell_split DRC Total Run time 1.442734963 seconds
-25-Nov-2026 02:21:18 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_metal3 on cell tt_um_daiyan_tdc:
-2026-11-25 02:21:18 +0000: Memory Usage (422132K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:21:18 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_metal3 on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:21:18 +0000: Memory Usage (422132K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:18 +0000: Memory Usage (422132K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:18 +0000: Memory Usage (425460K) : Loading database to memory is complete.
-2026-11-25 02:21:18 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_nplus.lyrdb
+2026-11-25 02:21:18 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_nplus.lyrdb
 2026-11-25 02:21:18 +0000: Memory Usage (425460K) : Evaluate switches.
 2026-11-25 02:21:18 +0000: Memory Usage (425460K) : table_name selected  nplus
 2026-11-25 02:21:18 +0000: Memory Usage (425460K) : CONNECTIVITY_RULES enabled: false
@@ -6213,10 +6213,10 @@
 2026-11-25 02:21:19 +0000: Memory Usage (438448K) : border has 0 polygons
 2026-11-25 02:21:19 +0000: Memory Usage (438448K) : Total no. of polygons in the design is 72132
 2026-11-25 02:21:19 +0000: Memory Usage (438448K) : Starting deriving base layers.
-2026-11-25 02:21:20 +0000: Memory Usage (421864K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:21:20 +0000: Memory Usage (421864K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:20 +0000: Memory Usage (421864K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:20 +0000: Memory Usage (425064K) : Loading database to memory is complete.
-2026-11-25 02:21:20 +0000: Memory Usage (425064K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_metal3.lyrdb
+2026-11-25 02:21:20 +0000: Memory Usage (425064K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_metal3.lyrdb
 2026-11-25 02:21:20 +0000: Memory Usage (425064K) : Evaluate switches.
 2026-11-25 02:21:20 +0000: Memory Usage (425064K) : table_name selected  dummy_metal3
 2026-11-25 02:21:20 +0000: Memory Usage (425064K) : CONNECTIVITY_RULES enabled: false
@@ -6362,7 +6362,7 @@
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.5di
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.5dii
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.6
-25-Nov-2026 02:21:23 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via1_split on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:21:23 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via1_split on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.7
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.8a
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.8b
@@ -6371,11 +6371,11 @@
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.11
 2026-11-25 02:21:23 +0000: Memory Usage (479116K) : Executing rule NP.12
 2026-11-25 02:21:24 +0000: Memory Usage (479244K) : nplus DRC Total Run time 5.57506558 seconds
-25-Nov-2026 02:21:24 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dnwell on cell tt_um_daiyan_tdc:
-2026-11-25 02:21:26 +0000: Memory Usage (422004K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:21:24 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dnwell on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:21:26 +0000: Memory Usage (422004K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:26 +0000: Memory Usage (422004K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:26 +0000: Memory Usage (425460K) : Loading database to memory is complete.
-2026-11-25 02:21:26 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via1_split.lyrdb
+2026-11-25 02:21:26 +0000: Memory Usage (425460K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via1_split.lyrdb
 2026-11-25 02:21:26 +0000: Memory Usage (425588K) : Evaluate switches.
 2026-11-25 02:21:26 +0000: Memory Usage (425588K) : table_name selected  via1_split
 2026-11-25 02:21:26 +0000: Memory Usage (425588K) : CONNECTIVITY_RULES enabled: false
@@ -6494,10 +6494,10 @@
 2026-11-25 02:21:26 +0000: Memory Usage (432372K) : border has 0 polygons
 2026-11-25 02:21:26 +0000: Memory Usage (432372K) : Total no. of polygons in the design is 139522
 2026-11-25 02:21:26 +0000: Memory Usage (432372K) : Starting deriving base layers.
-2026-11-25 02:21:27 +0000: Memory Usage (422400K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:21:27 +0000: Memory Usage (422400K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:27 +0000: Memory Usage (422400K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:27 +0000: Memory Usage (425472K) : Loading database to memory is complete.
-2026-11-25 02:21:27 +0000: Memory Usage (425472K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dnwell.lyrdb
+2026-11-25 02:21:27 +0000: Memory Usage (425472K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dnwell.lyrdb
 2026-11-25 02:21:27 +0000: Memory Usage (425472K) : Evaluate switches.
 2026-11-25 02:21:27 +0000: Memory Usage (425472K) : table_name selected  dnwell
 2026-11-25 02:21:27 +0000: Memory Usage (425472K) : CONNECTIVITY_RULES enabled: true
@@ -6579,7 +6579,7 @@
 2026-11-25 02:21:27 +0000: Memory Usage (435340K) : mdiode has 0 polygons
 2026-11-25 02:21:27 +0000: Memory Usage (435340K) : ndmy has 0 polygons
 2026-11-25 02:21:27 +0000: Memory Usage (435340K) : pmndmy has 0 polygons
-25-Nov-2026 02:21:28 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design contact on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:21:28 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design contact on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:21:28 +0000: Memory Usage (447624K) : contact has 109393 polygons
 2026-11-25 02:21:28 +0000: Memory Usage (459016K) : metal1_drawn has 21771 polygons
 2026-11-25 02:21:28 +0000: Memory Usage (459016K) : metal1_dummy has 0 polygons
@@ -6624,11 +6624,11 @@
 2026-11-25 02:21:29 +0000: Memory Usage (459016K) : border has 0 polygons
 2026-11-25 02:21:29 +0000: Memory Usage (459016K) : Total no. of polygons in the design is 188838
 2026-11-25 02:21:29 +0000: Memory Usage (459016K) : Starting deriving base layers.
-2026-11-25 02:21:30 +0000: Memory Usage (422188K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:21:30 +0000: Memory Usage (422188K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:30 +0000: Memory Usage (422188K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:30 +0000: Memory Usage (477832K) : Construct connectivity for the design.
 2026-11-25 02:21:30 +0000: Memory Usage (425516K) : Loading database to memory is complete.
-2026-11-25 02:21:30 +0000: Memory Usage (425516K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_contact.lyrdb
+2026-11-25 02:21:30 +0000: Memory Usage (425516K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_contact.lyrdb
 2026-11-25 02:21:30 +0000: Memory Usage (425516K) : Evaluate switches.
 2026-11-25 02:21:30 +0000: Memory Usage (425516K) : table_name selected  contact
 2026-11-25 02:21:30 +0000: Memory Usage (425516K) : CONNECTIVITY_RULES enabled: false
@@ -6758,7 +6758,7 @@
 2026-11-25 02:21:32 +0000: Memory Usage (515080K) : Executing rule DN.2b
 2026-11-25 02:21:32 +0000: Memory Usage (515080K) : Executing rule DN.3
 2026-11-25 02:21:32 +0000: Memory Usage (515080K) : dnwell DRC Total Run time 5.349998217 seconds
-25-Nov-2026 02:21:33 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design geom on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:21:33 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design geom on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:21:33 +0000: Memory Usage (478836K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:21:33 +0000: Memory Usage (478836K) : Starting GF180MCU DRC rules.
 2026-11-25 02:21:33 +0000: Memory Usage (478836K) : Running all FEOL rules
@@ -6767,10 +6767,10 @@
 2026-11-25 02:21:34 +0000: Memory Usage (505972K) : Executing rule CO.1
 2026-11-25 02:21:35 +0000: Memory Usage (523764K) : Executing rule CO.2a
 2026-11-25 02:21:35 +0000: Memory Usage (537844K) : Executing rule CO.2b
-2026-11-25 02:21:35 +0000: Memory Usage (422456K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:21:35 +0000: Memory Usage (422456K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:35 +0000: Memory Usage (422456K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:35 +0000: Memory Usage (424760K) : Loading database to memory is complete.
-2026-11-25 02:21:35 +0000: Memory Usage (424760K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_geom.lyrdb
+2026-11-25 02:21:35 +0000: Memory Usage (424760K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_geom.lyrdb
 2026-11-25 02:21:35 +0000: Memory Usage (424760K) : Evaluate switches.
 2026-11-25 02:21:35 +0000: Memory Usage (424760K) : table_name selected  geom
 2026-11-25 02:21:35 +0000: Memory Usage (424760K) : CONNECTIVITY_RULES enabled: false
@@ -6997,11 +6997,11 @@
 2026-11-25 02:21:42 +0000: Memory Usage (514108K) : Executing rule pr_bndry_OFFGRID
 2026-11-25 02:21:42 +0000: Memory Usage (514108K) : Executing rule border_OFFGRID
 2026-11-25 02:21:42 +0000: Memory Usage (514236K) : geom DRC Total Run time 6.313779068 seconds
-25-Nov-2026 02:21:42 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_metal5 on cell tt_um_daiyan_tdc:
-2026-11-25 02:21:45 +0000: Memory Usage (421888K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:21:42 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_metal5 on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:21:45 +0000: Memory Usage (421888K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:45 +0000: Memory Usage (422016K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:45 +0000: Memory Usage (425472K) : Loading database to memory is complete.
-2026-11-25 02:21:45 +0000: Memory Usage (425472K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_metal5.lyrdb
+2026-11-25 02:21:45 +0000: Memory Usage (425472K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_metal5.lyrdb
 2026-11-25 02:21:45 +0000: Memory Usage (425600K) : Evaluate switches.
 2026-11-25 02:21:45 +0000: Memory Usage (425600K) : table_name selected  dummy_metal5
 2026-11-25 02:21:45 +0000: Memory Usage (425600K) : CONNECTIVITY_RULES enabled: false
@@ -7124,11 +7124,11 @@
 2026-11-25 02:21:47 +0000: Memory Usage (467060K) : Running all FEOL rules
 2026-11-25 02:21:47 +0000: Memory Usage (467060K) : Running all BEOL rules
 2026-11-25 02:21:47 +0000: Memory Usage (467060K) : dummy_metal5 DRC Total Run time 2.445388721 seconds
-25-Nov-2026 02:21:47 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metaltop on cell tt_um_daiyan_tdc:
-2026-11-25 02:21:50 +0000: Memory Usage (421908K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:21:47 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metaltop on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:21:50 +0000: Memory Usage (421908K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:50 +0000: Memory Usage (421908K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:50 +0000: Memory Usage (425364K) : Loading database to memory is complete.
-2026-11-25 02:21:50 +0000: Memory Usage (425364K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metaltop.lyrdb
+2026-11-25 02:21:50 +0000: Memory Usage (425364K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metaltop.lyrdb
 2026-11-25 02:21:50 +0000: Memory Usage (425364K) : Evaluate switches.
 2026-11-25 02:21:50 +0000: Memory Usage (425364K) : table_name selected  metaltop
 2026-11-25 02:21:50 +0000: Memory Usage (425364K) : CONNECTIVITY_RULES enabled: false
@@ -7256,11 +7256,11 @@
 2026-11-25 02:21:52 +0000: Memory Usage (465536K) : Executing rule MT.2b
 2026-11-25 02:21:52 +0000: Memory Usage (465536K) : Executing rule MT.4
 2026-11-25 02:21:52 +0000: Memory Usage (465664K) : metaltop DRC Total Run time 2.646508369 seconds
-25-Nov-2026 02:21:53 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metal1 on cell tt_um_daiyan_tdc:
-2026-11-25 02:21:55 +0000: Memory Usage (422148K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:21:53 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metal1 on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:21:55 +0000: Memory Usage (422148K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:21:55 +0000: Memory Usage (422148K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:21:55 +0000: Memory Usage (425476K) : Loading database to memory is complete.
-2026-11-25 02:21:55 +0000: Memory Usage (425476K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metal1.lyrdb
+2026-11-25 02:21:55 +0000: Memory Usage (425476K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metal1.lyrdb
 2026-11-25 02:21:55 +0000: Memory Usage (425476K) : Evaluate switches.
 2026-11-25 02:21:55 +0000: Memory Usage (425476K) : table_name selected  metal1
 2026-11-25 02:21:55 +0000: Memory Usage (425476K) : CONNECTIVITY_RULES enabled: false
@@ -7389,11 +7389,11 @@
 2026-11-25 02:24:11 +0000: Memory Usage (479852K) : Executing rule M1.2b
 2026-11-25 02:24:12 +0000: Memory Usage (479852K) : Executing rule M1.3
 2026-11-25 02:24:12 +0000: Memory Usage (479980K) : metal1 DRC Total Run time 136.585851536 seconds
-25-Nov-2026 02:24:12 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design nat on cell tt_um_daiyan_tdc:
-2026-11-25 02:24:16 +0000: Memory Usage (422204K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:24:12 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design nat on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:24:16 +0000: Memory Usage (422204K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:16 +0000: Memory Usage (422204K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:16 +0000: Memory Usage (425532K) : Loading database to memory is complete.
-2026-11-25 02:24:16 +0000: Memory Usage (425532K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_nat.lyrdb
+2026-11-25 02:24:16 +0000: Memory Usage (425532K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_nat.lyrdb
 2026-11-25 02:24:16 +0000: Memory Usage (425532K) : Evaluate switches.
 2026-11-25 02:24:16 +0000: Memory Usage (425532K) : table_name selected  nat
 2026-11-25 02:24:16 +0000: Memory Usage (425532K) : CONNECTIVITY_RULES enabled: true
@@ -7535,11 +7535,11 @@
 2026-11-25 02:24:22 +0000: Memory Usage (515112K) : Executing rule NAT.11
 2026-11-25 02:24:22 +0000: Memory Usage (515112K) : Executing rule NAT.12
 2026-11-25 02:24:22 +0000: Memory Usage (515112K) : nat DRC Total Run time 6.351916626 seconds
-25-Nov-2026 02:24:23 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design lvpwell on cell tt_um_daiyan_tdc:
-2026-11-25 02:24:26 +0000: Memory Usage (422120K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:24:23 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design lvpwell on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:24:26 +0000: Memory Usage (422120K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:26 +0000: Memory Usage (422120K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:26 +0000: Memory Usage (425320K) : Loading database to memory is complete.
-2026-11-25 02:24:26 +0000: Memory Usage (425320K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_lvpwell.lyrdb
+2026-11-25 02:24:26 +0000: Memory Usage (425320K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_lvpwell.lyrdb
 2026-11-25 02:24:26 +0000: Memory Usage (425320K) : Evaluate switches.
 2026-11-25 02:24:26 +0000: Memory Usage (425320K) : table_name selected  lvpwell
 2026-11-25 02:24:26 +0000: Memory Usage (425320K) : CONNECTIVITY_RULES enabled: true
@@ -7679,11 +7679,11 @@
 2026-11-25 02:24:32 +0000: Memory Usage (514772K) : Executing rule LPW.11
 2026-11-25 02:24:32 +0000: Memory Usage (514900K) : Executing rule LPW.12
 2026-11-25 02:24:32 +0000: Memory Usage (514900K) : lvpwell DRC Total Run time 6.200184371 seconds
-25-Nov-2026 02:24:33 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design cup on cell tt_um_daiyan_tdc:
-2026-11-25 02:24:36 +0000: Memory Usage (421836K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:24:33 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design cup on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:24:36 +0000: Memory Usage (421836K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:36 +0000: Memory Usage (421836K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:36 +0000: Memory Usage (425420K) : Loading database to memory is complete.
-2026-11-25 02:24:36 +0000: Memory Usage (425420K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_cup.lyrdb
+2026-11-25 02:24:36 +0000: Memory Usage (425420K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_cup.lyrdb
 2026-11-25 02:24:36 +0000: Memory Usage (425420K) : Evaluate switches.
 2026-11-25 02:24:36 +0000: Memory Usage (425420K) : table_name selected  cup
 2026-11-25 02:24:36 +0000: Memory Usage (425420K) : CONNECTIVITY_RULES enabled: false
@@ -7808,11 +7808,11 @@
 2026-11-25 02:24:39 +0000: Memory Usage (462340K) : Executing rule CUP.2
 2026-11-25 02:24:39 +0000: Memory Usage (462852K) : Executing rule CUP.3
 2026-11-25 02:24:39 +0000: Memory Usage (462852K) : cup DRC Total Run time 3.262216997 seconds
-25-Nov-2026 02:24:40 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design via2_split on cell tt_um_daiyan_tdc:
-2026-11-25 02:24:44 +0000: Memory Usage (421904K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:24:40 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design via2_split on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:24:44 +0000: Memory Usage (421904K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:44 +0000: Memory Usage (421904K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:44 +0000: Memory Usage (425360K) : Loading database to memory is complete.
-2026-11-25 02:24:44 +0000: Memory Usage (425360K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_via2_split.lyrdb
+2026-11-25 02:24:44 +0000: Memory Usage (425360K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_via2_split.lyrdb
 2026-11-25 02:24:44 +0000: Memory Usage (425360K) : Evaluate switches.
 2026-11-25 02:24:44 +0000: Memory Usage (425360K) : table_name selected  via2_split
 2026-11-25 02:24:44 +0000: Memory Usage (425360K) : CONNECTIVITY_RULES enabled: false
@@ -7939,15 +7939,15 @@
 2026-11-25 02:24:45 +0000: Memory Usage (437648K) : Running all BEOL rules
 2026-11-25 02:24:45 +0000: Memory Usage (437648K) : via2_split DRC Total Run time 1.638368909 seconds
 2026-11-25 02:24:46 +0000: Memory Usage (731392K) : Executing rule CO.9
-25-Nov-2026 02:24:46 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_exclude on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:24:46 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_exclude on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:24:46 +0000: Memory Usage (731392K) : Executing rule CO.10
 2026-11-25 02:24:46 +0000: Memory Usage (731392K) : Executing rule CO.11
 2026-11-25 02:24:47 +0000: Memory Usage (731392K) : contact DRC Total Run time 197.03988617 seconds
-25-Nov-2026 02:24:48 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design metal5 on cell tt_um_daiyan_tdc:
-2026-11-25 02:24:49 +0000: Memory Usage (422012K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:24:48 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design metal5 on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:24:49 +0000: Memory Usage (422012K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:49 +0000: Memory Usage (422012K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:49 +0000: Memory Usage (425212K) : Loading database to memory is complete.
-2026-11-25 02:24:49 +0000: Memory Usage (425212K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_exclude.lyrdb
+2026-11-25 02:24:49 +0000: Memory Usage (425212K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_exclude.lyrdb
 2026-11-25 02:24:49 +0000: Memory Usage (425340K) : Evaluate switches.
 2026-11-25 02:24:49 +0000: Memory Usage (425340K) : table_name selected  dummy_exclude
 2026-11-25 02:24:49 +0000: Memory Usage (425340K) : CONNECTIVITY_RULES enabled: false
@@ -8065,10 +8065,10 @@
 2026-11-25 02:24:50 +0000: Memory Usage (439740K) : border has 0 polygons
 2026-11-25 02:24:50 +0000: Memory Usage (439740K) : Total no. of polygons in the design is 72132
 2026-11-25 02:24:50 +0000: Memory Usage (439740K) : Starting deriving base layers.
-2026-11-25 02:24:51 +0000: Memory Usage (422088K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:24:51 +0000: Memory Usage (422088K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:51 +0000: Memory Usage (422088K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:51 +0000: Memory Usage (425416K) : Loading database to memory is complete.
-2026-11-25 02:24:51 +0000: Memory Usage (425416K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_metal5.lyrdb
+2026-11-25 02:24:51 +0000: Memory Usage (425416K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_metal5.lyrdb
 2026-11-25 02:24:51 +0000: Memory Usage (425416K) : Evaluate switches.
 2026-11-25 02:24:51 +0000: Memory Usage (425416K) : table_name selected  metal5
 2026-11-25 02:24:51 +0000: Memory Usage (425416K) : CONNECTIVITY_RULES enabled: false
@@ -8194,17 +8194,17 @@
 2026-11-25 02:24:52 +0000: Memory Usage (439948K) : border has 0 polygons
 2026-11-25 02:24:52 +0000: Memory Usage (439948K) : Total no. of polygons in the design is 72132
 2026-11-25 02:24:52 +0000: Memory Usage (439948K) : Starting deriving base layers.
-25-Nov-2026 02:24:53 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_poly2 on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:24:53 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_poly2 on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:24:54 +0000: Memory Usage (463056K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:24:54 +0000: Memory Usage (463056K) : Starting GF180MCU DRC rules.
 2026-11-25 02:24:54 +0000: Memory Usage (463056K) : Running all FEOL rules
 2026-11-25 02:24:54 +0000: Memory Usage (463056K) : Running all BEOL rules
 2026-11-25 02:24:54 +0000: Memory Usage (463056K) : metal5 DRC Total Run time 3.256767549 seconds
-25-Nov-2026 02:24:55 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design dummy_comp on cell tt_um_daiyan_tdc:
-2026-11-25 02:24:56 +0000: Memory Usage (422008K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:24:55 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design dummy_comp on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:24:56 +0000: Memory Usage (422008K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:56 +0000: Memory Usage (422008K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:56 +0000: Memory Usage (425464K) : Loading database to memory is complete.
-2026-11-25 02:24:56 +0000: Memory Usage (425464K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_poly2.lyrdb
+2026-11-25 02:24:56 +0000: Memory Usage (425464K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_poly2.lyrdb
 2026-11-25 02:24:56 +0000: Memory Usage (425592K) : Evaluate switches.
 2026-11-25 02:24:56 +0000: Memory Usage (425592K) : table_name selected  dummy_poly2
 2026-11-25 02:24:56 +0000: Memory Usage (425592K) : CONNECTIVITY_RULES enabled: false
@@ -8322,10 +8322,10 @@
 2026-11-25 02:24:57 +0000: Memory Usage (439916K) : border has 0 polygons
 2026-11-25 02:24:57 +0000: Memory Usage (439916K) : Total no. of polygons in the design is 72132
 2026-11-25 02:24:57 +0000: Memory Usage (439916K) : Starting deriving base layers.
-2026-11-25 02:24:58 +0000: Memory Usage (422284K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:24:58 +0000: Memory Usage (422284K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:24:58 +0000: Memory Usage (422284K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:24:58 +0000: Memory Usage (425612K) : Loading database to memory is complete.
-2026-11-25 02:24:58 +0000: Memory Usage (425612K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_dummy_comp.lyrdb
+2026-11-25 02:24:58 +0000: Memory Usage (425612K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_dummy_comp.lyrdb
 2026-11-25 02:24:58 +0000: Memory Usage (425612K) : Evaluate switches.
 2026-11-25 02:24:58 +0000: Memory Usage (425612K) : table_name selected  dummy_comp
 2026-11-25 02:24:58 +0000: Memory Usage (425612K) : CONNECTIVITY_RULES enabled: false
@@ -8448,17 +8448,17 @@
 2026-11-25 02:24:59 +0000: Memory Usage (440216K) : border has 0 polygons
 2026-11-25 02:24:59 +0000: Memory Usage (440216K) : Total no. of polygons in the design is 72132
 2026-11-25 02:24:59 +0000: Memory Usage (440216K) : Starting deriving base layers.
-25-Nov-2026 02:24:59 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design mcell on cell tt_um_daiyan_tdc:
+25-Nov-2026 02:24:59 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design mcell on cell tt_um_daiyan_elisa_tdc:
 2026-11-25 02:25:01 +0000: Memory Usage (463896K) : Total area of the design is 112782.7904 um^2.
 2026-11-25 02:25:01 +0000: Memory Usage (463896K) : Starting GF180MCU DRC rules.
 2026-11-25 02:25:01 +0000: Memory Usage (463896K) : Running all FEOL rules
 2026-11-25 02:25:01 +0000: Memory Usage (463896K) : Running all BEOL rules
 2026-11-25 02:25:01 +0000: Memory Usage (463896K) : dummy_comp DRC Total Run time 3.087740443 seconds
-25-Nov-2026 02:25:01 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds checks on design otp_mk on cell tt_um_daiyan_tdc:
-2026-11-25 02:25:03 +0000: Memory Usage (422160K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+25-Nov-2026 02:25:01 | INFO    | Running Global Foundries 180nm MCU /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds checks on design otp_mk on cell tt_um_daiyan_elisa_tdc:
+2026-11-25 02:25:03 +0000: Memory Usage (422160K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:25:03 +0000: Memory Usage (422288K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:25:03 +0000: Memory Usage (425488K) : Loading database to memory is complete.
-2026-11-25 02:25:03 +0000: Memory Usage (425488K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_mcell.lyrdb
+2026-11-25 02:25:03 +0000: Memory Usage (425488K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_mcell.lyrdb
 2026-11-25 02:25:03 +0000: Memory Usage (425488K) : Evaluate switches.
 2026-11-25 02:25:03 +0000: Memory Usage (425488K) : table_name selected  mcell
 2026-11-25 02:25:03 +0000: Memory Usage (425488K) : CONNECTIVITY_RULES enabled: false
@@ -8576,10 +8576,10 @@
 2026-11-25 02:25:04 +0000: Memory Usage (440088K) : border has 0 polygons
 2026-11-25 02:25:04 +0000: Memory Usage (440088K) : Total no. of polygons in the design is 72132
 2026-11-25 02:25:04 +0000: Memory Usage (440088K) : Starting deriving base layers.
-2026-11-25 02:25:05 +0000: Memory Usage (422412K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_tdc.gds
+2026-11-25 02:25:05 +0000: Memory Usage (422412K) : Starting running GF180MCU Klayout DRC runset on /home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_routed_v6/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds
 2026-11-25 02:25:05 +0000: Memory Usage (422412K) : Ruby Version for klayout: 3.3.10
 2026-11-25 02:25:05 +0000: Memory Usage (425612K) : Loading database to memory is complete.
-2026-11-25 02:25:05 +0000: Memory Usage (425612K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_tdc_otp_mk.lyrdb
+2026-11-25 02:25:05 +0000: Memory Usage (425612K) : GF180MCU Klayout DRC runset output at: /home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/drc_v6/tt_um_daiyan_elisa_tdc_otp_mk.lyrdb
 2026-11-25 02:25:05 +0000: Memory Usage (425612K) : Evaluate switches.
 2026-11-25 02:25:05 +0000: Memory Usage (425612K) : table_name selected  otp_mk
 2026-11-25 02:25:05 +0000: Memory Usage (425612K) : CONNECTIVITY_RULES enabled: false

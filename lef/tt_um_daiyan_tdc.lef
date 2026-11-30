@@ -2,9 +2,9 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO tt_um_daiyan_tdc
+MACRO tt_um_daiyan_elisa_tdc
   CLASS BLOCK ;
-  FOREIGN tt_um_daiyan_tdc ;
+  FOREIGN tt_um_daiyan_elisa_tdc ;
   ORIGIN 0.000 0.000 ;
   SIZE 346.640 BY 325.360 ;
   PIN VGND
@@ -779,6 +779,6 @@ MACRO tt_um_daiyan_tdc
       LAYER Metal4 ;
         RECT 10.120 223.140 11.720 294.300 ;
   END
-END tt_um_daiyan_tdc
+END tt_um_daiyan_elisa_tdc
 END LIBRARY
 

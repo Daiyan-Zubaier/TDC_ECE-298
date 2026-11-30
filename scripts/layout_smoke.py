@@ -89,7 +89,7 @@ script.write_text(
     "import pya\nl=pya.Layout()\nl.read('wire_lab.gds')\nassert l.cell('wire_lab') is not None\nprint('PASS: KLayout GDS read')\n"
 )
 run("gds", "klayout", ["-b", "-r", str(script)])
-inventory = (ROOT / "build/layout/latest/tt_um_daiyan_tdc.odb").exists()
+inventory = (ROOT / "build/layout/latest/tt_um_daiyan_elisa_tdc.odb").exists()
 if inventory:
     run("inventory", "openroad", ["-exit", str(examples / "export_inventory.tcl")])
     run("pre_cts", "openroad", ["-exit", str(examples / "open_pre_cts.tcl")])

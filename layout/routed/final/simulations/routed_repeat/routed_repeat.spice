@@ -350,7 +350,7 @@ C139 Z.n6 VGND 0.2386f
 
 
 * Routed interconnect RC + vendor transistor cells + extracted VCTRL.
-.subckt tt_um_daiyan_tdc_routed ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VPWR VGND
+.subckt tt_um_daiyan_elisa_tdc_routed ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VPWR VGND
 Xcell0 n1974 n286 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 Xcell1 n291 n290 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 Xcell2 n282 n1929 n1884 VPWR VPWR VGND VGND gf180mcu_fd_sc_mcu7t5v0__and2_1
@@ -7504,7 +7504,7 @@ Cwire4972 n2123 VGND 0.000232385p
 Cwire4973 n1580 VGND 0.000333055p
 Cwire4974 n1502 VGND 0.000502662p
 Cwire4975 n2148 VGND 0.000574032p
-.ends tt_um_daiyan_tdc_routed
+.ends tt_um_daiyan_elisa_tdc_routed
 
 VDD VDD 0 3.3
 VSS VSS 0 0
@@ -7537,7 +7537,7 @@ Vzero_ui_in_4 ui_in_4 0 0
 Vzero_ui_in_5 ui_in_5 0 0
 Vzero_ui_in_7 ui_in_7 0 0
 Vui_in_1 ui_in_1 0 PULSE(0 3.3 657.4n 20p 20p 80n 1200n)
-Xdut ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VDD VSS tt_um_daiyan_tdc_routed
+Xdut ui_in_0 ui_in_1 ui_in_2 ui_in_3 ui_in_4 ui_in_5 ui_in_6 ui_in_7 uo_out_0 uo_out_1 uo_out_2 uo_out_3 uo_out_4 uo_out_5 uo_out_6 uo_out_7 uio_in_0 uio_in_1 uio_in_2 uio_in_3 uio_in_4 uio_in_5 uio_in_6 uio_in_7 uio_out_0 uio_out_1 uio_out_2 uio_out_3 uio_out_4 uio_out_5 uio_out_6 uio_out_7 uio_oe_0 uio_oe_1 uio_oe_2 uio_oe_3 uio_oe_4 uio_oe_5 uio_oe_6 uio_oe_7 ua_0 ua_1 ua_2 ua_3 ua_4 ua_5 ua_6 ua_7 ena clk rst_n VDD VSS tt_um_daiyan_elisa_tdc_routed
 .tran 0.1n 2800n 0 0.1n
 .save v(clk) v(ui_in_0) v(ui_in_1) v(ui_in_6) v(rst_n) v(xdut.n1971) v(xdut.n2108) v(xdut.n1977) v(xdut.n1880) v(xdut.n1842) v(xdut.n615) v(xdut.n622) v(xdut.n628) v(xdut.n635) v(xdut.n2113) v(xdut.n2150) v(xdut.n2155) v(xdut.n2157) v(xdut.n2160) v(xdut.n2163) v(xdut.n2164) v(xdut.n2168) v(xdut.n2172) v(xdut.n2175) v(xdut.n2121) v(xdut.n2127) v(xdut.n2136) v(xdut.n2140) v(xdut.n2143) v(xdut.n2147) v(xdut.n1848) v(xdut.n1856) v(xdut.n1862) v(xdut.n1863) v(xdut.n1865) v(xdut.n1868) v(xdut.n1871) v(xdut.n1876) v(xdut.n1878) v(uo_out_0) v(uo_out_1) v(uo_out_2) v(uo_out_3) v(uo_out_4) v(uo_out_5) v(uo_out_6) v(uo_out_7) v(uio_out_0) v(uio_out_1) v(uio_out_2) i(VDD) i(Vctrl) v(ua_0) v(xdut.n2061) v(xdut.n2102) v(xdut.n2050) v(xdut.n2072) v(xdut.n2093) v(xdut.n1907) v(xdut.n1910) v(xdut.n1911) v(xdut.n1912) v(xdut.n1913) v(xdut.n1914) v(xdut.n1915) v(xdut.n1916) v(xdut.n1917) v(xdut.n1886) v(xdut.n1889) v(xdut.n1892) v(xdut.n1895) v(xdut.n1897) v(xdut.n1899) v(xdut.n1901) v(xdut.n1904) v(xdut.n1906) v(uio_oe_0) v(uio_oe_1) v(uio_oe_2) v(uio_oe_3) v(uio_oe_4) v(uio_oe_5) v(uio_oe_6) v(uio_oe_7)
 .meas tran reset_data_0 FIND v(uo_out_0) AT=30n

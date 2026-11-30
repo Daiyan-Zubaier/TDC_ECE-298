@@ -8,7 +8,7 @@ T {Full mapped TDC: external CCCCMMMM} -300 -150 0 0 0.4 0.4 {}
 T {AUTHORITATIVE: generated Verilog circuits; TT / 3.3 V / 25 C; prelayout, ideal input and supply sources.} -300 -105 0 0 0.2 0.2 {}
 T {Run simulation, then click LOAD WAVES. Graphs reference actual saved ngspice nodes.} -300 -75 0 0 0.2 0.2 {}
 T {Input arrows mark sources in SIM code; output arrows mark observed outputs.} -300 -45 0 0 0.2 0.2 {}
-C {generated/tt_um_daiyan_tdc.sym} 0 0 0 0 {name=Xdut}
+C {generated/tt_um_daiyan_elisa_tdc.sym} 0 0 0 0 {name=Xdut}
 C {ipin.sym} -180 0 0 0 {name=L_Xdut_0 lab=ui_in_0}
 C {ipin.sym} -180 24 0 0 {name=L_Xdut_1 lab=ui_in_1}
 C {ipin.sym} -180 48 0 0 {name=L_Xdut_2 lab=ui_in_2}

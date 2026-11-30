@@ -135,7 +135,7 @@ def main():
         physical = json.loads(path.read_text())
         assert physical["circuit_artifacts"] == m["artifacts"]
         assert (
-            digest(ROOT / "build/layout/latest/tt_um_daiyan_tdc.pnl.v")
+            digest(ROOT / "build/layout/latest/tt_um_daiyan_elisa_tdc.pnl.v")
             == physical["netlist_sha256"]
         )
         physical.update(status="PRESERVATION PASS", signoff="NOT VALIDATED")
@@ -147,7 +147,7 @@ def main():
         )
         if power_path.exists():
             assert (
-                digest(ROOT / "build/layout/latest/tt_um_daiyan_tdc.odb")
+                digest(ROOT / "build/layout/latest/tt_um_daiyan_elisa_tdc.odb")
                 == physical["power_connectivity"]["odb_sha256"]
             )
         snapshot_path = ROOT / "build/layout_audit/snapshot_paths.json"

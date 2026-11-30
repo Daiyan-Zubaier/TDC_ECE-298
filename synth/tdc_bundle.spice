@@ -6,4 +6,4 @@
 .include tdc_vcd.spice
 .include tdc_vernier.spice
 .include therm_encoder.spice
-.include tt_um_daiyan_tdc.spice
+.include tt_um_daiyan_elisa_tdc.spice

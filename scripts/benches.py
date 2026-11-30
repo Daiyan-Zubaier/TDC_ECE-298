@@ -343,7 +343,7 @@ def system(
         1600 if not repeat else 2800,
         0.025 if mode else 0.1,
     )
-    b.add("Xdut", "tt_um_daiyan_tdc")
+    b.add("Xdut", "tt_um_daiyan_elisa_tdc")
     b.lines = [
         pulse("clk", 10, 9.98, 20),
         "Vrst rst_n 0 PWL(0 0 45n 0 45.02n 3.3)",

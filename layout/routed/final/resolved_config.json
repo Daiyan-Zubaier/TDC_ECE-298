@@ -94,7 +94,7 @@
     "ENDCAP_CELL": "gf180mcu_fd_sc_mcu7t5v0__endcap",
     "DESIGN_DIR": "/home/daiyan-zubaier/code/TDC_ECE-298/src",
     "PDK_ROOT": "/home/daiyan-zubaier/.local/share/tdc-tools/pdk",
-    "DESIGN_NAME": "tt_um_daiyan_tdc",
+    "DESIGN_NAME": "tt_um_daiyan_elisa_tdc",
     "PDK": "gf180mcuD",
     "CLOCK_PERIOD": 20,
     "CLOCK_PORT": "clk",

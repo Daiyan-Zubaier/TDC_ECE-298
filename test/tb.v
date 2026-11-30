@@ -26,7 +26,7 @@ module tb ();
         #1;
     end
 
-    tt_um_daiyan_tdc user_project (
+    tt_um_daiyan_elisa_tdc user_project (
 `ifdef GL_TEST
         .VPWR(VPWR),
         .VGND(VGND),

@@ -1,5 +1,5 @@
 *SPEF "ieee 1481-1999"
-*DESIGN "tt_um_daiyan_tdc"
+*DESIGN "tt_um_daiyan_elisa_tdc"
 *DATE "02:16:39 Wednesday November 25, 2026"
 *VENDOR "The OpenROAD Project"
 *PROGRAM "OpenROAD"
@@ -4081,16 +4081,16 @@
 *4067 stop_endpoint/medium/banks\[9\]\.medium_a
 *4068 stop_endpoint/medium/banks\[9\]\.medium_b
 *4069 stop_endpoint/medium/banks\[9\]\.medium_sample
-*4070 tt_um_daiyan_tdc
-*4071 tt_um_daiyan_tdc_27
-*4072 tt_um_daiyan_tdc_28
-*4073 tt_um_daiyan_tdc_29
-*4074 tt_um_daiyan_tdc_30
-*4075 tt_um_daiyan_tdc_31
-*4076 tt_um_daiyan_tdc_32
-*4077 tt_um_daiyan_tdc_33
-*4078 tt_um_daiyan_tdc_34
-*4079 tt_um_daiyan_tdc_35
+*4070 tt_um_daiyan_elisa_tdc
+*4071 tt_um_daiyan_elisa_tdc_27
+*4072 tt_um_daiyan_elisa_tdc_28
+*4073 tt_um_daiyan_elisa_tdc_29
+*4074 tt_um_daiyan_elisa_tdc_30
+*4075 tt_um_daiyan_elisa_tdc_31
+*4076 tt_um_daiyan_elisa_tdc_32
+*4077 tt_um_daiyan_elisa_tdc_33
+*4078 tt_um_daiyan_elisa_tdc_34
+*4079 tt_um_daiyan_elisa_tdc_35
 *4080 wire21
 
 *PORTS

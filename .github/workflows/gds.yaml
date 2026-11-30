@@ -11,14 +11,14 @@ jobs:
           submodules: recursive
       - name: Require completed custom layout
         run: |
-          test -s gds/tt_um_daiyan_tdc.gds || { echo 'Complete analog layout and top-level GDS export first.'; exit 1; }
-          test -s lef/tt_um_daiyan_tdc.lef
+          test -s gds/tt_um_daiyan_elisa_tdc.gds || { echo 'Complete analog layout and top-level GDS export first.'; exit 1; }
+          test -s lef/tt_um_daiyan_elisa_tdc.lef
       - name: Package GF26c analog layout
         uses: TinyTapeout/tt-gds-action/custom_gds@ttgf26c
         with:
-          top_module: tt_um_daiyan_tdc
-          gds_path: gds/tt_um_daiyan_tdc.gds
-          lef_path: lef/tt_um_daiyan_tdc.lef
+          top_module: tt_um_daiyan_elisa_tdc
+          gds_path: gds/tt_um_daiyan_elisa_tdc.gds
+          lef_path: lef/tt_um_daiyan_elisa_tdc.lef
           verilog_path: src/tapeout_interface.v
           pdk: gf180mcuD
   precheck:

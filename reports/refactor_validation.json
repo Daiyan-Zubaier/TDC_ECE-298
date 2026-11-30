@@ -26,8 +26,8 @@
     "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
     "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
     "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-    "synth/tt_um_daiyan_tdc.spice": "a38c631c87254b26a567c75d21691694e5b514eb04bb96ef242a0bc09faa76d2",
-    "synth/tt_um_daiyan_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+    "synth/tt_um_daiyan_elisa_tdc.spice": "a38c631c87254b26a567c75d21691694e5b514eb04bb96ef242a0bc09faa76d2",
+    "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
   },
   "pdk": {
     "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
@@ -176,8 +176,8 @@
       "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
       "synth/tdc_vernier.spice": "9f17bcd3585336c620151eea444ae008a68c20bed5ae6b8c83bb065761e3eb70",
       "synth/therm_encoder.spice": "0358f14f654cf6ee6e802997f99ffc804c121a6fa748bf96122e85845bc53891",
-      "synth/tt_um_daiyan_tdc.spice": "a38c631c87254b26a567c75d21691694e5b514eb04bb96ef242a0bc09faa76d2",
-      "synth/tt_um_daiyan_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
+      "synth/tt_um_daiyan_elisa_tdc.spice": "a38c631c87254b26a567c75d21691694e5b514eb04bb96ef242a0bc09faa76d2",
+      "synth/tt_um_daiyan_elisa_tdc_syn.v": "9dc29629c805e1003ab59ea63fa9ff7bd062a48f62f57ddc7b15c83acf6f1f27"
     },
     "status": "PRESERVATION PASS",
     "signoff": "NOT VALIDATED",
@@ -663,7 +663,7 @@
     "timing_provenance": {
       "inputs": {
         "src/runs/layout_start_20261123_134636/37-openroad-resizertimingpostcts/state_out.json": "701958faa11a839536f42a91968e3a4fb9b495ee3fd1e760c12424e9733edea2",
-        "src/runs/layout_start_20261123_134636/37-openroad-resizertimingpostcts/tt_um_daiyan_tdc.odb": "3505d0ee9903998920ba881998fb227eb542c383264d6c8482f46d9b5104cd0f",
+        "src/runs/layout_start_20261123_134636/37-openroad-resizertimingpostcts/tt_um_daiyan_elisa_tdc.odb": "3505d0ee9903998920ba881998fb227eb542c383264d6c8482f46d9b5104cd0f",
         "src/config_merged.json": "ea68ec0cf57963564f3607f610223483b70ce84a8c9f9bd66008fff9cab11a32",
         "src/tdc.sdc": "31ba8ed65b79366973a7c99c80742d516ff0637fdf7a92f23ac2e59b4823bdf1",
         "src/tdc_pnr.sdc": "5ac989404ff1fdf96701e23113cd253532861ac192bf1beb116caca3e883487b",

@@ -1,7 +1,7 @@
 VERSION 5.8 ;
 DIVIDERCHAR "/" ;
 BUSBITCHARS "[]" ;
-DESIGN tt_um_daiyan_tdc ;
+DESIGN tt_um_daiyan_elisa_tdc ;
 UNITS DISTANCE MICRONS 2000 ;
 DIEAREA ( 0 0 ) ( 693280 650720 ) ;
 ROW ROW_0 GF018hv5v_mcu_sc7 6720 7840 N DO 607 BY 1 STEP 1120 0 ;
@@ -3676,16 +3676,16 @@ COMPONENTS 3558 ;
     - stop_endpoint/medium/banks\[9\].medium_a gf180mcu_fd_sc_mcu7t5v0__dlyc_1 + FIXED ( 402080 274400 ) N ;
     - stop_endpoint/medium/banks\[9\].medium_b gf180mcu_fd_sc_mcu7t5v0__dlyc_1 + FIXED ( 402080 282240 ) FS ;
     - stop_endpoint/medium/banks\[9\].medium_sample gf180mcu_fd_sc_mcu7t5v0__dffq_1 + FIXED ( 402080 290080 ) N ;
-    - tt_um_daiyan_tdc gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 124320 635040 ) N ;
-    - tt_um_daiyan_tdc_27 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 109760 635040 ) N ;
-    - tt_um_daiyan_tdc_28 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 95200 635040 ) N ;
-    - tt_um_daiyan_tdc_29 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 78400 635040 ) N ;
-    - tt_um_daiyan_tdc_30 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 66080 635040 ) N ;
-    - tt_um_daiyan_tdc_31 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 240800 635040 ) N ;
-    - tt_um_daiyan_tdc_32 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 226240 635040 ) N ;
-    - tt_um_daiyan_tdc_33 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 211680 635040 ) N ;
-    - tt_um_daiyan_tdc_34 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 199360 635040 ) N ;
-    - tt_um_daiyan_tdc_35 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 182560 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 124320 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_27 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 109760 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_28 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 95200 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_29 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 78400 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_30 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 66080 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_31 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 240800 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_32 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 226240 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_33 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 211680 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_34 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 199360 635040 ) N ;
+    - tt_um_daiyan_elisa_tdc_35 gf180mcu_fd_sc_mcu7t5v0__tiel + SOURCE TIMING + PLACED ( 182560 635040 ) N ;
     - wire21 gf180mcu_fd_sc_mcu7t5v0__buf_4 + SOURCE TIMING + PLACED ( 329280 525280 ) N ;
 END COMPONENTS
 PINS 53 ;
@@ -11409,7 +11409,7 @@ NETS 520 ;
       NEW Metal2 ( 243600 534800 ) Via2_VH
       NEW Metal2 ( 454160 511280 ) Via2_VH
       NEW Metal1 ( 454160 505680 ) Via1_HV ;
-    - net ( PIN uio_oe[3] ) ( tt_um_daiyan_tdc ZN ) + USE SIGNAL
+    - net ( PIN uio_oe[3] ) ( tt_um_daiyan_elisa_tdc ZN ) + USE SIGNAL
       + ROUTED Metal2 ( 127120 637840 ) ( * 644560 )
       NEW Metal3 ( 123760 644560 ) ( 127120 * )
       NEW Metal4 ( 123760 644560 ) ( * 648900 0 )
@@ -11649,21 +11649,21 @@ NETS 520 ;
       NEW Metal2 ( 561680 554960 ) Via2_VH
       NEW Metal2 ( 562800 552720 ) RECT ( -280 -660 280 0 ) 
       NEW Metal2 ( 588560 552720 ) RECT ( -280 -660 280 0 )  ;
-    - net27 ( PIN uio_oe[4] ) ( tt_um_daiyan_tdc_27 ZN ) + USE SIGNAL
+    - net27 ( PIN uio_oe[4] ) ( tt_um_daiyan_elisa_tdc_27 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 109200 637840 ) ( 112560 * )
       NEW Metal4 ( 109200 637840 ) ( * 648900 0 )
       NEW Metal1 ( 112560 637840 ) Via1_VV
       NEW Metal2 ( 112560 637840 ) Via2_VH
       NEW Metal3 ( 109200 637840 ) Via3_HV
       NEW Metal2 ( 112560 637840 ) RECT ( -280 -660 280 0 )  ;
-    - net28 ( PIN uio_oe[5] ) ( tt_um_daiyan_tdc_28 ZN ) + USE SIGNAL
+    - net28 ( PIN uio_oe[5] ) ( tt_um_daiyan_elisa_tdc_28 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 94640 637840 ) ( 98000 * )
       NEW Metal4 ( 94640 637840 ) ( * 648900 0 )
       NEW Metal1 ( 98000 637840 ) Via1_VV
       NEW Metal2 ( 98000 637840 ) Via2_VH
       NEW Metal3 ( 94640 637840 ) Via3_HV
       NEW Metal2 ( 98000 637840 ) RECT ( -280 -660 280 0 )  ;
-    - net29 ( PIN uio_oe[6] ) ( tt_um_daiyan_tdc_29 ZN ) + USE SIGNAL
+    - net29 ( PIN uio_oe[6] ) ( tt_um_daiyan_elisa_tdc_29 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 80080 637840 ) ( 81200 * )
       NEW Metal4 ( 80080 637840 ) ( * 648900 0 )
       NEW Metal1 ( 81200 637840 ) Via1_VV
@@ -11678,42 +11678,42 @@ NETS 520 ;
       NEW Metal2 ( 537040 561680 ) Via2_VH
       NEW Metal2 ( 551600 561680 ) Via2_VH
       NEW Metal1 ( 551600 636720 ) Via1_HV ;
-    - net30 ( PIN uio_oe[7] ) ( tt_um_daiyan_tdc_30 ZN ) + USE SIGNAL
+    - net30 ( PIN uio_oe[7] ) ( tt_um_daiyan_elisa_tdc_30 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 65520 637840 ) ( 68880 * )
       NEW Metal4 ( 65520 637840 ) ( * 648900 0 )
       NEW Metal1 ( 68880 637840 ) Via1_VV
       NEW Metal2 ( 68880 637840 ) Via2_VH
       NEW Metal3 ( 65520 637840 ) Via3_HV
       NEW Metal2 ( 68880 637840 ) RECT ( -280 -660 280 0 )  ;
-    - net31 ( PIN uio_out[3] ) ( tt_um_daiyan_tdc_31 ZN ) + USE SIGNAL
+    - net31 ( PIN uio_out[3] ) ( tt_um_daiyan_elisa_tdc_31 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 240240 637840 ) ( 243600 * )
       NEW Metal4 ( 240240 637840 ) ( * 648900 0 )
       NEW Metal1 ( 243600 637840 ) Via1_VV
       NEW Metal2 ( 243600 637840 ) Via2_VH
       NEW Metal3 ( 240240 637840 ) Via3_HV
       NEW Metal2 ( 243600 637840 ) RECT ( -280 -660 280 0 )  ;
-    - net32 ( PIN uio_out[4] ) ( tt_um_daiyan_tdc_32 ZN ) + USE SIGNAL
+    - net32 ( PIN uio_out[4] ) ( tt_um_daiyan_elisa_tdc_32 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 225680 637840 ) ( 229040 * )
       NEW Metal4 ( 225680 637840 ) ( * 648900 0 )
       NEW Metal1 ( 229040 637840 ) Via1_VV
       NEW Metal2 ( 229040 637840 ) Via2_VH
       NEW Metal3 ( 225680 637840 ) Via3_HV
       NEW Metal2 ( 229040 637840 ) RECT ( -280 -660 280 0 )  ;
-    - net33 ( PIN uio_out[5] ) ( tt_um_daiyan_tdc_33 ZN ) + USE SIGNAL
+    - net33 ( PIN uio_out[5] ) ( tt_um_daiyan_elisa_tdc_33 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 211120 637840 ) ( 214480 * )
       NEW Metal4 ( 211120 637840 ) ( * 648900 0 )
       NEW Metal1 ( 214480 637840 ) Via1_VV
       NEW Metal2 ( 214480 637840 ) Via2_VH
       NEW Metal3 ( 211120 637840 ) Via3_HV
       NEW Metal2 ( 214480 637840 ) RECT ( -280 -660 280 0 )  ;
-    - net34 ( PIN uio_out[6] ) ( tt_um_daiyan_tdc_34 ZN ) + USE SIGNAL
+    - net34 ( PIN uio_out[6] ) ( tt_um_daiyan_elisa_tdc_34 ZN ) + USE SIGNAL
       + ROUTED Metal2 ( 202160 637840 ) ( * 644560 )
       NEW Metal4 ( 196560 644560 ) ( * 648900 0 )
       NEW Metal3 ( 196560 644560 ) ( 202160 * )
       NEW Metal1 ( 202160 637840 ) Via1_VV
       NEW Metal2 ( 202160 644560 ) Via2_VH
       NEW Metal3 ( 196560 644560 ) Via3_HV ;
-    - net35 ( PIN uio_out[7] ) ( tt_um_daiyan_tdc_35 ZN ) + USE SIGNAL
+    - net35 ( PIN uio_out[7] ) ( tt_um_daiyan_elisa_tdc_35 ZN ) + USE SIGNAL
       + ROUTED Metal3 ( 182000 637840 ) ( 185360 * )
       NEW Metal4 ( 182000 637840 ) ( * 648900 0 )
       NEW Metal1 ( 185360 637840 ) Via1_VV

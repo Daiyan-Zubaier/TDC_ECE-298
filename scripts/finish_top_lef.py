@@ -22,7 +22,7 @@ text = a.lef.read_text()
 width, height = map(float, re.search(r'SIZE ([\d.]+) BY ([\d.]+)', text).groups())
 layout = kdb.Layout()
 layout.read(str(a.gds))
-top = layout.cell('tt_um_daiyan_tdc')
+top = layout.cell('tt_um_daiyan_elisa_tdc')
 metal = kdb.Region(top.begin_shapes_rec(layout.layer(46, 0)))
 removed = []
 for pin in ('VPWR', 'VGND'):

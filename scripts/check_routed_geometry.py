@@ -33,8 +33,8 @@ def differences(first, cell1, second, cell2):
 magic, klayout = read(a.magic), read(a.klayout)
 vendor = read(Path(os.environ['PDK_ROOT']) / 'gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/gds/gf180mcu_fd_sc_mcu7t5v0.gds')
 macro = read(Path(__file__).resolve().parents[1] / 'layout/tdc_vcd/final/tdc_vcd.gds')
-top = magic.cell('tt_um_daiyan_tdc')
-xor = differences(magic, top, klayout, klayout.cell('tt_um_daiyan_tdc'))
+top = magic.cell('tt_um_daiyan_elisa_tdc')
+xor = differences(magic, top, klayout, klayout.cell('tt_um_daiyan_elisa_tdc'))
 changed = {}
 checked = []
 for cell in magic.each_cell():

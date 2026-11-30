@@ -67,7 +67,7 @@ def main():
                   '--skip', 'OpenROAD.ResizerTimingPostCTS', '--save-views-to', out/'views')
     final_state = state_at(routed, 'misc-reportmanufacturability')
     delivery = json.loads(final_state.read_text())
-    final_lef = out/'views/lef/tt_um_daiyan_tdc.interface.lef'
+    final_lef = out/'views/lef/tt_um_daiyan_elisa_tdc.interface.lef'
     run('finish_lef', [ROOT/'tools/layout', 'python3', 'scripts/finish_top_lef.py',
                        '--gds', delivery['gds'], '--lef', delivery['lef'], '--out', final_lef])
     delivery['lef'] = str(final_lef)

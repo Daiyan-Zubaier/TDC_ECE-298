@@ -27,7 +27,7 @@ venv/
 # Build and tool environments
 /build/
 /runs/
-/tt/
+/tt
 /tt_submission/
 /src/config_merged.json
 

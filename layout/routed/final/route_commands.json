@@ -174,11 +174,11 @@
       "python3",
       "scripts/finish_top_lef.py",
       "--gds",
-      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_routed/22-magic-streamout/tt_um_daiyan_tdc.gds",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_routed/22-magic-streamout/tt_um_daiyan_elisa_tdc.gds",
       "--lef",
-      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_routed/25-magic-writelef/tt_um_daiyan_tdc.lef",
+      "/home/daiyan-zubaier/code/TDC_ECE-298/src/runs/tdc_reproduce_v6_routed/25-magic-writelef/tt_um_daiyan_elisa_tdc.lef",
       "--out",
-      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/views/lef/tt_um_daiyan_tdc.interface.lef"
+      "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/tdc_reproduce_v6/views/lef/tt_um_daiyan_elisa_tdc.interface.lef"
     ]
   },
   {

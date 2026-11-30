@@ -65,7 +65,7 @@ test: unit
 test-mapped: synth
 	$(RUN) $(PYTHON) scripts/mapped_protocol.py
 	$(RUN) make -C test MAPPED=yes COCOTB_RESULTS_FILE=results_mapped.xml
-PLACED_NETLIST ?= build/layout/latest/tt_um_daiyan_tdc.pnl.v
+PLACED_NETLIST ?= build/layout/latest/tt_um_daiyan_elisa_tdc.pnl.v
 test-placed:
 	@test -f '$(PLACED_NETLIST)' || { echo 'Missing placed netlist. Complete layout-start first.'; exit 1; }
 	cp '$(PLACED_NETLIST)' test/gate_level_netlist.v

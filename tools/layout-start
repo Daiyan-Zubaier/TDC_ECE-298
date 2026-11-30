@@ -21,6 +21,6 @@ PY
 mkdir -p "$repo/build/layout"
 ln -sfn "../../${tdc_state%/*}" "$repo/build/layout/latest"
 python scripts/layout_audit.py "$tdc_state"
-./tools/run python3 scripts/check_physical.py "${tdc_state%/*}/tt_um_daiyan_tdc.nl.v"
+./tools/run python3 scripts/check_physical.py "${tdc_state%/*}/tt_um_daiyan_elisa_tdc.nl.v"
 echo "Layout checkpoint: ${tdc_state%/*}"
 echo 'Read build/layout_audit/timing.json. Flow completion is not DRC/LVS/timing signoff.'

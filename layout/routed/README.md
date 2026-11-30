@@ -67,7 +67,7 @@ To repeat the electrical checks, use fresh output directories:
 ```sh
 ./tools/layout openroad -python -exit scripts/export_routed_spice.py \
   --state src/runs/tdc_routed_v6/37-misc-reportmanufacturability/state_out.json \
-  --spef src/runs/tdc_routed_v6/19-openroad-rcx/nom/tt_um_daiyan_tdc.nom.spef \
+  --spef src/runs/tdc_routed_v6/19-openroad-rcx/nom/tt_um_daiyan_elisa_tdc.nom.spef \
   --library "$HOME/.local/share/tdc-tools/pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice" \
   --out build/routed_tdc/recheck_spice
 ./tools/run python3 scripts/simulate_routed.py \
@@ -104,7 +104,7 @@ Functional transistor simulations assume ideal top-level rails and vendor standa
 ```sh
 make layout-final-open
 # Or inspect the streamed geometry:
-./tools/layout klayout layout/routed/final/tt_um_daiyan_tdc.gds
+./tools/layout klayout layout/routed/final/tt_um_daiyan_elisa_tdc.gds
 ```
 
 [`final/preview.png`](final/preview.png), [`final/medium.png`](final/medium.png) and [`final/fine_vctrl.png`](final/fine_vctrl.png) render the real GDS. Cyan is Metal2, gold Metal3, and purple Metal4. The old `build/layout/latest` placement checkpoint is retained; use the explicit final views above for this completed route.

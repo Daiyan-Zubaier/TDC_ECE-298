@@ -1,4 +1,4 @@
-set odb_file [expr {[info exists env(TDC_CHECK_ODB)] ? $env(TDC_CHECK_ODB) : "build/layout/latest/tt_um_daiyan_tdc.odb"}]
+set odb_file [expr {[info exists env(TDC_CHECK_ODB)] ? $env(TDC_CHECK_ODB) : "build/layout/latest/tt_um_daiyan_elisa_tdc.odb"}]
 read_db $odb_file
 set block [ord::get_db_block]
 foreach name {VPWR VGND} {

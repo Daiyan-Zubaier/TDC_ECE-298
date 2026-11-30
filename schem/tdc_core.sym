@@ -2,7 +2,7 @@ v {xschem version=3.4.4 file_version=1.2
 }
 G {}
 K {type=primitive
-format="@name @@UI[0:7] @@UO[0:7] @@UIO_IN[0:7] @@UIO_OUT[0:7] @@UIO_OE[0:7] @@UA[0:7] @@ENA @@CLK @@RST_N VDD VSS tt_um_daiyan_tdc"
+format="@name @@UI[0:7] @@UO[0:7] @@UIO_IN[0:7] @@UIO_OUT[0:7] @@UIO_OE[0:7] @@UA[0:7] @@ENA @@CLK @@RST_N VDD VSS tt_um_daiyan_elisa_tdc"
 template="name=XDUT"}
 V {}
 S {}
