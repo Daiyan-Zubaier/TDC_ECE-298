@@ -18,7 +18,7 @@ RUN git clone https://github.com/RTimothyEdwards/netgen.git /tmp/netgen \
     && rm -rf /tmp/netgen
 ENV PDK_ROOT=/pdk PDK=gf180mcuD
 # Xschem's interactive ngspice command runs inside xterm.
-RUN apt-get update && apt-get install -y --no-install-recommends python3-venv xterm xfonts-base \
+RUN apt-get update && apt-get install -y --no-install-recommends python3-venv python3-dev xterm xfonts-base \
     && python3 -m venv --system-site-packages /opt/tdc-venv \
     && /opt/tdc-venv/bin/pip install --no-cache-dir cocotb==2.1.0 pytest==8.4.2 \
     && rm -rf /var/lib/apt/lists/*
