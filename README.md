@@ -2,7 +2,7 @@
 
 # GF180 raw TDC and internal Vernier demonstration
 
-This project preserves the four-bit coarse counter, synchronous START / asynchronous STOP, nine-stage fine Vernier, adjustable-supply delay generator, and eight-bit raw interface. MODE=0 returns `CCCCMMMM`; MODE=1 returns `0000FFFF`. DONE, BUSY and ERROR are UIO0–2. Calibration stays on the host. The intended Tiny Tapeout allocation is **1×2 tiles and one analog pin**, VCTRL on UA0, with a 50 MHz reference and the GF180MCU D 7-track standard-cell library.
+This project preserves the four-bit coarse counter, synchronous START / asynchronous STOP, thirteen-stage fine Vernier, adjustable-supply delay generator, and eight-bit raw interface. MODE=0 returns `CCCCMMMM`; MODE=1 returns `0000FFFF`. DONE, BUSY and ERROR are UIO0–2. Calibration stays on the host. The intended Tiny Tapeout allocation is **1×2 tiles and one analog pin**, VCTRL on UA0, with a 50 MHz reference and the GF180MCU D 7-track standard-cell library.
 
 **Verilog in `src/` is the electrical source of truth.** Component and system transistor benches use the same generated definitions in `synth/`. Hand-drawn schematics are preserved as reference material. The fine demonstration is independent of the external coarse-medium measurement.
 

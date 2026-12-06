@@ -6,6 +6,7 @@ GPL. Reuse that plan instead of maintaining a second set of coordinates here.
 Only Vernier cells may move. Existing well taps and the medium line stay put;
 detailed placement must run afterward to legalize movable digital cells.
 """
+
 import argparse
 import copy
 import hashlib
@@ -13,7 +14,12 @@ import json
 from pathlib import Path
 
 import odb
-from plan_measurement_cells import check_fixed_overlaps, legal_row, save_state, FINE_STAGES
+from plan_measurement_cells import (
+    check_fixed_overlaps,
+    legal_row,
+    save_state,
+    FINE_STAGES,
+)
 
 
 def main():
@@ -35,12 +41,22 @@ def main():
 
     # Record every other cell, including well taps, to catch accidental changes.
     unchanged = {
-        name: (instance.getMaster().getName(), tuple(instance.getLocation()), instance.getOrient())
+        name: (
+            instance.getMaster().getName(),
+            tuple(instance.getLocation()),
+            instance.getOrient(),
+        )
         for name, instance in instances.items()
         if not name.startswith("demo_vernier/")
     }
-    fine_cells = [entry for entry in plan["cells"] if entry["instance"].startswith("demo_vernier/")]
-    assert len(fine_cells) == FINE_STAGES * 3, "Expected thirteen stages with three cells each"
+    fine_cells = [
+        entry
+        for entry in plan["cells"]
+        if entry["instance"].startswith("demo_vernier/")
+    ]
+    assert (
+        len(fine_cells) == FINE_STAGES * 3
+    ), "Expected thirteen stages with three cells each"
     for entry in fine_cells:
         instance = instances[entry["instance"]]
         assert instance.getMaster().getName() == entry["master"], entry["instance"]
@@ -56,7 +72,11 @@ def main():
     assert plan == original_plan, "Refinement must reuse the approved placement plan"
     for name, before in unchanged.items():
         instance = instances[name]
-        after = (instance.getMaster().getName(), tuple(instance.getLocation()), instance.getOrient())
+        after = (
+            instance.getMaster().getName(),
+            tuple(instance.getLocation()),
+            instance.getOrient(),
+        )
         assert before == after, ("Unexpected change outside Vernier", name)
 
     plan.update(
@@ -67,7 +87,9 @@ def main():
     )
     (out / "placement.json").write_text(json.dumps(plan, indent=2) + "\n")
     save_state(db, block, state, out)
-    print(f"PASS: {len(fine_cells)} fine cells restored to legal planned sites; other cells and well taps unchanged")
+    print(
+        f"PASS: {len(fine_cells)} fine cells restored to legal planned sites; other cells and well taps unchanged"
+    )
 
 
 if __name__ == "__main__":

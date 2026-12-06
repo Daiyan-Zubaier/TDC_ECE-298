@@ -1,4 +1,5 @@
 """Run with tools/layout python3: check streamed geometry and its LEF abstract."""
+
 import json
 import os
 from pathlib import Path
@@ -11,7 +12,12 @@ directory = Path(sys.argv[1])
 layout = kdb.Layout()
 layout.read(str(directory / "tdc_vcd.gds"))
 vendor = kdb.Layout()
-vendor.read(str(Path(os.environ["PDK_ROOT"]) / "gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/gds/gf180mcu_fd_sc_mcu7t5v0.gds"))
+vendor.read(
+    str(
+        Path(os.environ["PDK_ROOT"])
+        / "gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/gds/gf180mcu_fd_sc_mcu7t5v0.gds"
+    )
+)
 assert layout.dbu == vendor.dbu
 assert [c.name for c in layout.top_cells()] == ["tdc_vcd"]
 top = layout.top_cell()
@@ -28,7 +34,11 @@ for cell in layout.each_cell():
         info = layout.get_info(layer)
         reference_layer = vendor.find_layer(info)
         actual = kdb.Region(cell.begin_shapes_rec(layer))
-        reference = kdb.Region(original.begin_shapes_rec(reference_layer)) if reference_layer is not None else kdb.Region()
+        reference = (
+            kdb.Region(original.begin_shapes_rec(reference_layer))
+            if reference_layer is not None
+            else kdb.Region()
+        )
         assert (actual ^ reference).is_empty(), (cell.name, str(info))
     for layer in vendor.layer_indexes():
         if layout.find_layer(vendor.get_info(layer)) is None:
@@ -80,16 +90,24 @@ if "--finish-lef" in sys.argv:
                         region.insert(kdb.Box(*[round(v / layout.dbu) for v in coords]))
                 if not (kdb.Region(polygon) & region.sized(1)).is_empty():
                     owners.append(pin_name)
-            assert len(owners) == 1, "Uncovered metal must touch exactly one exported pin"
+            assert (
+                len(owners) == 1
+            ), "Uncovered metal must touch exactly one exported pin"
             pin_name = owners[0]
             box = polygon.bbox()
-            coords = [v * layout.dbu for v in (box.left, box.bottom, box.right, box.top)]
+            coords = [
+                v * layout.dbu for v in (box.left, box.bottom, box.right, box.top)
+            ]
             pins[pin_name].append([name, *coords])
             extensions.setdefault(pin_name, []).append([name, *coords])
             coverage[name].insert(box)
     for pin_name, shapes in extensions.items():
-        extra = "".join(f"      LAYER {layer} ;\n        RECT " + " ".join(f"{v:.3f}" for v in coords) + " ;\n"
-                        for layer, *coords in shapes)
+        extra = "".join(
+            f"      LAYER {layer} ;\n        RECT "
+            + " ".join(f"{v:.3f}" for v in coords)
+            + " ;\n"
+            for layer, *coords in shapes
+        )
         end = lef.index(f"  END {pin_name}\n")
         port_end = lef.rfind("    END\n", 0, end)
         assert port_end >= 0
@@ -104,8 +122,15 @@ boxes = sorted([p.bbox() for p in wells.each()], key=lambda b: b.left)
 assert len(boxes) == 2, "VCTRL and VPWR wells must remain separate"
 gap = (boxes[1].left - boxes[0].right) * layout.dbu
 assert gap >= 1.7
-report = dict(status="PASS", outline_um=[40, 40], instances=5,
-              vendor_polygon_equivalence=checked, well_gap_um=round(gap, 3),
-              lef_geometry_coverage="PASS", pins=pins, access_extensions=extensions)
+report = dict(
+    status="PASS",
+    outline_um=[40, 40],
+    instances=5,
+    vendor_polygon_equivalence=checked,
+    well_gap_um=round(gap, 3),
+    lef_geometry_coverage="PASS",
+    pins=pins,
+    access_extensions=extensions,
+)
 (directory / "geometry.json").write_text(json.dumps(report, indent=2) + "\n")
 print(json.dumps(report, indent=2))

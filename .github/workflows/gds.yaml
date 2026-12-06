@@ -44,6 +44,8 @@ jobs:
         uses: TinyTapeout/tt-gds-action/gl_test@ttgf26c
 
   viewer:
+    # The viewer publishes a Pages site. Submission artifacts are available on every run.
+    if: ${{ github.event.repository.has_pages }}
     needs: gds
     runs-on: ubuntu-24.04
     permissions:

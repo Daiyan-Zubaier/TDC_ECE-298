@@ -5,6 +5,7 @@ Coordinates below are in micrometres. The fine line starts above the VCTRL
 macro and runs right-to-left. Rows are exact; X targets snap to free sites.
 The resulting placement.json is also the input to refine_fine_placement.py.
 """
+
 import argparse
 import csv
 import hashlib
@@ -54,16 +55,22 @@ def box(instance):
 
 
 def overlaps(first, second):
-    return (first[0] < second[2] and first[2] > second[0]
-            and first[1] < second[3] and first[3] > second[1])
+    return (
+        first[0] < second[2]
+        and first[2] > second[0]
+        and first[1] < second[3]
+        and first[3] > second[1]
+    )
 
 
 def check_fixed_overlaps(block):
     fixed = [instance for instance in block.getInsts() if instance.isFixed()]
     for index, first in enumerate(fixed):
-        for second in fixed[index + 1:]:
+        for second in fixed[index + 1 :]:
             assert not overlaps(box(first), box(second)), (
-                "Fixed-cell overlap", first.getName(), second.getName()
+                "Fixed-cell overlap",
+                first.getName(),
+                second.getName(),
             )
 
 
@@ -75,9 +82,13 @@ def legal_row(block, instance, x, y):
         origin_x, origin_y = row.getOrigin()
         site = row.getSite()
         pitch = site.getWidth()
-        if (origin_y == y and height == site.getHeight()
-                and origin_x <= x and x + width <= origin_x + pitch * row.getSiteCount()
-                and (x - origin_x) % pitch == 0):
+        if (
+            origin_y == y
+            and height == site.getHeight()
+            and origin_x <= x
+            and x + width <= origin_x + pitch * row.getSiteCount()
+            and (x - origin_x) % pitch == 0
+        ):
             return row
     raise AssertionError(("Not a legal site", instance.getName(), x, y))
 
@@ -85,7 +96,11 @@ def legal_row(block, instance, x, y):
 def fine_targets():
     """Yield stage/role targets in physical chain order, starting at stage 0."""
     for stage in range(FINE_STAGES):
-        x = FINE_FIRST_X - FINE_PAIR_PITCH * (stage // 2) - FINE_ODD_OFFSET * (stage % 2)
+        x = (
+            FINE_FIRST_X
+            - FINE_PAIR_PITCH * (stage // 2)
+            - FINE_ODD_OFFSET * (stage % 2)
+        )
         rows = (
             ("fast_cell", FINE_FAST_Y),
             ("compare", FINE_COMPARE_ROWS[stage % 2]),
@@ -118,9 +133,9 @@ def main():
     units = block.getDbUnitsPerMicron()
     instances = {instance.getName(): instance for instance in block.getInsts()}
     macro = instances["stimulus"]
-    assert tuple(macro.getLocation()) == tuple(round(v * units) for v in MACRO_ORIGIN), (
-        "Macro position differs from the fine-line plan", macro.getLocation()
-    )
+    assert tuple(macro.getLocation()) == tuple(
+        round(v * units) for v in MACRO_ORIGIN
+    ), ("Macro position differs from the fine-line plan", macro.getLocation())
     assert macro.getOrient() == MACRO_ORIENTATION, macro.getOrient()
     obstacles = [box(instance) for instance in instances.values() if instance.isFixed()]
     plan = []
@@ -131,7 +146,9 @@ def main():
         width = instance.getMaster().getWidth()
         height = instance.getMaster().getHeight()
         y = round(target_y * units)
-        row_obstacles = [bounds for bounds in obstacles if y < bounds[3] and y + height > bounds[1]]
+        row_obstacles = [
+            bounds for bounds in obstacles if y < bounds[3] and y + height > bounds[1]
+        ]
         candidates = []
         for row in block.getRows():
             origin_x, origin_y = row.getOrigin()
@@ -146,36 +163,65 @@ def main():
                 distance = abs(x / units - target_x)
                 if max_x_shift is not None and distance > max_x_shift + 1e-6:
                     continue
-                if not any(overlaps((x, y, x + width, y + height), bound) for bound in row_obstacles):
+                if not any(
+                    overlaps((x, y, x + width, y + height), bound)
+                    for bound in row_obstacles
+                ):
                     candidates.append((distance, x, row.getOrient()))
-        assert candidates, ("No free site near target", name, target_x, target_y, max_x_shift)
+        assert candidates, (
+            "No free site near target",
+            name,
+            target_x,
+            target_y,
+            max_x_shift,
+        )
         _, x, orientation = min(candidates)
         instance.setOrient(orientation)
         instance.setLocation(x, y)
         instance.setPlacementStatus("FIRM")
         obstacles.append(box(instance))
-        plan.append(dict(instance=name, master=instance.getMaster().getName(),
-                         x_um=x / units, y_um=y / units, orientation=orientation,
-                         target_x_um=target_x, target_y_um=target_y))
+        plan.append(
+            dict(
+                instance=name,
+                master=instance.getMaster().getName(),
+                x_um=x / units,
+                y_um=y / units,
+                orientation=orientation,
+                target_x_um=target_x,
+                target_y_um=target_y,
+            )
+        )
 
     for stage in range(16):
         for role, y in MEDIUM_ROWS.items():
-            place(f"stop_endpoint/medium/banks\\[{stage}\\].{role}",
-                  MEDIUM_FIRST_X + MEDIUM_PITCH * stage, y)
+            place(
+                f"stop_endpoint/medium/banks\\[{stage}\\].{role}",
+                MEDIUM_FIRST_X + MEDIUM_PITCH * stage,
+                y,
+            )
     for name, x, y in fine_targets():
         # Keep the fast-chain spacing exact. Only the other rows may shift
         # around existing taps; their final locations are recorded in the plan.
         max_shift = 0.001 if name.endswith(".fast_cell") else FINE_MAX_X_SHIFT
         place(name, x, y, max_shift)
     for name, x, y in BOUNDARY_TARGETS:
-        place(name, x, y, FINE_MAX_X_SHIFT if name.startswith("boundary_demo") else None)
+        place(
+            name, x, y, FINE_MAX_X_SHIFT if name.startswith("boundary_demo") else None
+        )
     for bit in range(4):
-        place(f"stop_endpoint/coarse_latches\\[{bit}\\].sample",
-              COARSE_FIRST_X + MEDIUM_PITCH * bit, COARSE_Y)
+        place(
+            f"stop_endpoint/coarse_latches\\[{bit}\\].sample",
+            COARSE_FIRST_X + MEDIUM_PITCH * bit,
+            COARSE_Y,
+        )
 
     expected_count = 16 * len(MEDIUM_ROWS) + FINE_STAGES * 3 + len(BOUNDARY_TARGETS) + 4
     assert len(plan) == expected_count, (len(plan), expected_count)
-    expected = {name for name in instances if name.startswith(("stop_endpoint/", "demo_vernier/", "boundary_"))}
+    expected = {
+        name
+        for name in instances
+        if name.startswith(("stop_endpoint/", "demo_vernier/", "boundary_"))
+    }
     assert expected == {entry["instance"] for entry in plan}
     check_fixed_overlaps(block)
     with (out / "fixed_cells.csv").open("w") as stream:
@@ -186,10 +232,16 @@ def main():
         )
         writer.writeheader()
         writer.writerows(plan)
-    report = dict(cells=plan, protected_cells=len(plan), overlap_check="PASS",
-                  macro_origin_um=MACRO_ORIGIN, fine_direction="right-to-left",
-                  well_taps="unchanged", source_state=str(args.state.resolve()),
-                  source_odb_sha256=hashlib.sha256(Path(state["odb"]).read_bytes()).hexdigest())
+    report = dict(
+        cells=plan,
+        protected_cells=len(plan),
+        overlap_check="PASS",
+        macro_origin_um=MACRO_ORIGIN,
+        fine_direction="right-to-left",
+        well_taps="unchanged",
+        source_state=str(args.state.resolve()),
+        source_odb_sha256=hashlib.sha256(Path(state["odb"]).read_bytes()).hexdigest(),
+    )
     (out / "placement.json").write_text(json.dumps(report, indent=2) + "\n")
     save_state(db, block, state, out)
     print(f"PASS: {len(plan)} protected cells placed without fixed-cell overlap: {out}")

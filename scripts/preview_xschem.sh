@@ -5,7 +5,10 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 root=$PWD
 mkdir -p build/xschem-preview reports/current/xschem
 for bench in fine medium system; do
-    test -s "build/simulations/$bench/$bench.raw" || { echo "Run make sim-components sim-system first."; exit 1; }
+    test -s "build/simulations/$bench/$bench.raw" || {
+        echo "Run make sim-components sim-system first."
+        exit 1
+    }
 done
 export TDC_PREVIEW_ROOT=$root
 xvfb-run -a -s '-screen 0 1900x1100x24 -nolisten tcp' bash <<'INNER'

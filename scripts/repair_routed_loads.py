@@ -6,6 +6,7 @@ pins: generated fanout buffer names change between placement runs. Anchors that 
 longer resolve are skipped and recorded; unexpected cell types are rejected.
 Never resize measurement cells or change their connections.
 """
+
 import argparse
 import json
 from pathlib import Path
@@ -81,7 +82,9 @@ def main():
         pin = instance.findITerm(pin_name)
         if pin is None or pin.getNet() is None:
             return None
-        outputs = [p for p in pin.getNet().getITerms() if str(p.getIoType()) == "OUTPUT"]
+        outputs = [
+            p for p in pin.getNet().getITerms() if str(p.getIoType()) == "OUTPUT"
+        ]
         if len(outputs) != 1:
             return None
         drv = outputs[0].getInst()
@@ -104,7 +107,11 @@ def main():
         (mode_buffer, "buf_1", "buf_4"),
         (control_buffer, "buf_1", "buf_4"),
         (optional_net_driver("_00_"), "nor2_1", "nor2_2"),
-        (optional_net_driver("controller/stop_decoder/encoder/_093_"), "oai211_1", "oai211_2"),
+        (
+            optional_net_driver("controller/stop_decoder/encoder/_093_"),
+            "oai211_1",
+            "oai211_2",
+        ),
         # Bottom-right route: SS extracted slew exceeded 3 ns on these three
         # ordinary logic outputs (3.358 / 3.091 / 3.116 ns respectively).
         # Select by preserved output net, not generated repair-cell names.
@@ -126,7 +133,9 @@ def main():
     changes = []
     for instance, old, new in repairs:
         name = instance.getName()
-        assert not name.startswith(("stop_endpoint/", "demo_vernier/", "stimulus/", "boundary_")), name
+        assert not name.startswith(
+            ("stop_endpoint/", "demo_vernier/", "stimulus/", "boundary_")
+        ), name
         master = instance.getMaster().getName()
         assert master in (PREFIX + old, PREFIX + new), (name, master, old, new)
         before = connections(instance)
@@ -135,8 +144,14 @@ def main():
             assert replacement is not None, ("Missing replacement cell", new)
             assert instance.swapMaster(replacement), name
         assert before == connections(instance), (name, "Repair changed connectivity")
-        changes.append(dict(instance=name, before=master.removeprefix(PREFIX),
-                            after=new, connections=before))
+        changes.append(
+            dict(
+                instance=name,
+                before=master.removeprefix(PREFIX),
+                after=new,
+                connections=before,
+            )
+        )
 
     # Failed validation leaves no partial output directory or checkpoint.
     out = args.out.resolve()
@@ -145,10 +160,14 @@ def main():
     odb.write_def(block, str(out / "tt_um_tdc.def"))
     state.update(odb=str(out / "tt_um_tdc.odb"), **{"def": str(out / "tt_um_tdc.def")})
     (out / "state.json").write_text(json.dumps(state, indent=2) + "\n")
-    (out / "drive_eco.json").write_text(json.dumps(
-        dict(applied=changes, skipped_unresolved_anchors=skipped), indent=2) + "\n")
-    print(f"PASS: {len(changes)} drive-strength targets applied, {skipped} nine-stage-specific "
-          f"anchors absent after 13-stage re-synthesis; final routed metrics are the gate")
+    (out / "drive_eco.json").write_text(
+        json.dumps(dict(applied=changes, skipped_unresolved_anchors=skipped), indent=2)
+        + "\n"
+    )
+    print(
+        f"PASS: {len(changes)} drive-strength targets applied, {skipped} nine-stage-specific "
+        f"anchors absent after 13-stage re-synthesis; final routed metrics are the gate"
+    )
 
 
 if __name__ == "__main__":

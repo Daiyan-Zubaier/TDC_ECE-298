@@ -12,12 +12,20 @@ foreach pin $audit_snapshots {
         puts "SNAPSHOT_PATH_MISSING [get_property $pin full_name]"
     } else {
         set slack 1e30
-        foreach path $paths {set slack [expr {min($slack,[get_property $path slack])}]}
+        foreach path $paths {
+            set slack [expr {min($slack,[get_property $path slack])}]
+        }
         set minimum_paths [find_timing_paths -from [get_cells -of_objects $pin] -to $audit_destinations -path_delay min -group_path_count 9]
-        if {[llength $minimum_paths] == 0} {incr audit_missing}
+        if {[llength $minimum_paths] == 0} {
+            incr audit_missing
+        }
         set minimum_slack 1e30
-        foreach path $minimum_paths {set minimum_slack [expr {min($minimum_slack,[get_property $path slack])}]}
-        if {$slack < 0 || $minimum_slack < 0} {incr audit_violations}
+        foreach path $minimum_paths {
+            set minimum_slack [expr {min($minimum_slack,[get_property $path slack])}]
+        }
+        if {$slack < 0 || $minimum_slack < 0} {
+            incr audit_violations
+        }
         puts "SNAPSHOT_PATH [get_property $pin full_name] paths=[llength $paths] max_slack_ns=$slack min_slack_ns=$minimum_slack"
     }
 }

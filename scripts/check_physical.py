@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Check cell identity and measurement connectivity after physical synthesis."""
+
 import argparse
 from collections import defaultdict
 from project import manifest, digest, executable, pdk_root
@@ -37,8 +38,12 @@ def main():
     out = global_out
     lib = pdk_root() / f"gf180mcuD/libs.ref/{SC}/lib/{SC}__tt_025C_3v30.lib"
     # Paths are passed inside a Yosys script (not interpolated into shell code).
-    macro_path = ROOT / 'layout/tdc_vcd/macro.json'
-    macro_lib = ROOT / json.loads(macro_path.read_text())['lib'] if macro_path.exists() else ROOT / 'layout/tdc_vcd/tdc_vcd.lib'
+    macro_path = ROOT / "layout/tdc_vcd/macro.json"
+    macro_lib = (
+        ROOT / json.loads(macro_path.read_text())["lib"]
+        if macro_path.exists()
+        else ROOT / "layout/tdc_vcd/tdc_vcd.lib"
+    )
     commands = f'read_liberty -lib "{lib}"\nread_liberty -lib "{macro_lib}"\nread_verilog "{args.netlist.resolve()}"\nhierarchy -top tt_um_tdc\nwrite_json "{out}/physical.json"\n'
     ys = out / "physical.ys"
     ys.write_text(commands)
@@ -54,9 +59,9 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    allcells = json.loads((out / "physical.json").read_text())["modules"][
-        "tt_um_tdc"
-    ]["cells"]
+    allcells = json.loads((out / "physical.json").read_text())["modules"]["tt_um_tdc"][
+        "cells"
+    ]
     # Flatten only for comparison; the canonical generated design keeps hierarchy.
     # Yosys resolves port aliases before emitting the comparison JSON.
     if not (ROOT / "build/synth/electrical.json").exists():

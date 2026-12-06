@@ -53,7 +53,9 @@ def inspect_candidate(text, top):
             raise ValueError(f"Statement outside the extracted subcircuit: {line}")
         elif command.startswith("x"):
             if len(words) < 6 or words[5].lower() not in ("nfet_05v0", "pfet_05v0"):
-                raise ValueError("Use a flat Magic netlist with nfet_05v0/pfet_05v0 devices")
+                raise ValueError(
+                    "Use a flat Magic netlist with nfet_05v0/pfet_05v0 devices"
+                )
             counts["transistors"] += 1
         elif command.startswith("r"):
             counts["resistors"] += 1
@@ -102,8 +104,11 @@ def component(args):
         module = SC + "__dlya_1"
         nets = dict(I="launch", Z="delayed", VDD="VDD", VNW="VDD", VPW="VSS", VSS="VSS")
         library = pdk_root() / f"gf180mcuD/libs.ref/{SC}/spice/{SC}.spice"
-        header = next(line.split()[2:] for line in statements(library.read_text())
-                      if line.lower().startswith(f".subckt {module} "))
+        header = next(
+            line.split()[2:]
+            for line in statements(library.read_text())
+            if line.lower().startswith(f".subckt {module} ")
+        )
         b.instances = [("Xdut", module, nets)]
         return b, module, header
     make, module = {
@@ -112,15 +117,19 @@ def component(args):
         "fine": (fine, "tdc_vernier"),
     }[args.kind]
     kwargs = dict(corner=args.corner, vdd=args.vdd, temp=args.temp, name="comparison")
-    kwargs.update(dict(bias=args.vctrl) if args.kind == "vcd" else dict(interval=args.interval_ns))
+    kwargs.update(
+        dict(bias=args.vctrl) if args.kind == "vcd" else dict(interval=args.interval_ns)
+    )
     if args.kind == "vcd":
         kwargs["loaded"] = args.loaded
     b = make(**kwargs)
     b.step = args.step_ns
     # Extraction renames internal nodes. This comparison observes ports only.
     internal = re.compile(r"v\([^)]*\.", re.I)
-    b.graphs = [(title, [v for v in vectors if not internal.search(v)])
-                for title, vectors in b.graphs]
+    b.graphs = [
+        (title, [v for v in vectors if not internal.search(v)])
+        for title, vectors in b.graphs
+    ]
     b.measures = [line for line in b.measures if not internal.search(line)]
     if args.kind == "vcd":
         for rail in ("VDD", "VCTRL"):
@@ -128,7 +137,9 @@ def component(args):
                 b.measures.append(
                     f".meas tran {rail.lower()}_{state}_current AVG i({rail}) FROM={start}n TO={stop}n"
                 )
-            b.measures.append(f".meas tran {rail.lower()}_charge INTEG i({rail}) FROM=0n TO=100n")
+            b.measures.append(
+                f".meas tran {rail.lower()}_charge INTEG i({rail}) FROM=0n TO=100n"
+            )
     return b, module, manifest()["modules"][module]["ports"]
 
 
@@ -136,16 +147,22 @@ def measurements(log, requested):
     errors = r"(?im)(^\s*error|fatal|timestep too small|simulation\(s\) aborted|measure.*failed|unknown subckt|unknown model|no such vector)"
     if re.search(errors, log):
         raise ValueError("ngspice reported an error; inspect simulation.log")
-    values = {k.lower(): float(v) for k, v in re.findall(
-        r"(?im)^([a-z][a-z0-9_]*)\s*=\s*([-+\d.eE]+)", log)}
+    values = {
+        k.lower(): float(v)
+        for k, v in re.findall(r"(?im)^([a-z][a-z0-9_]*)\s*=\s*([-+\d.eE]+)", log)
+    }
     if set(requested) - values.keys():
-        raise ValueError(f"Missing measurements: {sorted(set(requested) - values.keys())}")
+        raise ValueError(
+            f"Missing measurements: {sorted(set(requested) - values.keys())}"
+        )
     if not all(math.isfinite(values[k]) for k in requested):
         raise ValueError("Non-finite measurement")
     return {key: values[key] for key in requested}
 
 
-def run_variant(directory, b, module, baseline_ports, candidate_ports, top, aliases, candidate):
+def run_variant(
+    directory, b, module, baseline_ports, candidate_ports, top, aliases, candidate
+):
     prepare_models(directory, b.corner)
     lines = [f"{b.title} | {directory.name} component comparison", b.body()]
     if candidate is not None:
@@ -162,8 +179,12 @@ def run_variant(directory, b, module, baseline_ports, candidate_ports, top, alia
         lines.append(" ".join([name, *nodes, selected]))
     path = directory / "bench.spice"
     path.write_text("\n".join(lines) + "\n" + b.simulation() + ".end\n")
-    proc = subprocess.run([executable("ngspice"), "-b", "-o", "simulation.log", "bench.spice"],
-                          cwd=directory, capture_output=True, text=True)
+    proc = subprocess.run(
+        [executable("ngspice"), "-b", "-o", "simulation.log", "bench.spice"],
+        cwd=directory,
+        capture_output=True,
+        text=True,
+    )
     (directory / "console.log").write_text(proc.stdout + proc.stderr)
     if proc.returncode:
         raise ValueError(f"ngspice exited {proc.returncode}; inspect {directory}")
@@ -181,14 +202,21 @@ def main():
     ap.add_argument("kind", choices=("delay-cell", "vcd", "medium", "fine"))
     ap.add_argument("--netlist", type=Path, required=True)
     ap.add_argument("--subckt", required=True)
-    ap.add_argument("--out", type=Path, required=True, help="New directory inside build/extracted")
-    ap.add_argument("--port-map", type=Path, help="JSON: canonical port -> extracted port")
+    ap.add_argument(
+        "--out", type=Path, required=True, help="New directory inside build/extracted"
+    )
+    ap.add_argument(
+        "--port-map", type=Path, help="JSON: canonical port -> extracted port"
+    )
     ap.add_argument("--corner", choices=("typical", "ff", "ss"), default="typical")
     ap.add_argument("--vdd", type=float, default=3.3)
     ap.add_argument("--temp", type=float, default=25)
     ap.add_argument("--vctrl", type=float, default=2.8)
-    ap.add_argument("--loaded", action="store_true",
-                    help="VCD only: drive the schematic Vernier/status/encoder loads instead of 5 fF")
+    ap.add_argument(
+        "--loaded",
+        action="store_true",
+        help="VCD only: drive the schematic Vernier/status/encoder loads instead of 5 fF",
+    )
     ap.add_argument("--interval-ns", type=float, default=0.4)
     ap.add_argument("--step-ns", type=float, default=0.005)
     args = ap.parse_args()
@@ -200,16 +228,24 @@ def main():
     if not math.isfinite(args.temp):
         ap.error("temp must be finite")
     directory = args.out.resolve()
-    if not directory.is_relative_to(ROOT / "build/extracted") or directory == ROOT / "build/extracted":
+    if (
+        not directory.is_relative_to(ROOT / "build/extracted")
+        or directory == ROOT / "build/extracted"
+    ):
         ap.error("--out must name a new directory under build/extracted/")
     candidate = args.netlist.read_text()
     ports, counts = inspect_candidate(candidate, args.subckt)
     library = pdk_root() / f"gf180mcuD/libs.ref/{SC}/spice/{SC}.spice"
     existing = {n.lower() for n in manifest()["modules"]}
-    existing.update(line.split()[1].lower() for line in statements(library.read_text())
-                    if line.lower().startswith(".subckt "))
+    existing.update(
+        line.split()[1].lower()
+        for line in statements(library.read_text())
+        if line.lower().startswith(".subckt ")
+    )
     if args.subckt.lower() in existing:
-        ap.error("Give the flattened extraction a distinct name, such as tdc_medium_pex")
+        ap.error(
+            "Give the flattened extraction a distinct name, such as tdc_medium_pex"
+        )
     aliases = json.loads(args.port_map.read_text()) if args.port_map else {}
     b, module, baseline_ports = component(args)
     nets = next(nets for _, name, nets in b.instances if name == module)
@@ -219,9 +255,17 @@ def main():
         "status": "RUNNING",
         "scope": "Port-level component comparison; no DRC/LVS, extraction-accuracy or system signoff",
         "kind": args.kind,
-        "load": "schematic Vernier/status/encoder" if args.loaded else "component default",
-        "conditions": dict(corner=args.corner, vdd=args.vdd, temperature_c=args.temp,
-                           vctrl=args.vctrl, interval_ns=args.interval_ns, max_step_ns=args.step_ns),
+        "load": (
+            "schematic Vernier/status/encoder" if args.loaded else "component default"
+        ),
+        "conditions": dict(
+            corner=args.corner,
+            vdd=args.vdd,
+            temperature_c=args.temp,
+            vctrl=args.vctrl,
+            interval_ns=args.interval_ns,
+            max_step_ns=args.step_ns,
+        ),
         "candidate_path": str(args.netlist.resolve()),
         "candidate_sha256": digest(args.netlist),
         "candidate_subckt": args.subckt,
@@ -233,30 +277,49 @@ def main():
         "pdk_library": manifest()["pdk"],
         "runner_sha256": digest(__file__),
         "bench_generator_sha256": digest(ROOT / "scripts/benches.py"),
-        "ngspice_version": subprocess.check_output([executable("ngspice"), "--version"], text=True),
+        "ngspice_version": subprocess.check_output(
+            [executable("ngspice"), "--version"], text=True
+        ),
         "ngspice_sha256": digest(executable("ngspice")),
-        "pdk_models": {str(p.relative_to(pdk_root())): digest(p)
-                       for p in sorted((pdk_root() / "gf180mcuD/libs.tech/ngspice").rglob("*")) if p.is_file()},
+        "pdk_models": {
+            str(p.relative_to(pdk_root())): digest(p)
+            for p in sorted((pdk_root() / "gf180mcuD/libs.tech/ngspice").rglob("*"))
+            if p.is_file()
+        },
     }
     report = directory / "comparison.json"
     try:
         results = {}
         for name, netlist in (("prelayout", None), ("extracted", candidate)):
-            results[name] = run_variant(directory / name, b, module, baseline_ports,
-                                        ports, args.subckt, aliases, netlist)
+            results[name] = run_variant(
+                directory / name,
+                b,
+                module,
+                baseline_ports,
+                ports,
+                args.subckt,
+                aliases,
+                netlist,
+            )
         record["measurements"] = results
         record["extracted_minus_prelayout"] = {
-            key: results["extracted"][key] - value for key, value in results["prelayout"].items()
+            key: results["extracted"][key] - value
+            for key, value in results["prelayout"].items()
         }
         record["status"] = "SIMULATED"
-        record["outputs"] = {str(p.relative_to(directory)): digest(p)
-                             for p in sorted(directory.rglob("*")) if p.is_file()}
+        record["outputs"] = {
+            str(p.relative_to(directory)): digest(p)
+            for p in sorted(directory.rglob("*"))
+            if p.is_file()
+        }
     except Exception as exc:
         record.update(status="FAILED", error=str(exc))
         raise
     finally:
         report.write_text(json.dumps(record, indent=2) + "\n")
-    print(f"SIMULATED: {report}; inspect measurements and waveforms before accepting the layout.")
+    print(
+        f"SIMULATED: {report}; inspect measurements and waveforms before accepting the layout."
+    )
 
 
 if __name__ == "__main__":
