@@ -1,0 +1,33 @@
+{
+  "circuit": "build/routed_tdc/vernier13_spice/circuit.spice",
+  "circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+  "netlist_fine_stages": 13,
+  "bench_fine_stages": 13,
+  "vctrl_scaling": "ratio",
+  "points": 13,
+  "status_counts": {
+    "COMPLETE": 13
+  },
+  "failure_counts": {},
+  "failures": [],
+  "sweeps": {
+    "vctrl": {
+      "in_range_vctrl": [
+        2.5,
+        2.6,
+        2.7,
+        2.8,
+        2.9,
+        3.0,
+        3.1,
+        3.2,
+        3.3,
+        3.4,
+        3.5,
+        3.6
+      ]
+    }
+  },
+  "coarse_medium_fit": null,
+  "capture_clk_to_q_median_ns": null
+}

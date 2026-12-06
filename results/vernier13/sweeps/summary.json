@@ -1,0 +1,63 @@
+{
+  "circuit": "build/routed_tdc/vernier13_spice/circuit.spice",
+  "circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+  "netlist_fine_stages": 13,
+  "bench_fine_stages": 13,
+  "vctrl_scaling": "ratio",
+  "points": 50,
+  "status_counts": {
+    "COMPLETE": 50
+  },
+  "failure_counts": {
+    "slipped_capture": 8
+  },
+  "failures": [
+    {
+      "point": "aperture_m400ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.6 ns after START (+1 cycle)"
+    },
+    {
+      "point": "aperture_m350ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.65 ns after START (+1 cycle)"
+    },
+    {
+      "point": "aperture_m300ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.7 ns after START (+1 cycle)"
+    },
+    {
+      "point": "aperture_m250ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.75 ns after START (+1 cycle)"
+    },
+    {
+      "point": "aperture_m200ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.8 ns after START (+1 cycle)"
+    },
+    {
+      "point": "aperture_m150ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.85 ns after START (+1 cycle)"
+    },
+    {
+      "point": "aperture_m100ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.9 ns after START (+1 cycle)"
+    },
+    {
+      "point": "aperture_m050ps",
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.95 ns after START (+1 cycle)"
+    }
+  ],
+  "sweeps": {},
+  "coarse_medium_fit": {
+    "offset_ns": -0.30560101958682195,
+    "medium_lsb_ns": 2.3449188355245485,
+    "points": 41
+  },
+  "capture_clk_to_q_median_ns": 1.7967522725957679
+}

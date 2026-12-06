@@ -1,0 +1,170 @@
+{
+  "name": "aperture_m300ps",
+  "sweep": "aperture",
+  "point": {
+    "sweep": "aperture",
+    "name": "aperture_m300ps",
+    "corner": "tt",
+    "mode": 0,
+    "interval": 59.7,
+    "offset_ps": -300.0,
+    "vctrl_nominal": 2.8,
+    "timeout": false,
+    "model": "typical",
+    "vdd": 3.3,
+    "temp_c": 25,
+    "vctrl": 2.8
+  },
+  "status": "COMPLETE",
+  "circuit": "build/routed_tdc/vernier13_spice/circuit.spice",
+  "circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+  "export": "build/routed_tdc/vernier13_spice/export.json",
+  "export_sha256": "0ab2f33223e4f2441a278acd7eed5bb9068895c6b06192f92330db2b5489ad7b",
+  "deck_sha256": "c9ea21d9d9623b02205eb3dabf2d30cf219c9983bef204a949d22de7ba685db6",
+  "dropped_vectors": [],
+  "max_step_ns": 0.1,
+  "stimulus": [
+    "Vclk clk 0 PULSE(0 3.3 10n 20p 20p 9.98n 20n)",
+    "Vrst rst_n 0 PWL(0 0 45n 0 45.02n 3.3)",
+    "Vena ena 0 3.3",
+    "Vctrl ua_0 0 2.8",
+    "Vmode ui_in_6 0 0.0",
+    "Vui_in_0 ui_in_0 0 PULSE(0 3.3 600n 20p 20p 60n 10000n)",
+    "Vui_in_1 ui_in_1 0 PULSE(0 3.3 669.7n 20p 20p 80n 10000n)"
+  ],
+  "cached_simulation": false,
+  "ngspice_returncode": 0,
+  "sim_elapsed_s": 227.98977498000022,
+  "measurements": {
+    "reset_data_0": 1.046048e-08,
+    "reset_data_1": 1.046048e-08,
+    "reset_data_2": 1.046048e-08,
+    "reset_data_3": 1.046048e-08,
+    "reset_data_4": 1.046048e-08,
+    "reset_data_5": 1.046048e-08,
+    "reset_data_6": 1.046048e-08,
+    "reset_data_7": 1.046048e-08,
+    "reset_status_0": 3.364922e-08,
+    "reset_status_1": 1.039831e-08,
+    "reset_status_2": 1.046048e-08,
+    "output_enable_0": 3.3,
+    "output_enable_1": 3.3,
+    "output_enable_2": 3.3,
+    "output_enable_3": 5.265521e-13,
+    "output_enable_4": 5.263636e-13,
+    "output_enable_5": 5.263358e-13,
+    "output_enable_6": 5.26492e-13,
+    "output_enable_7": 5.263358e-13,
+    "busy_0": 7.491554e-09,
+    "busy_1": 3.3,
+    "raw0_0": 3.3,
+    "raw0_1": 1.046047e-08,
+    "raw0_2": 1.046045e-08,
+    "raw0_3": 3.3,
+    "raw0_4": 1.046046e-08,
+    "raw0_5": 1.046047e-08,
+    "raw0_6": 3.3,
+    "raw0_7": 1.046036e-08,
+    "status0_0": 3.3,
+    "status0_1": 1.039831e-08,
+    "status0_2": 1.046042e-08,
+    "held0_0": 3.3,
+    "held0_1": 1.046048e-08,
+    "held0_2": 1.046047e-08,
+    "held0_3": 3.3,
+    "held0_4": 1.046047e-08,
+    "held0_5": 1.046048e-08,
+    "held0_6": 3.3,
+    "held0_7": 1.046042e-08
+  },
+  "checks": [
+    {
+      "name": "reset_data",
+      "width": 8,
+      "expected": 0,
+      "levels": "00000000",
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "reset_status",
+      "width": 3,
+      "expected": 0,
+      "levels": "000",
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "output_enable",
+      "width": 8,
+      "expected": 7,
+      "levels": "11100000",
+      "actual": 7,
+      "ok": true
+    },
+    {
+      "name": "busy",
+      "width": 2,
+      "expected": 2,
+      "levels": "01",
+      "actual": 2,
+      "ok": true
+    }
+  ],
+  "shot": {
+    "raw": 73,
+    "raw_hex": "0x49",
+    "flags": 1,
+    "raw_levels_msb_first": "01001001",
+    "status_levels_msb_first": "001",
+    "held_levels_msb_first": "01001001",
+    "done": "1",
+    "busy": "0",
+    "error": "0",
+    "sample_ns": 1500.0,
+    "rearmed": true,
+    "handshake": "011",
+    "medium_levels": "1111111110000000",
+    "medium_snapshot_code": 9,
+    "medium_bubble": false,
+    "medium_overflow": false,
+    "coarse": 4,
+    "medium_code": 9,
+    "expected_coarse": 3,
+    "metastable_nodes": [],
+    "expected_error": false,
+    "coarse_slip": 1,
+    "timing": {
+      "stop_ns": 669.71,
+      "launched_ns": 670.5791556432811,
+      "captured_ns": 691.8025623145537,
+      "captured_node": "v(xdut.stop_captured_raw)",
+      "capture_edge_ns": 690.01,
+      "capture_cycle": 4,
+      "stop_to_edge_ns": 20.299999999999955,
+      "launched_to_edge_ns": 19.43084435671892,
+      "clk_to_q_ns": 1.7925623145537202,
+      "captured_transition_ns": 0.5881144341668687
+    }
+  },
+  "failures": [
+    {
+      "category": "slipped_capture",
+      "message": "coarse 4 vs 3 for STOP 59.7 ns after START (+1 cycle)"
+    }
+  ],
+  "notes": [],
+  "raw": {
+    "path": "build/routed_sweeps_v13/aperture/aperture_m300ps/aperture_m300ps.raw",
+    "sha256": "4d74fbe800a5a88841e503c9ada205f8e55dce58a57fc5bc2bb08a6f2d3780e9"
+  },
+  "dat": {
+    "path": "build/routed_sweeps_v13/aperture/aperture_m300ps/aperture_m300ps.dat",
+    "sha256": "a27b589fbc311a4a9f853b8f6594f468c9e0962113b07b8443c33eee82281b8e"
+  },
+  "log": {
+    "path": "build/routed_sweeps_v13/aperture/aperture_m300ps/aperture_m300ps.log",
+    "sha256": "754823f3b287a9ef9cfc014ee6b2ec12fff02d1c328e79c8d4c461e01f29017d"
+  },
+  "elapsed_s": 228.24983752200023
+}
