@@ -1,0 +1,153 @@
+{
+  "name": "vctrl_2p60V",
+  "sweep": "vctrl",
+  "point": {
+    "sweep": "vctrl",
+    "name": "vctrl_2p60V",
+    "corner": "tt",
+    "mode": 1,
+    "interval": 47.4,
+    "vctrl_nominal": 2.6,
+    "timeout": false,
+    "model": "typical",
+    "vdd": 3.3,
+    "temp_c": 25,
+    "vctrl": 2.6
+  },
+  "status": "COMPLETE",
+  "circuit": "build/routed_tdc/vernier13_spice/circuit.spice",
+  "circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+  "export": "build/routed_tdc/vernier13_spice/export.json",
+  "export_sha256": "0ab2f33223e4f2441a278acd7eed5bb9068895c6b06192f92330db2b5489ad7b",
+  "deck_sha256": "c01a957817d06b57104afa19d1f58bda7279afb971f51a7b1017295fcee40fca",
+  "dropped_vectors": [],
+  "max_step_ns": 0.025,
+  "stimulus": [
+    "Vclk clk 0 PULSE(0 3.3 10n 20p 20p 9.98n 20n)",
+    "Vrst rst_n 0 PWL(0 0 45n 0 45.02n 3.3)",
+    "Vena ena 0 3.3",
+    "Vctrl ua_0 0 2.6",
+    "Vmode ui_in_6 0 3.3",
+    "Vui_in_0 ui_in_0 0 PULSE(0 3.3 600n 20p 20p 60n 10000n)",
+    "Vui_in_1 ui_in_1 0 PULSE(0 3.3 657.4n 20p 20p 80n 10000n)"
+  ],
+  "cached_simulation": false,
+  "ngspice_returncode": 0,
+  "sim_elapsed_s": 599.1902848120001,
+  "measurements": {
+    "reset_data_0": 1.046048e-08,
+    "reset_data_1": 1.046048e-08,
+    "reset_data_2": 1.046048e-08,
+    "reset_data_3": 1.046048e-08,
+    "reset_data_4": 1.046048e-08,
+    "reset_data_5": 1.046048e-08,
+    "reset_data_6": 1.046048e-08,
+    "reset_data_7": 1.046048e-08,
+    "reset_status_0": 3.364921e-08,
+    "reset_status_1": 1.039831e-08,
+    "reset_status_2": 1.046048e-08,
+    "output_enable_0": 3.3,
+    "output_enable_1": 3.3,
+    "output_enable_2": 3.3,
+    "output_enable_3": 5.265482e-13,
+    "output_enable_4": 5.263593e-13,
+    "output_enable_5": 5.26338e-13,
+    "output_enable_6": 5.265494e-13,
+    "output_enable_7": 5.26338e-13,
+    "busy_0": 7.491558e-09,
+    "busy_1": 3.3,
+    "raw0_0": 1.046047e-08,
+    "raw0_1": 1.046047e-08,
+    "raw0_2": 3.3,
+    "raw0_3": 3.3,
+    "raw0_4": 1.046047e-08,
+    "raw0_5": 1.046048e-08,
+    "raw0_6": 1.046048e-08,
+    "raw0_7": 1.046044e-08,
+    "status0_0": 3.3,
+    "status0_1": 1.039831e-08,
+    "status0_2": 1.046046e-08,
+    "held0_0": 1.046048e-08,
+    "held0_1": 1.046048e-08,
+    "held0_2": 3.3,
+    "held0_3": 3.3,
+    "held0_4": 1.046048e-08,
+    "held0_5": 1.046048e-08,
+    "held0_6": 1.046048e-08,
+    "held0_7": 1.046046e-08
+  },
+  "checks": [
+    {
+      "name": "reset_data",
+      "width": 8,
+      "expected": 0,
+      "levels": "00000000",
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "reset_status",
+      "width": 3,
+      "expected": 0,
+      "levels": "000",
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "output_enable",
+      "width": 8,
+      "expected": 7,
+      "levels": "11100000",
+      "actual": 7,
+      "ok": true
+    },
+    {
+      "name": "busy",
+      "width": 2,
+      "expected": 2,
+      "levels": "01",
+      "actual": 2,
+      "ok": true
+    }
+  ],
+  "shot": {
+    "raw": 12,
+    "raw_hex": "0x0C",
+    "flags": 1,
+    "raw_levels_msb_first": "00001100",
+    "status_levels_msb_first": "001",
+    "held_levels_msb_first": "00001100",
+    "done": "1",
+    "busy": "0",
+    "error": "0",
+    "sample_ns": 1500.0,
+    "rearmed": true,
+    "handshake": "011",
+    "fine_levels": "0000000000001",
+    "fine_code": 12,
+    "fine_bubble": false,
+    "fine_state": "in_range",
+    "metastable_nodes": [],
+    "expected_error": false,
+    "timing": {
+      "demo_launch_ns": 612.6079562663167,
+      "demo_delayed_ns": 614.3269418552076,
+      "vernier_input_offset_ns": 1.7189855888908596
+    }
+  },
+  "failures": [],
+  "notes": [],
+  "raw": {
+    "path": "build/routed_sweeps_v13/vctrl/vctrl_2p60V/vctrl_2p60V.raw",
+    "sha256": "e92a71c5d06c9d929dbe6ddff90eb77a9ce11cf75c4e8b2323110a679d21d591"
+  },
+  "dat": {
+    "path": "build/routed_sweeps_v13/vctrl/vctrl_2p60V/vctrl_2p60V.dat",
+    "sha256": "b0bd603bab8c5467902a0971bdb4d81d8ac4707a975b6c3f8a18e11354a98bde"
+  },
+  "log": {
+    "path": "build/routed_sweeps_v13/vctrl/vctrl_2p60V/vctrl_2p60V.log",
+    "sha256": "e0112c0badae87f66822ec06e9deecfa55aeab192479cdaf01c007ae19edb4d1"
+  },
+  "elapsed_s": 600.0508011459999
+}
