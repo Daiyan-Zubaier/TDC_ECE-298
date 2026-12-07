@@ -10,39 +10,52 @@ RUN := ./tools/run
 # prebuilt verifies source/artifact hashes and skips Yosys. Never a model fallback.
 NETLISTS ?= rebuild
 JOBS ?= 3
-.PHONY: help setup doctor synth views netlist unit test test-mapped test-placed sim-components sim-system sim-system-extended sim-fine-sweep characterize characterize-quick characterize-nominal characterize-ranges characterize-vctrl characterize-numerics sim-edge-cases preview evidence plots validate clean xschem physical-check power-check layout-start layout-audit
+.PHONY: help setup doctor synth views netlist unit test test-mapped test-placed \
+	sim-components sim-system sim-system-extended sim-fine-sweep sim-edge-cases \
+	characterize characterize-quick characterize-nominal characterize-ranges \
+	characterize-vctrl characterize-numerics preview plots report evidence validate \
+	xschem clean layout-start layout-route layout-final-open vctrl-macro vctrl-open \
+	physical-check layout-audit power-check layout-tools layout-doctor layout-smoke \
+	layout-magic layout-klayout layout-openroad
 help:
-	@echo 'setup / doctor       Install user environment or report detected tools'
-	@echo 'synth / netlist       Map Verilog, check preservation, generate SPICE/symbols/benches'
-	@echo 'test / test-mapped    Exhaustive unit and functional protocol regressions'
-	@echo 'sim-components       Counter, medium, fine, VCTRL, demo, encoders: transistor tests'
-	@echo 'sim-system           Complete transistor transactions in BOTH modes'
-	@echo 'sim-system-extended  Repeated shots, timeout and late/near-edge STOP (slow)'
-	@echo 'sim-fine-sweep       Full transistor MODE 1 at five additional VCTRL values'
-	@echo 'sim-edge-cases       START across its sampling edge; STOP near rejection aperture'
-	@echo 'characterize-nominal TT fine/medium dense grids for bracketed DNL/INL'
-	@echo 'characterize-ranges  Slow-corner saturation range extension'
-	@echo 'characterize-vctrl   Gear2 VCTRL delay/current sweeps; characterize-numerics halves step'
-	@echo 'evidence             Write checked compact snapshot after full listed verification'
-	@echo 'preview              Capture real Xschem graphs (optional Xvfb/Pillow)'
-	@echo 'characterize[-quick] Measured transfer, PVT and VCTRL sweeps (slow)'
-	@echo 'plots / report       Rebuild figures and evidence index from actual saved data'
-	@echo 'validate             Synthesis, Xschem, RTL/mapped, component and system tests'
-	@echo 'layout-start         Preliminary placement/CTS with the selected VCTRL macro'
-	@echo 'layout-route         Fixed measurement placement, digital CTS and complete top-level route'
-	@echo 'layout-final-open    Open the checked complete-block route in OpenROAD'
-	@echo 'vctrl-macro          Rebuild/check VCTRL in a fresh VCTRL_OUT directory'
-	@echo 'vctrl-open           Open the finished VCTRL layout in a new Magic session'
-	@echo 'layout-audit         Three-corner STA and every capture-to-result timing path'
-	@echo 'physical-check       Verify protected cell types, connectivity and boundary buffers'
-	@echo 'power-check          Inspect actual ODB supply-pin connections; not routing/LVS signoff'
-	@echo 'test-placed          Functional protocol test of the placed netlist with timing surrogates'
-	@echo 'xschem               Open generated system bench; BENCH=fine, medium, demo, ...'
-	@echo 'clean                Remove only reproducible workflow outputs; retain layout/history'
-	@echo 'TDC_BACKEND=native|docker|auto; PDK_ROOT; YOSYS; NGSPICE; XSCHEM; JOBS=3'
-	@echo 'NETLISTS=prebuilt uses checked generated circuits without Yosys.'
-	@echo 'layout-tools / layout-doctor / layout-smoke   Install/check the beginner layout environment'
-	@echo 'layout-magic / layout-klayout / layout-openroad   Open GF180 editors/viewer; see docs/layout_guide/'
+	@echo 'Setup'
+	@echo '  setup / doctor        Install the user environment or report detected tools'
+	@echo '  layout-tools          Install the GF180 layout launchers; layout-doctor / layout-smoke check them'
+	@echo 'Circuits'
+	@echo '  synth                 Map Verilog and check preservation (NETLISTS=prebuilt checks saved hashes only)'
+	@echo '  views / netlist       Generate Xschem symbols/benches; netlist also checks SPICE pin order'
+	@echo '  xschem                Open a generated bench: BENCH=system, fine, medium, demo, ...'
+	@echo 'Digital tests'
+	@echo '  unit                  Encoder/controller testbenches and Python export tests'
+	@echo '  test / test-mapped    RTL / mapped-netlist cocotb protocol tests (timing surrogates)'
+	@echo '  test-placed           Protocol test of PLACED_NETLIST with timing surrogates'
+	@echo 'Transistor simulations'
+	@echo '  sim-components        Counter, medium, fine, VCTRL, demo and encoder benches'
+	@echo '  sim-system            Complete transactions in both modes'
+	@echo '  sim-system-extended   Repeated shots, timeout and late/near-edge STOP (slow)'
+	@echo '  sim-fine-sweep        Full MODE 1 at five additional VCTRL values'
+	@echo '  sim-edge-cases        START across its sampling edge; STOP near the rejection aperture'
+	@echo '  characterize[-quick]  Transfer, PVT and VCTRL sweeps (slow)'
+	@echo '  characterize-nominal  Dense TT fine/medium grids for bracketed DNL/INL'
+	@echo '  characterize-ranges   Slow-corner saturation range extension'
+	@echo '  characterize-vctrl    VCTRL delay/current sweeps; characterize-numerics halves the step'
+	@echo 'Reports'
+	@echo '  plots / report        Rebuild reports/current figures from saved simulation data'
+	@echo '  preview               Capture Xschem waveform screenshots (needs Xvfb and Pillow)'
+	@echo '  evidence              Write a checked prelayout snapshot; fails if any listed check is missing'
+	@echo '  validate              Unit, RTL, mapped, netlist, transistor and audit checks'
+	@echo 'Layout'
+	@echo '  layout-start          Preliminary placement/CTS with the selected VCTRL macro'
+	@echo '  layout-route          Fixed measurement placement, CTS and full route (ROUTE_TAG=name)'
+	@echo '  layout-final-open     Open gds/tt_um_tdc.gds in KLayout'
+	@echo '  vctrl-macro / vctrl-open   Rebuild/check the VCTRL macro in VCTRL_OUT / open it in Magic'
+	@echo '  layout-audit          Three-corner STA and every capture-to-result timing path'
+	@echo '  physical-check        Protected cell types, connectivity and boundary buffers'
+	@echo '  power-check           ODB supply-pin connections; not routing/LVS signoff'
+	@echo '  layout-magic / layout-klayout / layout-openroad   Open the GF180 editors or the layout-start checkpoint'
+	@echo 'Other'
+	@echo '  clean                 Remove reproducible simulation/synthesis scratch; keeps synth/, reports/ and layout runs'
+	@echo 'Variables: TDC_BACKEND=native|docker|auto, PDK_ROOT, YOSYS, NGSPICE, XSCHEM, JOBS=$(JOBS), NETLISTS=rebuild|prebuilt'
 setup:
 	./tools/setup.sh
 doctor:
@@ -101,18 +114,16 @@ plots report:
 validate: test test-mapped netlist
 	$(RUN) $(PYTHON) scripts/simulate.py all --jobs $(JOBS)
 	$(RUN) $(PYTHON) scripts/audit.py
-	@echo 'PASS: checks listed above. This is prelayout evidence; see docs/validation.md.'
+	@echo 'PASS: checks listed above. Prelayout verification complete.'
 BENCH ?= system
 xschem: netlist
 	$(RUN) $(XSCHEM) --rcfile schem/xschemrc schem/testbenches/$(BENCH).sch
 layout-start: synth
 	./tools/layout-start
-.PHONY: layout-route layout-final-open
 layout-route: synth
 	$(PYTHON) scripts/route_tdc.py --jobs $(JOBS) $(if $(ROUTE_TAG),--tag $(ROUTE_TAG))
 layout-final-open:
-	./tools/layout openroad -gui layout/routed/open.tcl
-.PHONY: vctrl-macro vctrl-open
+	./tools/layout klayout gds/tt_um_tdc.gds
 VCTRL_OUT ?= build/vctrl_macro_check
 vctrl-macro:
 	$(PYTHON) scripts/build_vctrl_macro.py --out $(VCTRL_OUT) --jobs $(JOBS)
@@ -127,7 +138,6 @@ power-check:
 	./tools/power-check
 clean:
 	$(PYTHON) scripts/clean.py
-.PHONY: layout-tools layout-doctor layout-smoke layout-magic layout-klayout layout-openroad
 layout-tools:
 	$(PYTHON) scripts/setup_layout_tools.py
 layout-doctor:
@@ -135,19 +145,10 @@ layout-doctor:
 layout-smoke:
 	$(PYTHON) scripts/layout_smoke.py
 	$(PYTHON) test/test_layout_preparation.py
+	./tools/layout python3 -m unittest discover -s test -p test_finish_top_lef.py
 layout-magic:
 	./tools/layout magic
 layout-klayout:
 	./tools/layout klayout
 layout-openroad:
-	./tools/layout openroad -gui docs/layout_guide/examples/open_checkpoint.tcl
-# Compatibility names now use the shared authoritative circuits.
-.PHONY: sim-stages sim-demo sim-op demo-sweep endpoint-sweep boundary-sweep replay waveform-data walkthrough legacy-report
-sim-stages sim-demo: sim-components
-sim-op: sim-system
-demo-sweep: characterize-quick
-endpoint-sweep boundary-sweep: characterize-quick
-replay: plots
-waveform-data walkthrough: sim-components plots
-legacy-report:
-	@echo 'Historical report retained in reports/walkthrough. See docs/legacy.md; use make plots for current evidence.'
+	./tools/layout openroad -gui scripts/layout/open_checkpoint.tcl

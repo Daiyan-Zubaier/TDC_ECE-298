@@ -1,0 +1,46 @@
+{
+  "bottom_right_v2": {
+    "status": "FAILED_CHECKS",
+    "state": "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/bottom_right_v2/delivery_state.json",
+    "failures": {
+      "design__max_slew_violation__count": 12
+    },
+    "scope": "Route/STA/Magic/LVS checks; independently check KLayout and routed electrical behavior"
+  },
+  "bottom_right_v3": {
+    "status": "ROUTED",
+    "state": "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/bottom_right_v3/delivery_state.json",
+    "failures": {},
+    "scope": "Route/STA/Magic/LVS checks; independently check KLayout and routed electrical behavior"
+  },
+  "vernier13_v3": {
+    "status": "FAILED_CHECKS",
+    "state": "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/vernier13_v3/delivery_state.json",
+    "failures": {
+      "design__max_slew_violation__count": 6
+    },
+    "scope": "Route/STA/Magic/LVS checks; independently check KLayout and routed electrical behavior"
+  },
+  "vernier13_v4": {
+    "status": "FAILED_CHECKS",
+    "state": "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/vernier13_v4/delivery_state.json",
+    "failures": {
+      "design__max_slew_violation__count": 11
+    },
+    "scope": "Route/STA/Magic/LVS checks; independently check KLayout and routed electrical behavior"
+  },
+  "vernier13_v5": {
+    "status": "FAILED_CHECKS",
+    "state": "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/vernier13_v5/delivery_state.json",
+    "failures": {
+      "design__max_slew_violation__count": 4
+    },
+    "scope": "Route/STA/Magic/LVS checks; independently check KLayout and routed electrical behavior"
+  },
+  "vernier13_v6": {
+    "status": "ROUTED",
+    "state": "/home/daiyan-zubaier/code/TDC_ECE-298/build/routed_tdc/vernier13_v6/delivery_state.json",
+    "failures": {},
+    "scope": "Route/STA/Magic/LVS checks; independently check KLayout and routed electrical behavior"
+  }
+}

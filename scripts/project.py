@@ -21,7 +21,7 @@ def executable(name):
     found = shutil.which(value)
     if not found:
         raise SystemExit(
-            f"Missing {name}: set {name.upper()}=/path/to/{name}, use TDC_BACKEND=docker, or see docs/environment.md."
+            f"Missing {name}: set {name.upper()}=/path/to/{name}, use TDC_BACKEND=docker, or see README.md."
         )
     return found
 
@@ -45,7 +45,7 @@ def pdk_root():
         ):
             return Path(base).resolve()
     raise SystemExit(
-        "GF180MCU D not found. Set PDK_ROOT to the directory containing gf180mcuD; see make setup / docs/environment.md. No substitute models are used."
+        "GF180MCU D not found. Set PDK_ROOT to the directory containing gf180mcuD; see make setup / README.md. No substitute models are used."
     )
 
 

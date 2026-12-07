@@ -1,0 +1,134 @@
+{
+  "applied": [
+    {
+      "instance": "controller/_183_",
+      "before": "and3_1",
+      "after": "and3_4",
+      "connections": {
+        "A1": "net21",
+        "A2": "ena",
+        "A3": "controller/armed",
+        "Z": "arm_n",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "fanout12",
+      "before": "buf_1",
+      "after": "buf_4",
+      "connections": {
+        "I": "mode_active",
+        "Z": "net12",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "controller/fanout4",
+      "before": "buf_1",
+      "after": "buf_4",
+      "connections": {
+        "I": "controller/net6",
+        "Z": "controller/net4",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "_11_",
+      "before": "nor2_1",
+      "after": "nor2_2",
+      "connections": {
+        "A1": "_03_",
+        "A2": "net12",
+        "ZN": "_00_",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "controller/stop_decoder/encoder/_170_",
+      "before": "oai211_1",
+      "after": "oai211_2",
+      "connections": {
+        "A1": "controller/stop_decoder/encoder/_086_",
+        "A2": "controller/stop_decoder/encoder/_090_",
+        "B": "controller/stop_decoder/encoder/_056_",
+        "C": "controller/stop_decoder/encoder/_059_",
+        "ZN": "controller/stop_decoder/encoder/_093_",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "controller/_184_",
+      "before": "nor2_1",
+      "after": "nor2_2",
+      "connections": {
+        "A1": "controller/_117_",
+        "A2": "controller/state\\[0\\]",
+        "ZN": "controller/_058_",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "controller/_195_",
+      "before": "oai211_1",
+      "after": "oai211_2",
+      "connections": {
+        "A1": "net11",
+        "A2": "controller/tm\\[0\\]",
+        "B": "controller/_064_",
+        "C": "ena",
+        "ZN": "controller/_065_",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "fanout11",
+      "before": "buf_1",
+      "after": "buf_4",
+      "connections": {
+        "I": "net12",
+        "Z": "net11",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    },
+    {
+      "instance": "controller/demo_decoder/_072_",
+      "before": "xnor3_1",
+      "after": "xnor3_2",
+      "connections": {
+        "A1": "demo_fine\\[0\\]",
+        "A2": "demo_fine\\[1\\]",
+        "A3": "demo_fine\\[3\\]",
+        "ZN": "controller/demo_decoder/_021_",
+        "VDD": "VPWR",
+        "VNW": "VPWR",
+        "VPW": "VGND",
+        "VSS": "VGND"
+      }
+    }
+  ],
+  "skipped_unresolved_anchors": 1
+}

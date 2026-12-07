@@ -8,7 +8,7 @@ if [[ $tdc_backend == native ]]; then
     export TDC_BACKEND=native
     python3 -m venv "$tdc_data/venv"
     "$tdc_data/venv/bin/pip" install -r "$repo/tools/requirements.txt"
-    echo 'Python environment ready. Set PDK_ROOT and install user-local EDA tools; see docs/environment.md.'
+    echo 'Python environment ready. Set PDK_ROOT and install user-local EDA tools; see README.md.'
     exec "$repo/tools/run" python3 scripts/doctor.py
 fi
 command -v docker >/dev/null
@@ -32,4 +32,4 @@ fi
     --pdk-root "${PDK_ROOT:-$tdc_data/pdk}" 54435919abffb937387ec956209f9cf5fd2dfbee
 docker build -t "${TDC_TOOLS_IMAGE:-tdc-tools:local}" -f "$repo/tools/Dockerfile" "$repo"
 docker pull ghcr.io/librelane/librelane:3.0.14
-echo 'Ready: make validate; make characterize; make endpoint-sweep; make xschem'
+echo 'Ready: make validate; make characterize-quick; make xschem'

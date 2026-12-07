@@ -1,0 +1,39 @@
+{
+  "purpose": "Compact historical baseline supporting architecture_changes.md; not current operating instructions.",
+  "original_proposal": {
+    "git_commit": "ef71b289098186724f9b9f66cc67748d708fda35",
+    "path": "docs/proposal.md",
+    "coarse_bits": 8,
+    "reference_hz": 50000000,
+    "target_fine_step_ps": 200,
+    "target_wrap_ps": 5120000
+  },
+  "banked_implementation": {
+    "endpoints": 2,
+    "cells_per_endpoint": 858,
+    "fine_banks_per_endpoint": 16
+  },
+  "immediate_predecessor": {
+    "architecture": "coarse-medium plus internal-only Vernier demo",
+    "coarse_bits": 8,
+    "mapped_leaf_instances": 2053,
+    "endpoint_count": 2,
+    "cells_per_endpoint": 58,
+    "placement": {
+      "checkpoint": "src/runs/supply_demo_1x2_v1/37-openroad-resizertimingpostcts",
+      "die_um": [
+        346.64,
+        325.36
+      ],
+      "cell_area_um2": 79380.3,
+      "instances": 3384,
+      "analog_macro": "40x40 um reservation; no GDS"
+    },
+    "arithmetic_limit_ps": 4800000
+  },
+  "provenance": {
+    "previous_validation_sha256": "01480a59ae00e4c581878c92f7354595526fdd82b9504d735c119faae676d6de",
+    "previous_mapped_json_sha256": "bd4f048cffe9d16de5e526bb01353b66e66c3eb36e7629ba9200a710ac3b6001",
+    "note": "Values retained before removal of obsolete source snapshots, report bundles and physical runs. Layout checkpoint paths in the baseline identify deleted historical runs."
+  }
+}

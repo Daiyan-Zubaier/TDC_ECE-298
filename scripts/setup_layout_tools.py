@@ -19,7 +19,7 @@ if backend != "native":
         ).returncode
     ):
         raise SystemExit(
-            "Docker is unavailable to this account. See docs/layout_guide/01_tools.md for the native VM route; no sudo is attempted."
+            "Docker is unavailable to this account. See README.md for the native VM route; no sudo is attempted."
         )
     if subprocess.run(
         ["docker", "image", "inspect", image],

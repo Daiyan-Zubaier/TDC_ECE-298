@@ -100,4 +100,4 @@ T {Raw CCCCMMMM: host computes C * 20 ns - M * calibrated medium delay + offset.
 T {DONE / BUSY / ERROR = UIO_OUT[0] / [1] / [2]. UI[6]=MODE; UI[2:5] unused. START sampled on rising CLK.} -800 305 0 0 0.21 0.21 {}
 
 T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
-T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See README.md.} -600 -1840 0 0 0.35 0.35 {}

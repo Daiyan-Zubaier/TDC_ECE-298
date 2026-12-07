@@ -15,7 +15,10 @@ If any check fails the script stops instead of printing misleading numbers.
 Run inside the project tools, e.g.
     ./tools/run python3 scripts/monte_carlo.py --runs 5      # smoke test
     ./tools/run python3 scripts/monte_carlo.py --runs 100    # full run
-Results: build/montecarlo/<bench>_<corner>/
+    ./tools/run python3 scripts/monte_carlo.py --bench both --corner fs --dummy-load
+Results: build/montecarlo/[dummy_loaded/]<bench>_<corner>/
+--dummy-load adds a matching next-cell input to each terminal node in the
+simulation netlist. The existing tap/comparator and the stage count are preserved.
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -23,18 +26,23 @@ import csv
 import json
 import math
 import os
-from pathlib import Path
 import re
 import subprocess
 import sys
 import time
 
-from project import ROOT, executable, pdk_root
+from project import ROOT, SC, executable, pdk_root
 from benches import fine, medium, prepare_models, FINE_STAGES
 
 OUT = ROOT / "build/montecarlo"
 ERRORS = r"(?im)(^error|fatal|timestep too small|simulation\(s\) aborted|measure.*failed|unknown subckt|unknown model|no such vector)"
-CORNERS = {"typical": (3.3, 25), "ff": (3.6, -40), "ss": (3.0, 125)}
+CORNERS = {
+    "typical": (3.3, 25),
+    "ff": (3.6, -40),
+    "ss": (3.0, 125),
+    "fs": (3.3, 25),
+    "sf": (3.3, 25),
+}
 INPUT_EDGE = 5e-9 + 10e-12  # pulse() starts at 5 ns with a 20 ps ramp: VDD/2 at 5.01 ns
 MEDIUM_TAPS = 32
 MEDIUM_BINS = 16
@@ -76,14 +84,38 @@ def prepare(directory, corner, mismatch):
         models.write_text(text.replace(original, f'"{mismatch_design_file(directory)}"'))
 
 
+def load_terminal_stage(directory, kind):
+    """Add the missing next-cell input load inside a simulation-local DUT."""
+    if kind == "fine":
+        module = "tdc_vernier"
+        loads = [(f"slow_{FINE_STAGES - 1}", "dlya_4"), (f"fast_{FINE_STAGES - 1}", "dlya_1")]
+    else:
+        module = "tdc_medium"
+        loads = [(f"taps_{MEDIUM_TAPS - 1}", "dlyc_1")]
+    original = ROOT / "synth" / f"{module}.spice"
+    local = directory / f"{module}_loaded.spice"
+    body = original.read_text()
+    end = f".ends {module}"
+    assert body.count(end) == 1
+    devices = []
+    for node, cell in loads:
+        # The existing comparator remains connected. Only the next delay gate is missing.
+        assert re.search(rf"^X\S+ \S+ {node} VPWR VPWR VGND VGND {SC}__{cell}$", body, re.M)
+        devices.append(f"Xload_{node} {node} dummy_{node} VPWR VPWR VGND VGND {SC}__{cell}")
+    local.write_text(body.replace(end, "\n".join([*devices, end])))
+    includes = directory / "circuit_models.spice"
+    text = includes.read_text()
+    assert text.count(str(original)) == 1
+    includes.write_text(text.replace(str(original), local.name))
+
+
 def device_report():
     """Which transistor models the DUT cells use, and whether each has a mismatch hook."""
-    sc = "gf180mcu_fd_sc_mcu7t5v0"
     cells = {"dlya_1", "dlya_4", "dlyc_1", "dffq_1"}
-    library = (pdk_root() / f"gf180mcuD/libs.ref/{sc}/spice/{sc}.spice").read_text()
+    library = (pdk_root() / f"gf180mcuD/libs.ref/{SC}/spice/{SC}.spice").read_text()
     used = set()
     for cell in cells:
-        m = re.search(rf"(?ims)^\.subckt\s+{sc}__{cell}\b(.*?)^\.ends", library)
+        m = re.search(rf"(?ims)^\.subckt\s+{SC}__{cell}\b(.*?)^\.ends", library)
         if not m:
             continue
         for line in m.group(1).splitlines():
@@ -113,7 +145,7 @@ def make_bench(kind, corner, name, interval):
 
 
 def deck_for(bench, seed):
-    deck = bench.deck()
+    deck = bench.deck().replace("\nrun\n", "\nset num_threads=1\nrun\n")
     # Keep only measurements: drop waveform dumps (hundreds of runs would fill the disk).
     deck = re.sub(r"(?m)^write \S+\.raw\n", "", deck)
     deck = re.sub(r"(?m)^set wr_singlescale\nset wr_vecnames\nwrdata [^\n]*\n", "", deck)
@@ -123,12 +155,14 @@ def deck_for(bench, seed):
     return title + "\n" + rest
 
 
-def simulate(kind, corner, label, seed, interval):
+def simulate(kind, corner, label, seed, interval, dummy_load, folder):
     name = f"{kind}_{label}"
-    directory = OUT / f"{kind}_{corner}" / "runs" / label
+    directory = folder / "runs" / label
     directory.mkdir(parents=True, exist_ok=True)
     bench = make_bench(kind, corner, name, interval)
     prepare(directory, corner, mismatch=seed is not None)
+    if dummy_load:
+        load_terminal_stage(directory, kind)
     deck = deck_for(bench, seed)
     deck_path, log_path = directory / f"{name}.spice", directory / f"{name}.log"
     deck_path.write_text(deck)
@@ -137,6 +171,7 @@ def simulate(kind, corner, label, seed, interval):
         proc = subprocess.run(
             [executable("ngspice"), "-b", "-o", str(log_path), str(deck_path)],
             cwd=directory, stdout=console, stderr=subprocess.STDOUT,
+            env={**os.environ, "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"},
         )
     log = log_path.read_text() if log_path.exists() else ""
     record = {"label": label, "seed": seed, "elapsed_s": round(time.monotonic() - started, 1)}
@@ -201,12 +236,12 @@ def same(a, b, kind):
     return all(abs(x - y) <= 1e-15 for k in keys for x, y in zip(a[k], b[k]))
 
 
-def analyse(kind, corner, nominal, runs, repeat, devices, args):
-    folder = OUT / f"{kind}_{corner}"
+def analyse(kind, corner, nominal, runs, repeat, devices, args, folder):
     passed = [r for r in runs if r["status"] == "PASS"]
     failed = [r for r in runs if r["status"] != "PASS"]
     summary = {
         "bench": kind, "corner": corner, "vdd": CORNERS[corner][0], "temp_c": CORNERS[corner][1],
+        "terminal_dummy_load": args.dummy_load, "interval_ns": make_bench(kind, corner, "info", args.interval).metadata["interval_ns"],
         "variation": "local mismatch only (sw_stat_mismatch=1, sw_stat_global=0)",
         "netlist": "transistor-level prelayout (same benches as make sim-components); no routing parasitics",
         "runs_requested": len(runs), "runs_passed": len(passed),
@@ -225,17 +260,21 @@ def analyse(kind, corner, nominal, runs, repeat, devices, args):
 
     if not checks["nominal_ok"]:
         summary["verdict"] = "ABORTED: nominal (mismatch-off) run failed; fix the bench first."
-        write(); return summary
+        write()
+        return summary
     if len(passed) < 2:
         summary["verdict"] = f"ABORTED: only {len(passed)} of {len(runs)} seeded runs passed; see failed_runs."
-        write(); return summary
+        write()
+        return summary
     if not checks["mismatch_active"]:
         summary["verdict"] = ("ABORTED: every seed gave identical delays, so mismatch is not reaching "
                               "the cells. See transistor_models. No statistics reported.")
-        write(); return summary
+        write()
+        return summary
     if not checks["seed_repeatable"]:
-        summary["note_seed"] = ("Re-running the first seed did not reproduce it exactly; statistics are "
-                                "still valid but individual runs are not reproducible.")
+        summary["verdict"] = "ABORTED: repeated seed did not reproduce its stage delays."
+        write()
+        return summary
 
     # per-stage delays
     if kind == "fine":
@@ -253,13 +292,15 @@ def analyse(kind, corner, nominal, runs, repeat, devices, args):
     summary["nominal"] = nominal_view
     summary["per_stage"] = {k: [stats(v) for v in vals] for k, vals in per_stage.items()}
 
-    nom_lsb, nom_widths, nom_dnl, nom_inl = linearity(thresholds(kind, nominal))
+    nom_lsb, _, nom_dnl, nom_inl = linearity(thresholds(kind, nominal))
     summary["nominal"].update(lsb_s=nom_lsb, dnl_lsb=nom_dnl, inl_lsb=nom_inl)
     lsbs, max_dnl, max_inl, dnl_cols = [], [], [], None
     rows = []
+    nonmono = 0
     for r in passed:
         edges = thresholds(kind, r)
         lsb, widths, dnl, inl = linearity(edges)
+        nonmono += any(width <= 0 for width in widths)
         lsbs.append(lsb)
         max_dnl.append(max(abs(x) for x in dnl))
         max_inl.append(max(abs(x) for x in inl))
@@ -267,7 +308,6 @@ def analyse(kind, corner, nominal, runs, repeat, devices, args):
         for j, x in enumerate(dnl):
             dnl_cols[j].append(x)
         rows.append([r["seed"], lsb] + edges + dnl + inl)
-    nonmono = sum(1 for r in passed if any(b <= a for a, b in zip(thresholds(kind, r), thresholds(kind, r)[1:])))
     summary["linearity"] = {
         "lsb_s": stats(lsbs),
         "max_abs_dnl_lsb": stats(max_dnl),
@@ -285,17 +325,18 @@ def analyse(kind, corner, nominal, runs, repeat, devices, args):
     summary["verdict"] = (
         f"{len(passed)}/{len(runs)} chips simulated. Worst |DNL| per chip: mean {hi['mean']:.3f} LSB, "
         f"95th percentile {hi['p95']:.3f} LSB, max {hi['max']:.3f} LSB. "
-        f"{nonmono} chip(s) with a missing/reversed bin (|DNL|>=1)."
+        f"{nonmono} chip(s) with a missing/reversed bin (nonpositive width)."
     )
-    write()
-
     n_edges = len(thresholds(kind, passed[0]))
     with (folder / "runs.csv").open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["seed", "lsb_s"] + [f"edge{k}_s" for k in range(n_edges)]
                    + [f"dnl{k}" for k in range(n_edges - 1)] + [f"inl{k}" for k in range(n_edges)])
         w.writerows(rows)
-    plot(kind, corner, folder, per_stage, dnl_cols, max_dnl, summary)
+    try:
+        plot(kind, corner, folder, per_stage, dnl_cols, max_dnl, summary)
+    finally:
+        write()
     return summary
 
 
@@ -305,7 +346,8 @@ def plot(kind, corner, folder, per_stage, dnl_cols, max_dnl, summary):
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
     except Exception as e:  # plotting is optional; numbers are already saved
-        summary["plot"] = f"skipped: {e}"; return
+        summary["plot"] = f"skipped: {e}"
+        return
     key = "vernier_step" if kind == "fine" else "cell_delay"
     data = [[x * 1e12 for x in col] for col in per_stage[key]]
     fig, ax = plt.subplots(1, 3, figsize=(15, 4.2))
@@ -336,7 +378,11 @@ def main():
     ap.add_argument("--interval", type=float, default=None,
                     help="START->STOP stimulus in ns (default: bench default; does not affect stage delays)")
     ap.add_argument("--jobs", type=int, default=int(os.getenv("TDC_JOBS", "3")))
+    ap.add_argument("--dummy-load", action="store_true", help="terminate each delay line with a matching delay-cell input in the simulation")
     args = ap.parse_args()
+    output = OUT / "dummy_loaded" if args.dummy_load else OUT
+    if args.jobs < 1:
+        ap.error("--jobs must be positive")
     if args.runs < 2:
         ap.error("--runs must be at least 2 (needed to see any variation)")
 
@@ -348,25 +394,26 @@ def main():
     kinds = ["fine", "medium"] if args.bench == "both" else [args.bench]
     seeds = list(range(args.seed_start, args.seed_start + args.runs))
     for kind in kinds:
+        folder = output / f"{kind}_{args.corner}"
         print(f"\n=== {kind} line, {args.corner}: nominal + {len(seeds)} seeds + 1 repeat ===")
-        nominal = simulate(kind, args.corner, "nominal", None, args.interval)
+        nominal = simulate(kind, args.corner, "nominal", None, args.interval, args.dummy_load, folder)
         if nominal["status"] != "PASS":
             sys.exit(f"Nominal {kind} run failed: {nominal['reason']}. Not starting Monte Carlo.")
         print(f"  nominal OK ({nominal['elapsed_s']} s)")
         jobs = [(f"seed{s:04d}", s) for s in seeds] + [("repeat", seeds[0])]
         results = {}
         with ThreadPoolExecutor(max_workers=args.jobs) as pool:
-            futures = {pool.submit(simulate, kind, args.corner, lab, s, args.interval): lab for lab, s in jobs}
+            futures = {pool.submit(simulate, kind, args.corner, lab, s, args.interval, args.dummy_load, folder): lab for lab, s in jobs}
             for done, fut in enumerate(as_completed(futures), 1):
                 r = fut.result()
                 results[futures[fut]] = r
                 print(f"  [{done}/{len(jobs)}] {r['label']}: {r['status']} ({r['elapsed_s']} s)"
                       + (f" - {r['reason']}" if r["status"] != "PASS" else ""), flush=True)
         runs = [results[lab] for lab, _ in jobs[:-1]]
-        summary = analyse(kind, args.corner, nominal, runs, results["repeat"], devices, args)
+        summary = analyse(kind, args.corner, nominal, runs, results["repeat"], devices, args, folder)
         print(f"\nSanity checks: {summary['sanity_checks']}")
         print(summary["verdict"])
-        print(f"Results: {OUT / f'{kind}_{args.corner}'}")
+        print(f"Results: {folder}")
         if summary["verdict"].startswith("ABORTED"):
             sys.exit(1)
 

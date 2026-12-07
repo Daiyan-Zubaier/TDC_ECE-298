@@ -1,0 +1,422 @@
+{
+  "pex_fine_2v8/routed_fine/result.json": {
+    "name": "routed_fine",
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "classification": "Transistor library cells with extracted routed interconnect RC and VCTRL device/RC PEX",
+    "status": "PASS",
+    "metadata": {
+      "kind": "system",
+      "mode": 1,
+      "interval_ns": 47.4,
+      "vctrl": 2.8,
+      "repeat": false,
+      "timeout": false,
+      "accepted_start_ns": 610,
+      "integration": "gear2",
+      "matrix_solver": "KLU"
+    },
+    "shots": [
+      {
+        "raw": 11,
+        "flags": 1,
+        "captured_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "snapshot_code": 11,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      }
+    ],
+    "max_step_ns": 0.025,
+    "deck_sha256": "465dded2038f558071c88c83d2227c60f7e5077b194034d513858c2db5ffd501",
+    "routed_circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+    "dat": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_2v8/routed_fine/routed_fine.dat",
+      "sha256": "1cfaa4c7b070a9f03fbad90bae76fd39753cafffa6ebc1719ab0b811bac0edeb"
+    },
+    "raw": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_2v8/routed_fine/routed_fine.raw",
+      "sha256": "af8dc6a1ef36b0964c8c2ebfcc27746ebb76385cf22ae4cedb101e9ecd9889ba"
+    }
+  },
+  "pex_fine_2v8/routed_fine_half/result.json": {
+    "name": "routed_fine_half",
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "classification": "Transistor library cells with extracted routed interconnect RC and VCTRL device/RC PEX",
+    "status": "PASS",
+    "metadata": {
+      "kind": "system",
+      "mode": 1,
+      "interval_ns": 47.4,
+      "vctrl": 2.8,
+      "repeat": false,
+      "timeout": false,
+      "accepted_start_ns": 610,
+      "integration": "gear2",
+      "matrix_solver": "KLU"
+    },
+    "shots": [
+      {
+        "raw": 11,
+        "flags": 1,
+        "captured_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "snapshot_code": 11,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      }
+    ],
+    "max_step_ns": 0.0125,
+    "deck_sha256": "5b8031667a35825db70c7b17717fe79055f0b75ccec13f8b57f57edc4511d63a",
+    "routed_circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+    "dat": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_2v8/routed_fine_half/routed_fine_half.dat",
+      "sha256": "89e6f4099b1daedb75c4a8598681a242ae90211f1b3daa26b1f69d57c496ff39"
+    },
+    "raw": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_2v8/routed_fine_half/routed_fine_half.raw",
+      "sha256": "9a8ce5b4c36096c8d4b132ff96ba992f4d1a9d1b4fcbe5d23f83631d00f23087"
+    }
+  },
+  "pex_fine_3v1/routed_fine/result.json": {
+    "name": "routed_fine",
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "classification": "Transistor library cells with extracted routed interconnect RC and VCTRL device/RC PEX",
+    "status": "PASS",
+    "metadata": {
+      "kind": "system",
+      "mode": 1,
+      "interval_ns": 47.4,
+      "vctrl": 3.1,
+      "repeat": false,
+      "timeout": false,
+      "accepted_start_ns": 610,
+      "integration": "gear2",
+      "matrix_solver": "KLU"
+    },
+    "shots": [
+      {
+        "raw": 10,
+        "flags": 1,
+        "captured_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "snapshot_code": 10,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      }
+    ],
+    "max_step_ns": 0.025,
+    "deck_sha256": "a3e86239638062a233119f5fc14ee63025496a5ef8942e97810b2d36ee090c90",
+    "routed_circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+    "dat": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_3v1/routed_fine/routed_fine.dat",
+      "sha256": "893609db3b68d2f77eba0d8bc41e0a394ed341b6fce17fefd888797ac6ce00db"
+    },
+    "raw": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_3v1/routed_fine/routed_fine.raw",
+      "sha256": "950b44dc5ad550bf828373e71800459c0d521b63d8604e95120469f29c731859"
+    }
+  },
+  "pex_fine_3v1/routed_fine_half/result.json": {
+    "name": "routed_fine_half",
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "classification": "Transistor library cells with extracted routed interconnect RC and VCTRL device/RC PEX",
+    "status": "PASS",
+    "metadata": {
+      "kind": "system",
+      "mode": 1,
+      "interval_ns": 47.4,
+      "vctrl": 3.1,
+      "repeat": false,
+      "timeout": false,
+      "accepted_start_ns": 610,
+      "integration": "gear2",
+      "matrix_solver": "KLU"
+    },
+    "shots": [
+      {
+        "raw": 10,
+        "flags": 1,
+        "captured_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "snapshot_code": 10,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      }
+    ],
+    "max_step_ns": 0.0125,
+    "deck_sha256": "fddfaeaa7833a1c1eb7f4fc654d9e8cfd1af1303edcb28b88e7c17852c4e1cc2",
+    "routed_circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+    "dat": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_3v1/routed_fine_half/routed_fine_half.dat",
+      "sha256": "192dff35d78137fe7a7dcf649276c89a9387871546533068e1e71d8c296c2711"
+    },
+    "raw": {
+      "path": "build/routed_tdc/vernier13_v6/pex_fine_3v1/routed_fine_half/routed_fine_half.raw",
+      "sha256": "728d3b0e8602d3cfa03f0c8e16879267ae800c3cdcdd736d2c5e63fbe44d2b23"
+    }
+  },
+  "pex_protocol/routed_external/result.json": {
+    "name": "routed_external",
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "classification": "Transistor library cells with extracted routed interconnect RC and VCTRL device/RC PEX",
+    "status": "PASS",
+    "metadata": {
+      "kind": "system",
+      "mode": 0,
+      "interval_ns": 47.4,
+      "vctrl": 2.8,
+      "repeat": false,
+      "timeout": false,
+      "accepted_start_ns": 610,
+      "integration": "gear2",
+      "matrix_solver": "KLU"
+    },
+    "shots": [
+      {
+        "raw": 53,
+        "flags": 1,
+        "captured_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot_code": 5,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      }
+    ],
+    "max_step_ns": 0.1,
+    "deck_sha256": "77a484e5f10f7384905fac83059e8a921264ea046df3ebdb3b27e4857f39ee3c",
+    "routed_circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+    "dat": {
+      "path": "build/routed_tdc/vernier13_v6/pex_protocol/routed_external/routed_external.dat",
+      "sha256": "d9db26d3b3f1696b36f5c9b4bcefce9c0f2dd3a07dacc1634c3327de6fd657b6"
+    },
+    "raw": {
+      "path": "build/routed_tdc/vernier13_v6/pex_protocol/routed_external/routed_external.raw",
+      "sha256": "f9cceafbdaab27f4a04e6ad87501c7458be5e1cdf7520ef7dd26e95b2388cc40"
+    }
+  },
+  "pex_protocol/routed_repeat/result.json": {
+    "name": "routed_repeat",
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "classification": "Transistor library cells with extracted routed interconnect RC and VCTRL device/RC PEX",
+    "status": "PASS",
+    "metadata": {
+      "kind": "system",
+      "mode": 0,
+      "interval_ns": 47.4,
+      "vctrl": 2.8,
+      "repeat": true,
+      "timeout": false,
+      "accepted_start_ns": 610,
+      "integration": "gear2",
+      "matrix_solver": "KLU"
+    },
+    "shots": [
+      {
+        "raw": 53,
+        "flags": 1,
+        "captured_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot_code": 5,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      },
+      {
+        "raw": 53,
+        "flags": 1,
+        "captured_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot_code": 5,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      }
+    ],
+    "max_step_ns": 0.1,
+    "deck_sha256": "7e28caefd81d4d07e9cc64f123be0db9d20a850228613182c0b49ad9dd6bbfc7",
+    "routed_circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+    "dat": {
+      "path": "build/routed_tdc/vernier13_v6/pex_protocol/routed_repeat/routed_repeat.dat",
+      "sha256": "32808b19e1f036b2ce3f1c1dbe426199be33655eb97c78bea9562b3e523b5784"
+    },
+    "raw": {
+      "path": "build/routed_tdc/vernier13_v6/pex_protocol/routed_repeat/routed_repeat.raw",
+      "sha256": "699c01ab247e5853fae3b5d71c617a9d55166ea585b1ade326e993d95ba3560f"
+    }
+  },
+  "pex_protocol/routed_timeout/result.json": {
+    "name": "routed_timeout",
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "classification": "Transistor library cells with extracted routed interconnect RC and VCTRL device/RC PEX",
+    "status": "PASS",
+    "metadata": {
+      "kind": "system",
+      "mode": 0,
+      "interval_ns": 47.4,
+      "vctrl": 2.8,
+      "repeat": false,
+      "timeout": true,
+      "accepted_start_ns": 610,
+      "integration": "gear2",
+      "matrix_solver": "KLU"
+    },
+    "shots": [
+      {
+        "raw": 0,
+        "flags": 5,
+        "captured_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot_code": 0,
+        "snapshot_invalid": false,
+        "rearmed": true,
+        "busy_observed": true
+      }
+    ],
+    "max_step_ns": 0.1,
+    "deck_sha256": "e9615e433d89b39f6887e00e006352322edad44687742a36f215807f7a9fd9f9",
+    "routed_circuit_sha256": "9e67f63a9d07f028550edcd98cfa0f2114cc1cde93f9fdc46214965e96f9da97",
+    "dat": {
+      "path": "build/routed_tdc/vernier13_v6/pex_protocol/routed_timeout/routed_timeout.dat",
+      "sha256": "1bb15cd2ec35164adc246fa59ab2351bb1e4088df6c56652ccbc7246fce84ca0"
+    },
+    "raw": {
+      "path": "build/routed_tdc/vernier13_v6/pex_protocol/routed_timeout/routed_timeout.raw",
+      "sha256": "102e3b06aca16501184ade513f7f5d0d02e886907f1d89ae4d2299bb79c2db01"
+    }
+  }
+}

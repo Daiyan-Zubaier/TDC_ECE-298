@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""Report figures from saved ngspice tables only; historical figures stay separate."""
+"""Report figures from saved ngspice tables only."""
 import csv
 import json
-from pathlib import Path
-import shutil
 import xml.etree.ElementTree as ET
 import numpy as np
 import matplotlib
@@ -56,7 +54,7 @@ def main():
     m = manifest()
     results = []
     stale = []
-    for p in sorted((ROOT / "build/simulations").glob(" */result.json")):
+    for p in sorted((ROOT / "build/simulations").glob("*/result.json")):
         r = json.loads(p.read_text())
         if (
             r["circuits"] != m["artifacts"]
@@ -64,11 +62,7 @@ def main():
         ):
             stale.append(r["name"])
             continue
-        if (
-            r["status"] == "PASS"
-            and not r["metadata"].get("diagnostic")
-            and r["name"] not in ("vcd_gear_check", "system_klu")
-        ):
+        if r["status"] == "PASS" and not r["metadata"].get("diagnostic"):
             results.append(r)
     if not results:
         raise SystemExit(
@@ -282,7 +276,7 @@ def main():
                 )
             # Report brackets only if each transition was observed without bubbles.
             thresholds = []
-            for code in range(1, 10 if kind == "fine" else 17):
+            for code in range(1, (FINE_STAGES if kind == "fine" else 16) + 1):
                 below = [
                     r["metadata"]["interval_ns"]
                     for r in points
@@ -358,7 +352,7 @@ def main():
             plt.close(fig)
         # DNL/INL only when all interior edges exist and the bracket is fine enough.
         for corner, edges in bins.items():
-            if len(edges) != (9 if kind == "fine" else 16):
+            if len(edges) != (FINE_STAGES if kind == "fine" else 16):
                 continue
             lo = np.array([e["lower_ns"] for e in edges])
             hi = np.array([e["upper_ns"] for e in edges])
@@ -649,7 +643,7 @@ def main():
         "source_manifest": m["sources"],
         "electrical_environment": electrical_environment,
         "figures": figures,
-        "physical": "NOT VALIDATED: no current routed/extracted/DRC/LVS evidence",
+        "physical": "Prelayout report. See the project README for routed results.",
     }
     (OUT / "summary.json").write_text(json.dumps(record, indent=2) + "\n")
     lines = [
@@ -657,7 +651,7 @@ def main():
         "",
         f'{len(results)} current transistor simulations. RTL: {status["rtl"]}; mapped functional: {status["mapped"]}.',
         "",
-        "Plots labeled HOST REPLAY or HOST CALCULATION are calculations on saved electrical samples. Other electrical plots are prelayout GF180 transistor results. Digital protocol tests use an explicit voltage-delay surrogate. Current placement/CTS is preliminary; there is no routed/extracted/DRC/LVS signoff.",
+        "Plots labeled HOST REPLAY or HOST CALCULATION are calculations on saved electrical samples. Other electrical plots are prelayout GF180 transistor results. Digital protocol tests use an explicit voltage-delay surrogate. See the project README for the routed results.",
         "",
         "Numerical measurements and plotted waveform arrays are in `data/`; complete decks/logs/raw files remain in `build/simulations/`. Bin markers summarize measured bounds; quick grids may be insufficient for DNL/INL.",
         "",

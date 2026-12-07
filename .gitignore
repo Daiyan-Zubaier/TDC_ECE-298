@@ -70,9 +70,6 @@ venv/
 
 # Layout experiments
 /layout/tdc_vcd/work/
-/layout/practice/**/*.gds
-/layout/practice/**/*_before_*.mag
-/layout/practice/**/*_extracted.spice
 
 # Generated routing diagnostics
 /layout/routed/final/diagnostics/
@@ -105,3 +102,6 @@ venv/
 src/runs/*
 
 /reports/
+
+# Tiny Tapeout PDF compiler intermediate
+/docs/doc.typ

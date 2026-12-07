@@ -6,6 +6,7 @@ on:
 
 jobs:
   docs:
+    name: Build Tiny Tapeout datasheet
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout repo
@@ -15,3 +16,5 @@ jobs:
 
       - name: Build docs
         uses: TinyTapeout/tt-gds-action/docs@ttgf26c
+        with:
+          pdk: gf180mcuD

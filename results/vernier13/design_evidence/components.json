@@ -1,0 +1,1467 @@
+[
+  {
+    "name": "coarse_counter",
+    "status": "PASS",
+    "classification": "transistor-level prelayout",
+    "verification_sources": {
+      "scripts/benches.py": "ea3427d98caeb21b4b28ba9c61cbf8f56765ee125c90c6cf8eeb436b5bc0db8d",
+      "scripts/simulate.py": "73157a2651b217b37d1f2e6e45857aa4d760a24053ab86f9d95e35dd5945eecc",
+      "scripts/characterize.py": "51bae8297c718125ffac496ceb7ad430951ec4ee4bca11eb22a57923510d8d72"
+    },
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "max_step_ns": 0.1,
+    "cached_simulation": false,
+    "pdk_models": {
+      "design.ngspice": "091cb530bf85160a1f07878fb81f789ca367d018991c8ab41a584cd1a85c6692",
+      "sm141064.ngspice": "677822db50bf8968f77854bb455006ac5c245deb46ecfc8b352934e752135c46",
+      "sm141064_mim.ngspice": "b7918b5ad4f4dad0ce5cb2fc08114e25b10ff5f9f827754334bb0bdfe2a89767",
+      "smbb000149.ngspice": "d7cd3f1fbef1793688241288b087b090984995736d1b87f43bc3e433f8485ebe"
+    },
+    "simulator_sha256": "5933c7b3ed3176a183b18ea4b44d7a250200a289a3161a96abbb6c4722269b04",
+    "elapsed_s": 3.375112661997264,
+    "metadata": {},
+    "measurements": {
+      "reset_0": 5.607634e-07,
+      "reset_1": 1.210432e-07,
+      "reset_2": 1.758563e-07,
+      "reset_3": 2.694415e-07,
+      "fall_1_0": 3.300061,
+      "fall_1_1": 2.003663e-05,
+      "fall_1_2": 1.013401e-07,
+      "fall_1_3": -9.300445e-08,
+      "rise_hold_1_0": 3.30001,
+      "rise_hold_1_1": 5.418239e-06,
+      "rise_hold_1_2": 6.799434e-07,
+      "rise_hold_1_3": 1.017442e-06,
+      "fall_2_0": 1.530968e-06,
+      "fall_2_1": 3.29999,
+      "fall_2_2": -2.417319e-07,
+      "fall_2_3": 1.990357e-08,
+      "rise_hold_2_0": 2.041551e-06,
+      "rise_hold_2_1": 3.300003,
+      "rise_hold_2_2": 6.564732e-07,
+      "rise_hold_2_3": 1.035804e-06,
+      "fall_3_0": 3.300029,
+      "fall_3_1": 3.300062,
+      "fall_3_2": 6.766866e-06,
+      "fall_3_3": 7.485968e-08,
+      "rise_hold_3_0": 3.300005,
+      "rise_hold_3_1": 3.300012,
+      "rise_hold_3_2": 3.870059e-06,
+      "rise_hold_3_3": 8.656503e-07,
+      "fall_4_0": 3.280411e-07,
+      "fall_4_1": -7.179662e-06,
+      "fall_4_2": 3.300024,
+      "fall_4_3": 4.41191e-08,
+      "rise_hold_4_0": 2.043727e-06,
+      "rise_hold_4_1": -5.879324e-07,
+      "rise_hold_4_2": 3.300005,
+      "rise_hold_4_3": 1.033353e-06,
+      "fall_5_0": 3.300065,
+      "fall_5_1": 1.535749e-05,
+      "fall_5_2": 3.300003,
+      "fall_5_3": 5.582367e-08,
+      "rise_hold_5_0": 3.30001,
+      "rise_hold_5_1": 5.513982e-06,
+      "rise_hold_5_2": 3.300002,
+      "rise_hold_5_3": 1.037056e-06,
+      "fall_6_0": 1.095786e-07,
+      "fall_6_1": 3.300024,
+      "fall_6_2": 3.300001,
+      "fall_6_3": 3.751621e-08,
+      "rise_hold_6_0": 1.309628e-06,
+      "rise_hold_6_1": 3.300005,
+      "rise_hold_6_2": 3.300001,
+      "rise_hold_6_3": 8.457775e-07,
+      "fall_7_0": 3.300024,
+      "fall_7_1": 3.300003,
+      "fall_7_2": 3.299956,
+      "fall_7_3": 9.189096e-06,
+      "rise_hold_7_0": 3.3,
+      "rise_hold_7_1": 3.3,
+      "rise_hold_7_2": 3.3,
+      "rise_hold_7_3": 6.048367e-06,
+      "fall_8_0": 9.602524e-06,
+      "fall_8_1": -1.843345e-06,
+      "fall_8_2": 3.641352e-06,
+      "fall_8_3": 3.299981,
+      "rise_hold_8_0": 2.036796e-06,
+      "rise_hold_8_1": -6.043326e-07,
+      "rise_hold_8_2": -4.14919e-07,
+      "rise_hold_8_3": 3.3,
+      "fall_9_0": 3.300098,
+      "fall_9_1": 1.011273e-05,
+      "fall_9_2": -1.505291e-07,
+      "fall_9_3": 3.3,
+      "rise_hold_9_0": 3.30001,
+      "rise_hold_9_1": 5.497719e-06,
+      "rise_hold_9_2": 3.587926e-07,
+      "rise_hold_9_3": 3.3,
+      "fall_10_0": 1.653343e-06,
+      "fall_10_1": 3.29999,
+      "fall_10_2": -4.588448e-07,
+      "fall_10_3": 3.300001,
+      "rise_hold_10_0": 2.042966e-06,
+      "rise_hold_10_1": 3.300002,
+      "rise_hold_10_2": 4.349175e-07,
+      "rise_hold_10_3": 3.3,
+      "fall_11_0": 3.300067,
+      "fall_11_1": 3.300074,
+      "fall_11_2": 9.699199e-06,
+      "fall_11_3": 3.3,
+      "rise_hold_11_0": 3.300005,
+      "rise_hold_11_1": 3.300012,
+      "rise_hold_11_2": 2.260945e-06,
+      "rise_hold_11_3": 3.3,
+      "fall_12_0": 4.48966e-06,
+      "fall_12_1": -4.650103e-06,
+      "fall_12_2": 3.299996,
+      "fall_12_3": 3.300001,
+      "rise_hold_12_0": 2.045429e-06,
+      "rise_hold_12_1": -5.839511e-07,
+      "rise_hold_12_2": 3.300005,
+      "rise_hold_12_3": 3.3,
+      "fall_13_0": 3.300097,
+      "fall_13_1": 1.013214e-05,
+      "fall_13_2": 3.300003,
+      "fall_13_3": 3.3,
+      "rise_hold_13_0": 3.30001,
+      "rise_hold_13_1": 5.51506e-06,
+      "rise_hold_13_2": 3.300002,
+      "rise_hold_13_3": 3.3,
+      "fall_14_0": 2.319442e-06,
+      "fall_14_1": 3.299999,
+      "fall_14_2": 3.299978,
+      "fall_14_3": 3.3,
+      "rise_hold_14_0": 2.054825e-06,
+      "rise_hold_14_1": 3.300005,
+      "rise_hold_14_2": 3.300001,
+      "rise_hold_14_3": 3.3,
+      "fall_15_0": 3.300025,
+      "fall_15_1": 3.299999,
+      "fall_15_2": 3.299955,
+      "fall_15_3": 3.299953,
+      "rise_hold_15_0": 3.299999,
+      "rise_hold_15_1": 3.3,
+      "rise_hold_15_2": 3.3,
+      "rise_hold_15_3": 3.3,
+      "fall_16_0": 1.075399e-05,
+      "fall_16_1": -4.693783e-07,
+      "fall_16_2": 5.387662e-06,
+      "fall_16_3": -1.05213e-06,
+      "rise_hold_16_0": 1.981197e-06,
+      "rise_hold_16_1": -5.927295e-07,
+      "rise_hold_16_2": -4.10355e-07,
+      "rise_hold_16_3": -5.900401e-08,
+      "disabled_0": 3.300009,
+      "disabled_1": -7.769673e-07,
+      "disabled_2": -3.029158e-07,
+      "disabled_3": -4.697261e-07,
+      "asynchronous_reset_0": -4.167012e-06,
+      "asynchronous_reset_1": -1.49176e-07,
+      "asynchronous_reset_2": 2.410495e-07,
+      "asynchronous_reset_3": 4.469774e-07
+    },
+    "checks": [
+      {
+        "name": "reset",
+        "width": 4,
+        "expected": 0
+      },
+      {
+        "name": "fall_1",
+        "width": 4,
+        "expected": 1
+      },
+      {
+        "name": "rise_hold_1",
+        "width": 4,
+        "expected": 1
+      },
+      {
+        "name": "fall_2",
+        "width": 4,
+        "expected": 2
+      },
+      {
+        "name": "rise_hold_2",
+        "width": 4,
+        "expected": 2
+      },
+      {
+        "name": "fall_3",
+        "width": 4,
+        "expected": 3
+      },
+      {
+        "name": "rise_hold_3",
+        "width": 4,
+        "expected": 3
+      },
+      {
+        "name": "fall_4",
+        "width": 4,
+        "expected": 4
+      },
+      {
+        "name": "rise_hold_4",
+        "width": 4,
+        "expected": 4
+      },
+      {
+        "name": "fall_5",
+        "width": 4,
+        "expected": 5
+      },
+      {
+        "name": "rise_hold_5",
+        "width": 4,
+        "expected": 5
+      },
+      {
+        "name": "fall_6",
+        "width": 4,
+        "expected": 6
+      },
+      {
+        "name": "rise_hold_6",
+        "width": 4,
+        "expected": 6
+      },
+      {
+        "name": "fall_7",
+        "width": 4,
+        "expected": 7
+      },
+      {
+        "name": "rise_hold_7",
+        "width": 4,
+        "expected": 7
+      },
+      {
+        "name": "fall_8",
+        "width": 4,
+        "expected": 8
+      },
+      {
+        "name": "rise_hold_8",
+        "width": 4,
+        "expected": 8
+      },
+      {
+        "name": "fall_9",
+        "width": 4,
+        "expected": 9
+      },
+      {
+        "name": "rise_hold_9",
+        "width": 4,
+        "expected": 9
+      },
+      {
+        "name": "fall_10",
+        "width": 4,
+        "expected": 10
+      },
+      {
+        "name": "rise_hold_10",
+        "width": 4,
+        "expected": 10
+      },
+      {
+        "name": "fall_11",
+        "width": 4,
+        "expected": 11
+      },
+      {
+        "name": "rise_hold_11",
+        "width": 4,
+        "expected": 11
+      },
+      {
+        "name": "fall_12",
+        "width": 4,
+        "expected": 12
+      },
+      {
+        "name": "rise_hold_12",
+        "width": 4,
+        "expected": 12
+      },
+      {
+        "name": "fall_13",
+        "width": 4,
+        "expected": 13
+      },
+      {
+        "name": "rise_hold_13",
+        "width": 4,
+        "expected": 13
+      },
+      {
+        "name": "fall_14",
+        "width": 4,
+        "expected": 14
+      },
+      {
+        "name": "rise_hold_14",
+        "width": 4,
+        "expected": 14
+      },
+      {
+        "name": "fall_15",
+        "width": 4,
+        "expected": 15
+      },
+      {
+        "name": "rise_hold_15",
+        "width": 4,
+        "expected": 15
+      },
+      {
+        "name": "fall_16",
+        "width": 4,
+        "expected": 0
+      },
+      {
+        "name": "rise_hold_16",
+        "width": 4,
+        "expected": 0
+      },
+      {
+        "name": "disabled",
+        "width": 4,
+        "expected": 1
+      },
+      {
+        "name": "asynchronous_reset",
+        "width": 4,
+        "expected": 0
+      }
+    ],
+    "sources": {
+      "info.yaml": "a7953490516271c8f7f356ffdcb31836b18f506dcdce07a73fd9a464389a6a5d",
+      "scripts/project.py": "b75a743553ea01c712ab110d68402174479231fcc09f2217ad851e08537c1480",
+      "scripts/synthesize.py": "fa97ee4c6ec0c085323ed50fe869dd470ff94319c698cf86f8feb0900d0499b3",
+      "src/fine_encoder.v": "67c1eae2a6353ceea2582b8cd60c5a6eff2f89a342e0a6a13e6304d4cccacffd",
+      "src/project.v": "ff742e24c5016208b4e90185b9a362dfb715cb47e94a9b445a3faf17b918e3c1",
+      "src/tdc_coarse_counter.v": "5832a971b3d35cdf51c87f1717ee56d477b866adfcb7a7e2b2ad065f5ab9806d",
+      "src/tdc_controller.v": "7e7b762958b12e1a352491b6742e885b8a95858f7da630aed48dd2092b487387",
+      "src/tdc_decode.v": "158799c5c0e7ba5ee76ec5d150b07943f791bf7e13c66502e2793b409c199b3d",
+      "src/tdc_frontend.v": "048772e87a58f8f2f92ae3f6b5a43c3efc65e6454b5d5b6738315a19e4a6ff6d",
+      "src/tdc_medium.v": "3b2d5cdffd309b8167c666b209a9ee3cd437d0f35a6d3f7f1e3ab737f1e9ef2d",
+      "src/tdc_vcd.v": "2c88da1c744e68df3152be805e9f4f0837caa6f8e38948ef73e989bc2eb9ca60",
+      "src/tdc_vernier.v": "9aa646b3d234910b214656e0cf2f419c7b3f51f5d228858db714d1d8a503928e",
+      "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
+    },
+    "circuits": {
+      "synth/fine_encoder.spice": "d97490f19df3ef12cd4526318154ab689a6b2acc733aef123910de05bc9594e1",
+      "synth/tdc_bundle.spice": "f7d0be10e29e6a2bfdb5993849efe05d49477fbc4724f4364fd1b6d2d85559c6",
+      "synth/tdc_coarse_counter.spice": "624c7b231510cd8d9c721bf1bbe700d9b77cac60e0bca2e28d3c69eaac5b60c0",
+      "synth/tdc_frontend.spice": "92dd2876a7ec29a4f7ab14eef3824edb0a3eaf889457f2ecab0507fda9a08d01",
+      "synth/tdc_medium.spice": "2e3408d90f8ce5ee3dbbd3229c226f706ffec1020b354cc083179e99c42e61be",
+      "synth/tdc_vcd.spice": "9e9165fe4738c0729d49d990d73873813f4ce75c0bc57d4ae183658c62ee7892",
+      "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
+      "synth/tdc_vernier.spice": "3b3890a6efae44c7a62a3f9275778ec28897066322280e37e411565da008c87f",
+      "synth/therm_encoder.spice": "3fa37d4ff2bc6d14220a30998ef0c658936eb802f2339495c18bc6f19b65f567",
+      "synth/tt_um_tdc.spice": "fe7224ad2f2a731874f90092ddb868dd978cd550f307db0dc2905348c3dc6d26",
+      "synth/tt_um_tdc_syn.v": "8e61c0fe5122478e1110dd0cfa460225a67dd74b8b6ccf2c1c8272d66667d50d"
+    },
+    "pdk": {
+      "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
+      "spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+      "verilog/gf180mcu_fd_sc_mcu7t5v0.v": "9a21c5f98200acfe77d8ba52067164e0802284dc1c1e117f0e64fb6ac42eb64b"
+    },
+    "deck_sha256": "07f13d469798db12ee84fde60a9111d39ad2a807c337a8c9636034b87c7f0ff6",
+    "ngspice": [
+      "** ngspice-42 : Circuit level simulation program",
+      "** Compiled with KLU Direct Linear Solver",
+      "** The U. C. Berkeley CAD Group"
+    ],
+    "raw": {
+      "path": "build/simulations/coarse_counter/coarse_counter.raw",
+      "sha256": "e212c96cdc6806614d090df5c51de0419677b0ab919c020ce1f802398d1469ea"
+    },
+    "dat": {
+      "path": "build/simulations/coarse_counter/coarse_counter.dat",
+      "sha256": "32c46a2b0c29cdbdb3f19943902112dd31895464bf6af0c0451ac9f3bd146366"
+    }
+  },
+  {
+    "name": "demo",
+    "status": "PASS",
+    "classification": "transistor-level prelayout",
+    "verification_sources": {
+      "scripts/benches.py": "ea3427d98caeb21b4b28ba9c61cbf8f56765ee125c90c6cf8eeb436b5bc0db8d",
+      "scripts/simulate.py": "73157a2651b217b37d1f2e6e45857aa4d760a24053ab86f9d95e35dd5945eecc",
+      "scripts/characterize.py": "51bae8297c718125ffac496ceb7ad430951ec4ee4bca11eb22a57923510d8d72"
+    },
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "max_step_ns": 0.005,
+    "cached_simulation": false,
+    "pdk_models": {
+      "design.ngspice": "091cb530bf85160a1f07878fb81f789ca367d018991c8ab41a584cd1a85c6692",
+      "sm141064.ngspice": "677822db50bf8968f77854bb455006ac5c245deb46ecfc8b352934e752135c46",
+      "sm141064_mim.ngspice": "b7918b5ad4f4dad0ce5cb2fc08114e25b10ff5f9f827754334bb0bdfe2a89767",
+      "smbb000149.ngspice": "d7cd3f1fbef1793688241288b087b090984995736d1b87f43bc3e433f8485ebe"
+    },
+    "simulator_sha256": "5933c7b3ed3176a183b18ea4b44d7a250200a289a3161a96abbb6c4722269b04",
+    "elapsed_s": 56.44771278699773,
+    "metadata": {
+      "vctrl": 2.8,
+      "kind": "demo",
+      "integration": "gear2"
+    },
+    "measurements": {
+      "fine_0": 1.207102e-08,
+      "fine_1": 1.039773e-08,
+      "fine_2": 9.875924e-09,
+      "fine_3": 1.038453e-08,
+      "fine_4": -4.21309e-07,
+      "fine_5": 2.20793e-07,
+      "fine_6": 3.299998,
+      "fine_7": 3.3,
+      "fine_8": 3.299999,
+      "fine_9": 3.299997,
+      "fine_10": 3.299997,
+      "fine_11": 3.3,
+      "fine_12": 3.300001,
+      "code_0": 3.289661e-06,
+      "code_1": 3.299994,
+      "code_2": 3.3,
+      "code_3": 4.388492e-08,
+      "overflow": 4.728323e-06,
+      "bubble": 1.703197e-07,
+      "delay": 9.431811e-10,
+      "rise": 1.144789e-10,
+      "fall": 7.586971e-11,
+      "high": 3.3,
+      "low": 1.039831e-08
+    },
+    "checks": [],
+    "sources": {
+      "info.yaml": "a7953490516271c8f7f356ffdcb31836b18f506dcdce07a73fd9a464389a6a5d",
+      "scripts/project.py": "b75a743553ea01c712ab110d68402174479231fcc09f2217ad851e08537c1480",
+      "scripts/synthesize.py": "fa97ee4c6ec0c085323ed50fe869dd470ff94319c698cf86f8feb0900d0499b3",
+      "src/fine_encoder.v": "67c1eae2a6353ceea2582b8cd60c5a6eff2f89a342e0a6a13e6304d4cccacffd",
+      "src/project.v": "ff742e24c5016208b4e90185b9a362dfb715cb47e94a9b445a3faf17b918e3c1",
+      "src/tdc_coarse_counter.v": "5832a971b3d35cdf51c87f1717ee56d477b866adfcb7a7e2b2ad065f5ab9806d",
+      "src/tdc_controller.v": "7e7b762958b12e1a352491b6742e885b8a95858f7da630aed48dd2092b487387",
+      "src/tdc_decode.v": "158799c5c0e7ba5ee76ec5d150b07943f791bf7e13c66502e2793b409c199b3d",
+      "src/tdc_frontend.v": "048772e87a58f8f2f92ae3f6b5a43c3efc65e6454b5d5b6738315a19e4a6ff6d",
+      "src/tdc_medium.v": "3b2d5cdffd309b8167c666b209a9ee3cd437d0f35a6d3f7f1e3ab737f1e9ef2d",
+      "src/tdc_vcd.v": "2c88da1c744e68df3152be805e9f4f0837caa6f8e38948ef73e989bc2eb9ca60",
+      "src/tdc_vernier.v": "9aa646b3d234910b214656e0cf2f419c7b3f51f5d228858db714d1d8a503928e",
+      "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
+    },
+    "circuits": {
+      "synth/fine_encoder.spice": "d97490f19df3ef12cd4526318154ab689a6b2acc733aef123910de05bc9594e1",
+      "synth/tdc_bundle.spice": "f7d0be10e29e6a2bfdb5993849efe05d49477fbc4724f4364fd1b6d2d85559c6",
+      "synth/tdc_coarse_counter.spice": "624c7b231510cd8d9c721bf1bbe700d9b77cac60e0bca2e28d3c69eaac5b60c0",
+      "synth/tdc_frontend.spice": "92dd2876a7ec29a4f7ab14eef3824edb0a3eaf889457f2ecab0507fda9a08d01",
+      "synth/tdc_medium.spice": "2e3408d90f8ce5ee3dbbd3229c226f706ffec1020b354cc083179e99c42e61be",
+      "synth/tdc_vcd.spice": "9e9165fe4738c0729d49d990d73873813f4ce75c0bc57d4ae183658c62ee7892",
+      "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
+      "synth/tdc_vernier.spice": "3b3890a6efae44c7a62a3f9275778ec28897066322280e37e411565da008c87f",
+      "synth/therm_encoder.spice": "3fa37d4ff2bc6d14220a30998ef0c658936eb802f2339495c18bc6f19b65f567",
+      "synth/tt_um_tdc.spice": "fe7224ad2f2a731874f90092ddb868dd978cd550f307db0dc2905348c3dc6d26",
+      "synth/tt_um_tdc_syn.v": "8e61c0fe5122478e1110dd0cfa460225a67dd74b8b6ccf2c1c8272d66667d50d"
+    },
+    "pdk": {
+      "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
+      "spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+      "verilog/gf180mcu_fd_sc_mcu7t5v0.v": "9a21c5f98200acfe77d8ba52067164e0802284dc1c1e117f0e64fb6ac42eb64b"
+    },
+    "deck_sha256": "1252a62f63848a1e682681e537bc4f0612d80d23f6b395afe48526008bc44397",
+    "ngspice": [
+      "** ngspice-42 : Circuit level simulation program",
+      "** Compiled with KLU Direct Linear Solver",
+      "** The U. C. Berkeley CAD Group"
+    ],
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "code": 6,
+    "overflow": 0,
+    "bubble": 0,
+    "invalid": false,
+    "current_windows_ns": {
+      "idle": [
+        85,
+        95
+      ],
+      "high": [
+        40,
+        55
+      ]
+    },
+    "core_energy_j": 1.4469407384657995e-11,
+    "control_energy_j": 1.9992614749400222e-13,
+    "energy_window_ns": [
+      4,
+      90
+    ],
+    "control_peak_draw_a": 8.379272259576042e-05,
+    "control_peak_return_a": 2.242564650247731e-05,
+    "core_idle_a": 1.6595441746925444e-08,
+    "core_high_a": 2.265257778637941e-08,
+    "raw": {
+      "path": "build/simulations/demo/demo.raw",
+      "sha256": "2119e1c471c9f09ef6292d05cbbd549b76243dc2886d5a5f64faa1710e3bb4c5"
+    },
+    "dat": {
+      "path": "build/simulations/demo/demo.dat",
+      "sha256": "d7aab94c02a3049ae49f0a2f019f7a31791b6449ac933f6baaaad7e31ea004fc"
+    }
+  },
+  {
+    "name": "encoders",
+    "status": "PASS",
+    "classification": "transistor-level prelayout",
+    "verification_sources": {
+      "scripts/benches.py": "ea3427d98caeb21b4b28ba9c61cbf8f56765ee125c90c6cf8eeb436b5bc0db8d",
+      "scripts/simulate.py": "73157a2651b217b37d1f2e6e45857aa4d760a24053ab86f9d95e35dd5945eecc",
+      "scripts/characterize.py": "51bae8297c718125ffac496ceb7ad430951ec4ee4bca11eb22a57923510d8d72"
+    },
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "max_step_ns": 0.1,
+    "cached_simulation": false,
+    "pdk_models": {
+      "design.ngspice": "091cb530bf85160a1f07878fb81f789ca367d018991c8ab41a584cd1a85c6692",
+      "sm141064.ngspice": "677822db50bf8968f77854bb455006ac5c245deb46ecfc8b352934e752135c46",
+      "sm141064_mim.ngspice": "b7918b5ad4f4dad0ce5cb2fc08114e25b10ff5f9f827754334bb0bdfe2a89767",
+      "smbb000149.ngspice": "d7cd3f1fbef1793688241288b087b090984995736d1b87f43bc3e433f8485ebe"
+    },
+    "simulator_sha256": "5933c7b3ed3176a183b18ea4b44d7a250200a289a3161a96abbb6c4722269b04",
+    "elapsed_s": 22.304486924003868,
+    "metadata": {},
+    "measurements": {
+      "m_pattern0_0": 3.981878e-08,
+      "m_pattern0_1": 6.741588e-08,
+      "m_pattern0_2": 3.981878e-08,
+      "m_pattern0_3": 4.14765e-08,
+      "m_pattern0_4": 5.648638e-09,
+      "m_pattern0_5": 1.649613e-07,
+      "f_pattern0_0": 1.115697e-05,
+      "f_pattern0_1": 4.965003e-08,
+      "f_pattern0_2": -2.011019e-07,
+      "f_pattern0_3": 1.275903e-06,
+      "f_pattern0_4": 1.144162e-05,
+      "f_pattern0_5": 2.976938e-08,
+      "m_pattern1_0": 3.3,
+      "m_pattern1_1": 6.76674e-08,
+      "m_pattern1_2": 3.979933e-08,
+      "m_pattern1_3": 4.147288e-08,
+      "m_pattern1_4": 5.667695e-09,
+      "m_pattern1_5": 1.649998e-07,
+      "f_pattern1_0": 3.299968,
+      "f_pattern1_1": 4.374495e-08,
+      "f_pattern1_2": 4.189633e-08,
+      "f_pattern1_3": 2.811458e-06,
+      "f_pattern1_4": 3.881278e-06,
+      "f_pattern1_5": 1.776341e-07,
+      "m_pattern2_0": 1.239675e-05,
+      "m_pattern2_1": 3.3,
+      "m_pattern2_2": 3.981338e-08,
+      "m_pattern2_3": 4.078364e-08,
+      "m_pattern2_4": 5.801188e-09,
+      "m_pattern2_5": 1.634754e-07,
+      "f_pattern2_0": 1.160562e-05,
+      "f_pattern2_1": 3.3,
+      "f_pattern2_2": 4.216576e-08,
+      "f_pattern2_3": 1.91752e-06,
+      "f_pattern2_4": 6.847584e-06,
+      "f_pattern2_5": 1.683233e-07,
+      "m_pattern3_0": 3.3,
+      "m_pattern3_1": 3.3,
+      "m_pattern3_2": 3.977744e-08,
+      "m_pattern3_3": 4.146714e-08,
+      "m_pattern3_4": 5.648809e-09,
+      "m_pattern3_5": 1.645561e-07,
+      "f_pattern3_0": 3.3,
+      "f_pattern3_1": 3.3,
+      "f_pattern3_2": 4.167802e-08,
+      "f_pattern3_3": 1.454576e-06,
+      "f_pattern3_4": 3.22662e-06,
+      "f_pattern3_5": 1.66999e-07,
+      "m_pattern4_0": 1.36e-05,
+      "m_pattern4_1": 1.53498e-05,
+      "m_pattern4_2": 3.3,
+      "m_pattern4_3": 4.259059e-08,
+      "m_pattern4_4": 6.285442e-09,
+      "m_pattern4_5": 1.590383e-07,
+      "f_pattern4_0": 3.250084e-08,
+      "f_pattern4_1": 1.493442e-05,
+      "f_pattern4_2": 3.299994,
+      "f_pattern4_3": 1.554012e-05,
+      "f_pattern4_4": 1.787543e-05,
+      "f_pattern4_5": 1.882669e-07,
+      "m_pattern5_0": 3.3,
+      "m_pattern5_1": 4.736846e-06,
+      "m_pattern5_2": 3.3,
+      "m_pattern5_3": 4.147997e-08,
+      "m_pattern5_4": 5.55127e-09,
+      "m_pattern5_5": 1.647507e-07,
+      "f_pattern5_0": 3.299975,
+      "f_pattern5_1": 4.666611e-06,
+      "f_pattern5_2": 3.299995,
+      "f_pattern5_3": 5.112273e-06,
+      "f_pattern5_4": 6.561601e-06,
+      "f_pattern5_5": 1.676909e-07,
+      "m_pattern6_0": 1.136451e-05,
+      "m_pattern6_1": 3.3,
+      "m_pattern6_2": 3.3,
+      "m_pattern6_3": 4.149551e-08,
+      "m_pattern6_4": 5.631054e-09,
+      "m_pattern6_5": 1.646749e-07,
+      "f_pattern6_0": 1.109881e-05,
+      "f_pattern6_1": 3.3,
+      "f_pattern6_2": 3.3,
+      "f_pattern6_3": 9.946179e-08,
+      "f_pattern6_4": 4.102901e-06,
+      "f_pattern6_5": 1.662492e-07,
+      "m_pattern7_0": 3.3,
+      "m_pattern7_1": 3.3,
+      "m_pattern7_2": 3.3,
+      "m_pattern7_3": 4.147259e-08,
+      "m_pattern7_4": 5.663903e-09,
+      "m_pattern7_5": 1.649604e-07,
+      "f_pattern7_0": 3.299972,
+      "f_pattern7_1": 3.3,
+      "f_pattern7_2": 3.3,
+      "f_pattern7_3": 4.499027e-08,
+      "f_pattern7_4": 2.996826e-06,
+      "f_pattern7_5": 1.835304e-07,
+      "m_pattern8_0": 1.212147e-05,
+      "m_pattern8_1": 1.360256e-05,
+      "m_pattern8_2": 1.214809e-05,
+      "m_pattern8_3": 3.299993,
+      "m_pattern8_4": 4.902129e-06,
+      "m_pattern8_5": 1.649342e-07,
+      "f_pattern8_0": 1.107065e-05,
+      "f_pattern8_1": 1.223171e-08,
+      "f_pattern8_2": 1.152484e-05,
+      "f_pattern8_3": 3.3,
+      "f_pattern8_4": 6.242154e-05,
+      "f_pattern8_5": 1.678412e-07,
+      "m_pattern9_0": 3.3,
+      "m_pattern9_1": 4.54632e-06,
+      "m_pattern9_2": 3.887701e-06,
+      "m_pattern9_3": 3.299996,
+      "m_pattern9_4": 1.75646e-06,
+      "m_pattern9_5": 1.649522e-07,
+      "f_pattern9_0": 3.299975,
+      "f_pattern9_1": 1.30947e-05,
+      "f_pattern9_2": 3.816901e-06,
+      "f_pattern9_3": 3.3,
+      "f_pattern9_4": 1.960613e-05,
+      "f_pattern9_5": 1.639665e-07,
+      "m_pattern10_0": 1.160165e-05,
+      "m_pattern10_1": 3.3,
+      "m_pattern10_2": 2.294834e-06,
+      "m_pattern10_3": 3.299997,
+      "m_pattern10_4": 1.593755e-06,
+      "m_pattern10_5": 1.662666e-07,
+      "f_pattern10_0": 1.10504e-05,
+      "f_pattern10_1": 3.3,
+      "f_pattern10_2": 2.270446e-06,
+      "f_pattern10_3": 3.3,
+      "f_pattern10_4": 1.138534e-05,
+      "f_pattern10_5": 1.650385e-07,
+      "m_pattern11_0": 3.3,
+      "m_pattern11_1": 3.3,
+      "m_pattern11_2": 1.627225e-06,
+      "m_pattern11_3": 3.299998,
+      "m_pattern11_4": 1.143194e-06,
+      "m_pattern11_5": 1.647636e-07,
+      "f_pattern11_0": 3.3,
+      "f_pattern11_1": 3.299976,
+      "f_pattern11_2": 9.746767e-06,
+      "f_pattern11_3": 3.299976,
+      "f_pattern11_4": 7.933792e-06,
+      "f_pattern11_5": 1.715844e-07,
+      "m_pattern12_0": 1.109516e-05,
+      "m_pattern12_1": 1.2881e-05,
+      "m_pattern12_2": 3.3,
+      "m_pattern12_3": 3.299998,
+      "m_pattern12_4": 1.780355e-06,
+      "m_pattern12_5": 2.098409e-07,
+      "f_pattern12_0": 1.043407e-05,
+      "f_pattern12_1": 5.599344e-08,
+      "f_pattern12_2": 3.3,
+      "f_pattern12_3": 3.3,
+      "f_pattern12_4": 6.082963e-06,
+      "f_pattern12_5": 1.671107e-07,
+      "m_pattern13_0": 3.3,
+      "m_pattern13_1": 4.45557e-06,
+      "m_pattern13_2": 3.3,
+      "m_pattern13_3": 3.299999,
+      "m_pattern13_4": 1.460003e-06,
+      "m_pattern13_5": 1.596563e-07,
+      "f_pattern13_0": 3.299969,
+      "f_pattern13_1": 1.549016e-08,
+      "f_pattern13_2": 3.3,
+      "f_pattern13_3": 3.3,
+      "f_pattern13_4": 3.3,
+      "f_pattern13_5": 1.65557e-07,
+      "m_pattern14_0": 8.618758e-06,
+      "m_pattern14_1": 3.3,
+      "m_pattern14_2": 3.3,
+      "m_pattern14_3": 3.299999,
+      "m_pattern14_4": 1.239894e-06,
+      "m_pattern14_5": 1.642021e-07,
+      "f_pattern14_0": 3.299989,
+      "f_pattern14_1": 4.217605e-08,
+      "f_pattern14_2": 3.3,
+      "f_pattern14_3": 3.3,
+      "f_pattern14_4": 3.3,
+      "f_pattern14_5": 1.649612e-07,
+      "m_pattern15_0": 3.3,
+      "m_pattern15_1": 3.3,
+      "m_pattern15_2": 3.3,
+      "m_pattern15_3": 3.299999,
+      "m_pattern15_4": 1.083537e-06,
+      "m_pattern15_5": 1.655631e-07,
+      "f_pattern15_0": 3.299993,
+      "f_pattern15_1": 4.188071e-08,
+      "f_pattern15_2": 3.3,
+      "f_pattern15_3": 3.3,
+      "f_pattern15_4": 3.3,
+      "f_pattern15_5": 1.649613e-07,
+      "m_pattern16_0": -1.626338e-08,
+      "m_pattern16_1": 1.987702e-08,
+      "m_pattern16_2": 5.669153e-08,
+      "m_pattern16_3": 1.188092e-05,
+      "m_pattern16_4": 3.3,
+      "m_pattern16_5": 1.652275e-07,
+      "f_pattern16_0": 3.299995,
+      "f_pattern16_1": 4.174042e-08,
+      "f_pattern16_2": 3.3,
+      "f_pattern16_3": 3.3,
+      "f_pattern16_4": 3.3,
+      "f_pattern16_5": 1.649613e-07,
+      "m_pattern17_0": 1.342392e-05,
+      "m_pattern17_1": 3.3,
+      "m_pattern17_2": 9.585452e-06,
+      "m_pattern17_3": 3.80478e-08,
+      "m_pattern17_4": 3.480342e-09,
+      "m_pattern17_5": 3.3,
+      "f_pattern17_0": 1.104313e-05,
+      "f_pattern17_1": 1.255026e-05,
+      "f_pattern17_2": 9.994861e-06,
+      "f_pattern17_3": 3.3,
+      "f_pattern17_4": 6.927265e-06,
+      "f_pattern17_5": 3.3,
+      "m_pattern18_0": 1.011729e-05,
+      "m_pattern18_1": 4.410534e-08,
+      "m_pattern18_2": 1.18871e-05,
+      "m_pattern18_3": 3.300011,
+      "m_pattern18_4": 7.099554e-09,
+      "m_pattern18_5": 3.299999,
+      "f_pattern18_0": 1.167149e-05,
+      "f_pattern18_1": 3.299977,
+      "f_pattern18_2": 3.3,
+      "f_pattern18_3": 5.006526e-08,
+      "f_pattern18_4": 7.533525e-09,
+      "f_pattern18_5": 3.3,
+      "m_pattern19_0": -1.518085e-07,
+      "m_pattern19_1": 6.591215e-08,
+      "m_pattern19_2": 5.659054e-07,
+      "m_pattern19_3": 1.427466e-05,
+      "m_pattern19_4": 3.3,
+      "m_pattern19_5": 5.341662e-07,
+      "f_pattern19_0": 3.299999,
+      "f_pattern19_1": 7.792191e-08,
+      "f_pattern19_2": 3.3,
+      "f_pattern19_3": 3.3,
+      "f_pattern19_4": 3.3,
+      "f_pattern19_5": 1.155971e-06,
+      "m_pattern20_0": 1.438948e-05,
+      "m_pattern20_1": 1.451412e-05,
+      "m_pattern20_2": 1.119708e-05,
+      "m_pattern20_3": 1.662914e-07,
+      "m_pattern20_4": 1.861675e-08,
+      "m_pattern20_5": 2.40361e-07,
+      "f_pattern20_0": 1.11485e-05,
+      "f_pattern20_1": 5.399835e-08,
+      "f_pattern20_2": -2.204175e-07,
+      "f_pattern20_3": 2.244912e-06,
+      "f_pattern20_4": 1.144671e-05,
+      "f_pattern20_5": 1.266282e-08
+    },
+    "checks": [
+      {
+        "name": "m_pattern0",
+        "width": 6,
+        "expected": 0
+      },
+      {
+        "name": "f_pattern0",
+        "width": 6,
+        "expected": 0
+      },
+      {
+        "name": "m_pattern1",
+        "width": 6,
+        "expected": 1
+      },
+      {
+        "name": "f_pattern1",
+        "width": 6,
+        "expected": 1
+      },
+      {
+        "name": "m_pattern2",
+        "width": 6,
+        "expected": 2
+      },
+      {
+        "name": "f_pattern2",
+        "width": 6,
+        "expected": 2
+      },
+      {
+        "name": "m_pattern3",
+        "width": 6,
+        "expected": 3
+      },
+      {
+        "name": "f_pattern3",
+        "width": 6,
+        "expected": 3
+      },
+      {
+        "name": "m_pattern4",
+        "width": 6,
+        "expected": 4
+      },
+      {
+        "name": "f_pattern4",
+        "width": 6,
+        "expected": 4
+      },
+      {
+        "name": "m_pattern5",
+        "width": 6,
+        "expected": 5
+      },
+      {
+        "name": "f_pattern5",
+        "width": 6,
+        "expected": 5
+      },
+      {
+        "name": "m_pattern6",
+        "width": 6,
+        "expected": 6
+      },
+      {
+        "name": "f_pattern6",
+        "width": 6,
+        "expected": 6
+      },
+      {
+        "name": "m_pattern7",
+        "width": 6,
+        "expected": 7
+      },
+      {
+        "name": "f_pattern7",
+        "width": 6,
+        "expected": 7
+      },
+      {
+        "name": "m_pattern8",
+        "width": 6,
+        "expected": 8
+      },
+      {
+        "name": "f_pattern8",
+        "width": 6,
+        "expected": 8
+      },
+      {
+        "name": "m_pattern9",
+        "width": 6,
+        "expected": 9
+      },
+      {
+        "name": "f_pattern9",
+        "width": 6,
+        "expected": 9
+      },
+      {
+        "name": "m_pattern10",
+        "width": 6,
+        "expected": 10
+      },
+      {
+        "name": "f_pattern10",
+        "width": 6,
+        "expected": 10
+      },
+      {
+        "name": "m_pattern11",
+        "width": 6,
+        "expected": 11
+      },
+      {
+        "name": "f_pattern11",
+        "width": 6,
+        "expected": 11
+      },
+      {
+        "name": "m_pattern12",
+        "width": 6,
+        "expected": 12
+      },
+      {
+        "name": "f_pattern12",
+        "width": 6,
+        "expected": 12
+      },
+      {
+        "name": "m_pattern13",
+        "width": 6,
+        "expected": 13
+      },
+      {
+        "name": "f_pattern13",
+        "width": 6,
+        "expected": 29
+      },
+      {
+        "name": "m_pattern14",
+        "width": 6,
+        "expected": 14
+      },
+      {
+        "name": "f_pattern14",
+        "width": 6,
+        "expected": 29
+      },
+      {
+        "name": "m_pattern15",
+        "width": 6,
+        "expected": 15
+      },
+      {
+        "name": "f_pattern15",
+        "width": 6,
+        "expected": 29
+      },
+      {
+        "name": "m_pattern16",
+        "width": 6,
+        "expected": 16
+      },
+      {
+        "name": "f_pattern16",
+        "width": 6,
+        "expected": 29
+      },
+      {
+        "name": "m_pattern17",
+        "width": 6,
+        "expected": 34
+      },
+      {
+        "name": "f_pattern17",
+        "width": 6,
+        "expected": 40
+      },
+      {
+        "name": "m_pattern18",
+        "width": 6,
+        "expected": 40
+      },
+      {
+        "name": "f_pattern18",
+        "width": 6,
+        "expected": 38
+      },
+      {
+        "name": "m_pattern19",
+        "width": 6,
+        "expected": 16
+      },
+      {
+        "name": "f_pattern19",
+        "width": 6,
+        "expected": 29
+      },
+      {
+        "name": "m_pattern20",
+        "width": 6,
+        "expected": 0
+      },
+      {
+        "name": "f_pattern20",
+        "width": 6,
+        "expected": 0
+      }
+    ],
+    "sources": {
+      "info.yaml": "a7953490516271c8f7f356ffdcb31836b18f506dcdce07a73fd9a464389a6a5d",
+      "scripts/project.py": "b75a743553ea01c712ab110d68402174479231fcc09f2217ad851e08537c1480",
+      "scripts/synthesize.py": "fa97ee4c6ec0c085323ed50fe869dd470ff94319c698cf86f8feb0900d0499b3",
+      "src/fine_encoder.v": "67c1eae2a6353ceea2582b8cd60c5a6eff2f89a342e0a6a13e6304d4cccacffd",
+      "src/project.v": "ff742e24c5016208b4e90185b9a362dfb715cb47e94a9b445a3faf17b918e3c1",
+      "src/tdc_coarse_counter.v": "5832a971b3d35cdf51c87f1717ee56d477b866adfcb7a7e2b2ad065f5ab9806d",
+      "src/tdc_controller.v": "7e7b762958b12e1a352491b6742e885b8a95858f7da630aed48dd2092b487387",
+      "src/tdc_decode.v": "158799c5c0e7ba5ee76ec5d150b07943f791bf7e13c66502e2793b409c199b3d",
+      "src/tdc_frontend.v": "048772e87a58f8f2f92ae3f6b5a43c3efc65e6454b5d5b6738315a19e4a6ff6d",
+      "src/tdc_medium.v": "3b2d5cdffd309b8167c666b209a9ee3cd437d0f35a6d3f7f1e3ab737f1e9ef2d",
+      "src/tdc_vcd.v": "2c88da1c744e68df3152be805e9f4f0837caa6f8e38948ef73e989bc2eb9ca60",
+      "src/tdc_vernier.v": "9aa646b3d234910b214656e0cf2f419c7b3f51f5d228858db714d1d8a503928e",
+      "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
+    },
+    "circuits": {
+      "synth/fine_encoder.spice": "d97490f19df3ef12cd4526318154ab689a6b2acc733aef123910de05bc9594e1",
+      "synth/tdc_bundle.spice": "f7d0be10e29e6a2bfdb5993849efe05d49477fbc4724f4364fd1b6d2d85559c6",
+      "synth/tdc_coarse_counter.spice": "624c7b231510cd8d9c721bf1bbe700d9b77cac60e0bca2e28d3c69eaac5b60c0",
+      "synth/tdc_frontend.spice": "92dd2876a7ec29a4f7ab14eef3824edb0a3eaf889457f2ecab0507fda9a08d01",
+      "synth/tdc_medium.spice": "2e3408d90f8ce5ee3dbbd3229c226f706ffec1020b354cc083179e99c42e61be",
+      "synth/tdc_vcd.spice": "9e9165fe4738c0729d49d990d73873813f4ce75c0bc57d4ae183658c62ee7892",
+      "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
+      "synth/tdc_vernier.spice": "3b3890a6efae44c7a62a3f9275778ec28897066322280e37e411565da008c87f",
+      "synth/therm_encoder.spice": "3fa37d4ff2bc6d14220a30998ef0c658936eb802f2339495c18bc6f19b65f567",
+      "synth/tt_um_tdc.spice": "fe7224ad2f2a731874f90092ddb868dd978cd550f307db0dc2905348c3dc6d26",
+      "synth/tt_um_tdc_syn.v": "8e61c0fe5122478e1110dd0cfa460225a67dd74b8b6ccf2c1c8272d66667d50d"
+    },
+    "pdk": {
+      "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
+      "spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+      "verilog/gf180mcu_fd_sc_mcu7t5v0.v": "9a21c5f98200acfe77d8ba52067164e0802284dc1c1e117f0e64fb6ac42eb64b"
+    },
+    "deck_sha256": "5e34b4c7ee9879019335e999e12a30d53ead0df14d7e6c8fa44b98d0b25016f5",
+    "ngspice": [
+      "** ngspice-42 : Circuit level simulation program",
+      "** Compiled with KLU Direct Linear Solver",
+      "** The U. C. Berkeley CAD Group"
+    ],
+    "raw": {
+      "path": "build/simulations/encoders/encoders.raw",
+      "sha256": "ade20b97fdcdfec4c44d312907051717cf3a1d2c1e120aba2d0fa8ec5dc84c18"
+    },
+    "dat": {
+      "path": "build/simulations/encoders/encoders.dat",
+      "sha256": "625aac92555b589806ba0dc3879d691c6336e3e7c4ce3c769f72fda3cd862e71"
+    }
+  },
+  {
+    "name": "fine",
+    "status": "PASS",
+    "classification": "transistor-level prelayout",
+    "verification_sources": {
+      "scripts/benches.py": "ea3427d98caeb21b4b28ba9c61cbf8f56765ee125c90c6cf8eeb436b5bc0db8d",
+      "scripts/simulate.py": "73157a2651b217b37d1f2e6e45857aa4d760a24053ab86f9d95e35dd5945eecc",
+      "scripts/characterize.py": "51bae8297c718125ffac496ceb7ad430951ec4ee4bca11eb22a57923510d8d72"
+    },
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "max_step_ns": 0.005,
+    "cached_simulation": false,
+    "pdk_models": {
+      "design.ngspice": "091cb530bf85160a1f07878fb81f789ca367d018991c8ab41a584cd1a85c6692",
+      "sm141064.ngspice": "677822db50bf8968f77854bb455006ac5c245deb46ecfc8b352934e752135c46",
+      "sm141064_mim.ngspice": "b7918b5ad4f4dad0ce5cb2fc08114e25b10ff5f9f827754334bb0bdfe2a89767",
+      "smbb000149.ngspice": "d7cd3f1fbef1793688241288b087b090984995736d1b87f43bc3e433f8485ebe"
+    },
+    "simulator_sha256": "5933c7b3ed3176a183b18ea4b44d7a250200a289a3161a96abbb6c4722269b04",
+    "elapsed_s": 25.938253342996177,
+    "metadata": {
+      "interval_ns": 0.4,
+      "kind": "fine"
+    },
+    "measurements": {
+      "slow0": 5.44207e-09,
+      "slow1": 5.88718e-09,
+      "slow2": 6.33232e-09,
+      "slow3": 6.77739e-09,
+      "slow4": 7.22251e-09,
+      "slow5": 7.66763e-09,
+      "slow6": 8.11272e-09,
+      "slow7": 8.55784e-09,
+      "slow8": 9.00295e-09,
+      "slow9": 9.44806e-09,
+      "slow10": 9.89316e-09,
+      "slow11": 1.03383e-08,
+      "slow12": 1.07776e-08,
+      "fast0": 5.68559e-09,
+      "fast1": 5.97788e-09,
+      "fast2": 6.26975e-09,
+      "fast3": 6.56297e-09,
+      "fast4": 6.85619e-09,
+      "fast5": 7.1494e-09,
+      "fast6": 7.44259e-09,
+      "fast7": 7.73582e-09,
+      "fast8": 8.02902e-09,
+      "fast9": 8.32222e-09,
+      "fast10": 8.61545e-09,
+      "fast11": 8.90865e-09,
+      "fast12": 9.1867e-09,
+      "fine_0": 1.039807e-08,
+      "fine_1": 1.039837e-08,
+      "fine_2": 3.299996,
+      "fine_3": 3.3,
+      "fine_4": 3.3,
+      "fine_5": 3.3,
+      "fine_6": 3.3,
+      "fine_7": 3.299999,
+      "fine_8": 3.299995,
+      "fine_9": 3.299993,
+      "fine_10": 3.299984,
+      "fine_11": 3.299995,
+      "fine_12": 3.3,
+      "code_0": 1.028188e-05,
+      "code_1": 3.3,
+      "code_2": 4.291894e-08,
+      "code_3": 3.011389e-06,
+      "overflow": 1.691335e-08,
+      "bubble": 1.960126e-07
+    },
+    "checks": [],
+    "sources": {
+      "info.yaml": "a7953490516271c8f7f356ffdcb31836b18f506dcdce07a73fd9a464389a6a5d",
+      "scripts/project.py": "b75a743553ea01c712ab110d68402174479231fcc09f2217ad851e08537c1480",
+      "scripts/synthesize.py": "fa97ee4c6ec0c085323ed50fe869dd470ff94319c698cf86f8feb0900d0499b3",
+      "src/fine_encoder.v": "67c1eae2a6353ceea2582b8cd60c5a6eff2f89a342e0a6a13e6304d4cccacffd",
+      "src/project.v": "ff742e24c5016208b4e90185b9a362dfb715cb47e94a9b445a3faf17b918e3c1",
+      "src/tdc_coarse_counter.v": "5832a971b3d35cdf51c87f1717ee56d477b866adfcb7a7e2b2ad065f5ab9806d",
+      "src/tdc_controller.v": "7e7b762958b12e1a352491b6742e885b8a95858f7da630aed48dd2092b487387",
+      "src/tdc_decode.v": "158799c5c0e7ba5ee76ec5d150b07943f791bf7e13c66502e2793b409c199b3d",
+      "src/tdc_frontend.v": "048772e87a58f8f2f92ae3f6b5a43c3efc65e6454b5d5b6738315a19e4a6ff6d",
+      "src/tdc_medium.v": "3b2d5cdffd309b8167c666b209a9ee3cd437d0f35a6d3f7f1e3ab737f1e9ef2d",
+      "src/tdc_vcd.v": "2c88da1c744e68df3152be805e9f4f0837caa6f8e38948ef73e989bc2eb9ca60",
+      "src/tdc_vernier.v": "9aa646b3d234910b214656e0cf2f419c7b3f51f5d228858db714d1d8a503928e",
+      "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
+    },
+    "circuits": {
+      "synth/fine_encoder.spice": "d97490f19df3ef12cd4526318154ab689a6b2acc733aef123910de05bc9594e1",
+      "synth/tdc_bundle.spice": "f7d0be10e29e6a2bfdb5993849efe05d49477fbc4724f4364fd1b6d2d85559c6",
+      "synth/tdc_coarse_counter.spice": "624c7b231510cd8d9c721bf1bbe700d9b77cac60e0bca2e28d3c69eaac5b60c0",
+      "synth/tdc_frontend.spice": "92dd2876a7ec29a4f7ab14eef3824edb0a3eaf889457f2ecab0507fda9a08d01",
+      "synth/tdc_medium.spice": "2e3408d90f8ce5ee3dbbd3229c226f706ffec1020b354cc083179e99c42e61be",
+      "synth/tdc_vcd.spice": "9e9165fe4738c0729d49d990d73873813f4ce75c0bc57d4ae183658c62ee7892",
+      "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
+      "synth/tdc_vernier.spice": "3b3890a6efae44c7a62a3f9275778ec28897066322280e37e411565da008c87f",
+      "synth/therm_encoder.spice": "3fa37d4ff2bc6d14220a30998ef0c658936eb802f2339495c18bc6f19b65f567",
+      "synth/tt_um_tdc.spice": "fe7224ad2f2a731874f90092ddb868dd978cd550f307db0dc2905348c3dc6d26",
+      "synth/tt_um_tdc_syn.v": "8e61c0fe5122478e1110dd0cfa460225a67dd74b8b6ccf2c1c8272d66667d50d"
+    },
+    "pdk": {
+      "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
+      "spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+      "verilog/gf180mcu_fd_sc_mcu7t5v0.v": "9a21c5f98200acfe77d8ba52067164e0802284dc1c1e117f0e64fb6ac42eb64b"
+    },
+    "deck_sha256": "4ec3477e8ac41eb8921e133a4a13973de7d13116b2d903491e7a544c034a82c2",
+    "ngspice": [
+      "** ngspice-42 : Circuit level simulation program",
+      "** Compiled with KLU Direct Linear Solver",
+      "** The U. C. Berkeley CAD Group"
+    ],
+    "bits": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "code": 2,
+    "overflow": 0,
+    "bubble": 0,
+    "invalid": false,
+    "raw": {
+      "path": "build/simulations/fine/fine.raw",
+      "sha256": "98ebc1a740158f9082e7972beae62ac7a2228a71746956885a66febc8adce682"
+    },
+    "dat": {
+      "path": "build/simulations/fine/fine.dat",
+      "sha256": "5529ce0a7bc76e1bcf366395d914a7237036e064e109cb71ff0b3799ff4382f0"
+    }
+  },
+  {
+    "name": "medium",
+    "status": "PASS",
+    "classification": "transistor-level prelayout",
+    "verification_sources": {
+      "scripts/benches.py": "ea3427d98caeb21b4b28ba9c61cbf8f56765ee125c90c6cf8eeb436b5bc0db8d",
+      "scripts/simulate.py": "73157a2651b217b37d1f2e6e45857aa4d760a24053ab86f9d95e35dd5945eecc",
+      "scripts/characterize.py": "51bae8297c718125ffac496ceb7ad430951ec4ee4bca11eb22a57923510d8d72"
+    },
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "max_step_ns": 0.02,
+    "cached_simulation": false,
+    "pdk_models": {
+      "design.ngspice": "091cb530bf85160a1f07878fb81f789ca367d018991c8ab41a584cd1a85c6692",
+      "sm141064.ngspice": "677822db50bf8968f77854bb455006ac5c245deb46ecfc8b352934e752135c46",
+      "sm141064_mim.ngspice": "b7918b5ad4f4dad0ce5cb2fc08114e25b10ff5f9f827754334bb0bdfe2a89767",
+      "smbb000149.ngspice": "d7cd3f1fbef1793688241288b087b090984995736d1b87f43bc3e433f8485ebe"
+    },
+    "simulator_sha256": "5933c7b3ed3176a183b18ea4b44d7a250200a289a3161a96abbb6c4722269b04",
+    "elapsed_s": 31.59997507299704,
+    "metadata": {
+      "interval_ns": 7,
+      "kind": "medium"
+    },
+    "measurements": {
+      "tap0": 6.08405e-09,
+      "tap1": 7.18845e-09,
+      "tap2": 8.27941e-09,
+      "tap3": 9.38388e-09,
+      "tap4": 1.04749e-08,
+      "tap5": 1.15793e-08,
+      "tap6": 1.26704e-08,
+      "tap7": 1.37715e-08,
+      "tap8": 1.4861e-08,
+      "tap9": 1.59622e-08,
+      "tap10": 1.70518e-08,
+      "tap11": 1.81529e-08,
+      "tap12": 1.92424e-08,
+      "tap13": 2.03436e-08,
+      "tap14": 2.14331e-08,
+      "tap15": 2.25342e-08,
+      "tap16": 2.36238e-08,
+      "tap17": 2.47249e-08,
+      "tap18": 2.58144e-08,
+      "tap19": 2.69155e-08,
+      "tap20": 2.80051e-08,
+      "tap21": 2.91062e-08,
+      "tap22": 3.01957e-08,
+      "tap23": 3.12967e-08,
+      "tap24": 3.23864e-08,
+      "tap25": 3.34875e-08,
+      "tap26": 3.4577e-08,
+      "tap27": 3.56781e-08,
+      "tap28": 3.67678e-08,
+      "tap29": 3.78689e-08,
+      "tap30": 3.89584e-08,
+      "tap31": 4.00412e-08,
+      "therm_0": 3.299999,
+      "therm_1": 3.299999,
+      "therm_2": 3.300001,
+      "therm_3": 3.269669e-07,
+      "therm_4": 1.035515e-08,
+      "therm_5": 1.031252e-08,
+      "therm_6": 1.038873e-08,
+      "therm_7": -2.925985e-07,
+      "therm_8": 1.039863e-08,
+      "therm_9": -1.274607e-07,
+      "therm_10": 1.039816e-08,
+      "therm_11": -1.28568e-07,
+      "therm_12": 1.039776e-08,
+      "therm_13": 1.039794e-08,
+      "therm_14": 1.03983e-08,
+      "therm_15": 1.177952e-08,
+      "code_0": 3.3,
+      "code_1": 3.3,
+      "code_2": 3.981862e-08,
+      "code_3": 4.14765e-08,
+      "overflow": 5.648652e-09,
+      "bubble": 1.649616e-07
+    },
+    "checks": [],
+    "sources": {
+      "info.yaml": "a7953490516271c8f7f356ffdcb31836b18f506dcdce07a73fd9a464389a6a5d",
+      "scripts/project.py": "b75a743553ea01c712ab110d68402174479231fcc09f2217ad851e08537c1480",
+      "scripts/synthesize.py": "fa97ee4c6ec0c085323ed50fe869dd470ff94319c698cf86f8feb0900d0499b3",
+      "src/fine_encoder.v": "67c1eae2a6353ceea2582b8cd60c5a6eff2f89a342e0a6a13e6304d4cccacffd",
+      "src/project.v": "ff742e24c5016208b4e90185b9a362dfb715cb47e94a9b445a3faf17b918e3c1",
+      "src/tdc_coarse_counter.v": "5832a971b3d35cdf51c87f1717ee56d477b866adfcb7a7e2b2ad065f5ab9806d",
+      "src/tdc_controller.v": "7e7b762958b12e1a352491b6742e885b8a95858f7da630aed48dd2092b487387",
+      "src/tdc_decode.v": "158799c5c0e7ba5ee76ec5d150b07943f791bf7e13c66502e2793b409c199b3d",
+      "src/tdc_frontend.v": "048772e87a58f8f2f92ae3f6b5a43c3efc65e6454b5d5b6738315a19e4a6ff6d",
+      "src/tdc_medium.v": "3b2d5cdffd309b8167c666b209a9ee3cd437d0f35a6d3f7f1e3ab737f1e9ef2d",
+      "src/tdc_vcd.v": "2c88da1c744e68df3152be805e9f4f0837caa6f8e38948ef73e989bc2eb9ca60",
+      "src/tdc_vernier.v": "9aa646b3d234910b214656e0cf2f419c7b3f51f5d228858db714d1d8a503928e",
+      "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
+    },
+    "circuits": {
+      "synth/fine_encoder.spice": "d97490f19df3ef12cd4526318154ab689a6b2acc733aef123910de05bc9594e1",
+      "synth/tdc_bundle.spice": "f7d0be10e29e6a2bfdb5993849efe05d49477fbc4724f4364fd1b6d2d85559c6",
+      "synth/tdc_coarse_counter.spice": "624c7b231510cd8d9c721bf1bbe700d9b77cac60e0bca2e28d3c69eaac5b60c0",
+      "synth/tdc_frontend.spice": "92dd2876a7ec29a4f7ab14eef3824edb0a3eaf889457f2ecab0507fda9a08d01",
+      "synth/tdc_medium.spice": "2e3408d90f8ce5ee3dbbd3229c226f706ffec1020b354cc083179e99c42e61be",
+      "synth/tdc_vcd.spice": "9e9165fe4738c0729d49d990d73873813f4ce75c0bc57d4ae183658c62ee7892",
+      "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
+      "synth/tdc_vernier.spice": "3b3890a6efae44c7a62a3f9275778ec28897066322280e37e411565da008c87f",
+      "synth/therm_encoder.spice": "3fa37d4ff2bc6d14220a30998ef0c658936eb802f2339495c18bc6f19b65f567",
+      "synth/tt_um_tdc.spice": "fe7224ad2f2a731874f90092ddb868dd978cd550f307db0dc2905348c3dc6d26",
+      "synth/tt_um_tdc_syn.v": "8e61c0fe5122478e1110dd0cfa460225a67dd74b8b6ccf2c1c8272d66667d50d"
+    },
+    "pdk": {
+      "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
+      "spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+      "verilog/gf180mcu_fd_sc_mcu7t5v0.v": "9a21c5f98200acfe77d8ba52067164e0802284dc1c1e117f0e64fb6ac42eb64b"
+    },
+    "deck_sha256": "10941f328b94e63a7df376a9b98d62ccb3951e78638fd89d2c62f945cc45b381",
+    "ngspice": [
+      "** ngspice-42 : Circuit level simulation program",
+      "** Compiled with KLU Direct Linear Solver",
+      "** The U. C. Berkeley CAD Group"
+    ],
+    "bits": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "code": 3,
+    "overflow": 0,
+    "bubble": 0,
+    "invalid": false,
+    "raw": {
+      "path": "build/simulations/medium/medium.raw",
+      "sha256": "4d1462210d87da24b3a38d6594b1fe09731b9c7d3fa8585b8b962a80d4f60545"
+    },
+    "dat": {
+      "path": "build/simulations/medium/medium.dat",
+      "sha256": "967da5bd085eb6ab5c75de0f6892cb236a0da2d4ada54aee963d8c806dfa6180"
+    }
+  },
+  {
+    "name": "vcd",
+    "status": "PASS",
+    "classification": "transistor-level prelayout",
+    "verification_sources": {
+      "scripts/benches.py": "ea3427d98caeb21b4b28ba9c61cbf8f56765ee125c90c6cf8eeb436b5bc0db8d",
+      "scripts/simulate.py": "73157a2651b217b37d1f2e6e45857aa4d760a24053ab86f9d95e35dd5945eecc",
+      "scripts/characterize.py": "51bae8297c718125ffac496ceb7ad430951ec4ee4bca11eb22a57923510d8d72"
+    },
+    "corner": "typical",
+    "vdd": 3.3,
+    "temperature_c": 25,
+    "max_step_ns": 0.005,
+    "cached_simulation": false,
+    "pdk_models": {
+      "design.ngspice": "091cb530bf85160a1f07878fb81f789ca367d018991c8ab41a584cd1a85c6692",
+      "sm141064.ngspice": "677822db50bf8968f77854bb455006ac5c245deb46ecfc8b352934e752135c46",
+      "sm141064_mim.ngspice": "b7918b5ad4f4dad0ce5cb2fc08114e25b10ff5f9f827754334bb0bdfe2a89767",
+      "smbb000149.ngspice": "d7cd3f1fbef1793688241288b087b090984995736d1b87f43bc3e433f8485ebe"
+    },
+    "simulator_sha256": "5933c7b3ed3176a183b18ea4b44d7a250200a289a3161a96abbb6c4722269b04",
+    "elapsed_s": 3.1242843299987726,
+    "metadata": {
+      "vctrl": 2.8,
+      "kind": "vcd",
+      "integration": "gear2"
+    },
+    "measurements": {
+      "delay": 9.376127e-10,
+      "rise": 1.002099e-10,
+      "fall": 6.950603e-11,
+      "high": 3.3,
+      "low": 1.039831e-08
+    },
+    "checks": [],
+    "sources": {
+      "info.yaml": "a7953490516271c8f7f356ffdcb31836b18f506dcdce07a73fd9a464389a6a5d",
+      "scripts/project.py": "b75a743553ea01c712ab110d68402174479231fcc09f2217ad851e08537c1480",
+      "scripts/synthesize.py": "fa97ee4c6ec0c085323ed50fe869dd470ff94319c698cf86f8feb0900d0499b3",
+      "src/fine_encoder.v": "67c1eae2a6353ceea2582b8cd60c5a6eff2f89a342e0a6a13e6304d4cccacffd",
+      "src/project.v": "ff742e24c5016208b4e90185b9a362dfb715cb47e94a9b445a3faf17b918e3c1",
+      "src/tdc_coarse_counter.v": "5832a971b3d35cdf51c87f1717ee56d477b866adfcb7a7e2b2ad065f5ab9806d",
+      "src/tdc_controller.v": "7e7b762958b12e1a352491b6742e885b8a95858f7da630aed48dd2092b487387",
+      "src/tdc_decode.v": "158799c5c0e7ba5ee76ec5d150b07943f791bf7e13c66502e2793b409c199b3d",
+      "src/tdc_frontend.v": "048772e87a58f8f2f92ae3f6b5a43c3efc65e6454b5d5b6738315a19e4a6ff6d",
+      "src/tdc_medium.v": "3b2d5cdffd309b8167c666b209a9ee3cd437d0f35a6d3f7f1e3ab737f1e9ef2d",
+      "src/tdc_vcd.v": "2c88da1c744e68df3152be805e9f4f0837caa6f8e38948ef73e989bc2eb9ca60",
+      "src/tdc_vernier.v": "9aa646b3d234910b214656e0cf2f419c7b3f51f5d228858db714d1d8a503928e",
+      "src/therm_encoder.v": "b9905ad56a63ab0904d9f6c6b302ebdf79b0b9febb5c87c0a842ab47789ff9d3"
+    },
+    "circuits": {
+      "synth/fine_encoder.spice": "d97490f19df3ef12cd4526318154ab689a6b2acc733aef123910de05bc9594e1",
+      "synth/tdc_bundle.spice": "f7d0be10e29e6a2bfdb5993849efe05d49477fbc4724f4364fd1b6d2d85559c6",
+      "synth/tdc_coarse_counter.spice": "624c7b231510cd8d9c721bf1bbe700d9b77cac60e0bca2e28d3c69eaac5b60c0",
+      "synth/tdc_frontend.spice": "92dd2876a7ec29a4f7ab14eef3824edb0a3eaf889457f2ecab0507fda9a08d01",
+      "synth/tdc_medium.spice": "2e3408d90f8ce5ee3dbbd3229c226f706ffec1020b354cc083179e99c42e61be",
+      "synth/tdc_vcd.spice": "9e9165fe4738c0729d49d990d73873813f4ce75c0bc57d4ae183658c62ee7892",
+      "synth/tdc_vcd_blackbox.v": "81b169cdf36965770c6ee5e2dbe03583d0eb4221db2b7ce27768b6b4003b0441",
+      "synth/tdc_vernier.spice": "3b3890a6efae44c7a62a3f9275778ec28897066322280e37e411565da008c87f",
+      "synth/therm_encoder.spice": "3fa37d4ff2bc6d14220a30998ef0c658936eb802f2339495c18bc6f19b65f567",
+      "synth/tt_um_tdc.spice": "fe7224ad2f2a731874f90092ddb868dd978cd550f307db0dc2905348c3dc6d26",
+      "synth/tt_um_tdc_syn.v": "8e61c0fe5122478e1110dd0cfa460225a67dd74b8b6ccf2c1c8272d66667d50d"
+    },
+    "pdk": {
+      "lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib": "f9dee07cf158324934b0c59144d970a2e8313f43533ede6283ec3c136f82fe53",
+      "spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+      "verilog/gf180mcu_fd_sc_mcu7t5v0.v": "9a21c5f98200acfe77d8ba52067164e0802284dc1c1e117f0e64fb6ac42eb64b"
+    },
+    "deck_sha256": "8f1dfc4b4dda3b1e0a6031fada73557c63dc34c664208b63fdf763b5d79f9607",
+    "ngspice": [
+      "** ngspice-42 : Circuit level simulation program",
+      "** Compiled with KLU Direct Linear Solver",
+      "** The U. C. Berkeley CAD Group"
+    ],
+    "current_windows_ns": {
+      "idle": [
+        85,
+        95
+      ],
+      "high": [
+        40,
+        55
+      ]
+    },
+    "core_energy_j": 5.805539192672865e-13,
+    "control_energy_j": 1.9999870149867546e-13,
+    "energy_window_ns": [
+      4,
+      90
+    ],
+    "control_peak_draw_a": 8.379296315376363e-05,
+    "control_peak_return_a": 2.517861636469463e-05,
+    "core_idle_a": 4.142571916060969e-11,
+    "core_high_a": 2.790368867222212e-10,
+    "raw": {
+      "path": "build/simulations/vcd/vcd.raw",
+      "sha256": "34f2cba4845afc830cb26a1c6b7e49aacad44e0137be2d3c3a4f2e6da1112bfe"
+    },
+    "dat": {
+      "path": "build/simulations/vcd/vcd.dat",
+      "sha256": "090d35c00dbfa5dcff67cc5fb67954cd702f4bcf0da00cf08122df7e8e9561e4"
+    }
+  }
+]

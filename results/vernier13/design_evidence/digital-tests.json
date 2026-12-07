@@ -1,0 +1,26 @@
+{
+  "rtl": [
+    {
+      "test": "test_project",
+      "simulation_ns": 51535.0,
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_start_sampling",
+      "simulation_ns": 4421.0,
+      "outcome": "PASS"
+    }
+  ],
+  "mapped": [
+    {
+      "test": "test_project",
+      "simulation_ns": 51535.0,
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_start_sampling",
+      "simulation_ns": 4421.0,
+      "outcome": "PASS"
+    }
+  ]
+}

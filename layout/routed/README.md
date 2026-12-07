@@ -1,4 +1,6 @@
-# Routed TDC block
+# Archived nine-stage TDC route
+
+This directory records the nine-stage `tdc_routed_v6` layout. For the current 13-stage GDS, LEF and measurements, see the [project README](../../README.md).
 
 The digital controller, STOP/medium line, standalone Vernier and VCTRL macro are connected and routed. The footprint is 346.64 × 325.36 µm (the 1×2 analog template).
 
@@ -6,7 +8,7 @@ The digital controller, STOP/medium line, standalone Vernier and VCTRL macro are
 
 ![Final TDC floorplan](floorplan.png)
 
-The checked deliverables and reports are in [`final/`](final/), with the complete record in [`final/verification.json`](final/verification.json). The same top-level GDS/LEF are staged in `gds/` and `lef/` for the existing manual workflow.
+The checked deliverables and reports are in [`final/`](final/), with the complete record in [`final/verification.json`](final/verification.json).
 
 **Electrical result:** all five selected transistor transaction decks pass. External and repeated shots return `0x35`. Fine mode at **VCTRL=3.1 V** returns **`0x08`**, with identical bits at 25 ps and 12.5 ps maximum timesteps. Missing STOP correctly returns DONE + ERROR without changing the byte. The original 2.8 V fine point saturates and reports ERROR; its full result is retained separately. See [`final/electrical.md`](final/electrical.md). These are simulated operating points, not approved external pad-voltage limits.
 
@@ -102,7 +104,7 @@ Functional transistor simulations assume ideal top-level rails and vendor standa
 ## Open the finished layout
 
 ```sh
-make layout-final-open
+./tools/layout openroad -gui layout/routed/open.tcl
 # Or inspect the streamed geometry:
 ./tools/layout klayout layout/routed/final/tt_um_tdc.gds
 ```

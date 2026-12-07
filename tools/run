@@ -30,7 +30,7 @@ if [[ $backend != docker ]]; then
     exit 2
 fi
 if ! command -v docker >/dev/null; then
-    echo 'Docker is missing. Use TDC_BACKEND=native and locally installed tools; see docs/environment.md.' >&2
+    echo 'Docker is missing. Use TDC_BACKEND=native and locally installed tools; see README.md.' >&2
     exit 2
 fi
 args=(--rm -i --user "$(id -u):$(id -g)" -e HOME=/tmp -e PDK_ROOT=/pdk -e PDK=gf180mcuD

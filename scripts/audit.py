@@ -3,7 +3,7 @@
 import json
 import re
 import xml.etree.ElementTree as ET
-from project import ROOT, manifest, sources, digest
+from project import ROOT, manifest, sources
 
 
 def main():
@@ -50,7 +50,7 @@ def main():
                 "rtl_source_list_matches": True,
                 "supply_island_checked": True,
                 "transistor_benches": [r["name"] for r in results],
-                "physical_status": "NOT SIGNED OFF; placement preservation is checked separately; no routed/extracted/DRC/LVS evidence",
+                "physical_status": "Prelayout audit only; routed DRC/LVS/STA results are recorded separately (see README.md)",
             },
             indent=2,
         )

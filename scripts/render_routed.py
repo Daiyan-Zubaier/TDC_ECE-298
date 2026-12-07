@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Render real routed GDS layers and measurement-region closeups in KLayout."""
+"""Render real routed GDS layers and measurement-region closeups in KLayout.
+
+The closeup windows match the archived nine-stage layout in layout/routed/final.
+"""
 
 import argparse
 import klayout.db as db

@@ -1,8 +1,0 @@
-{
-  "module": "tdc_vcd",
-  "lef": "layout/tdc_vcd/final/tdc_vcd.lef",
-  "gds": "layout/tdc_vcd/final/tdc_vcd.gds",
-  "lib": "layout/tdc_vcd/final/tdc_vcd.lib",
-  "spice": "synth/tdc_vcd.spice",
-  "placement": "layout/tdc_vcd/placement.cfg"
-}

@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "build/layout_tools"
 OUT.mkdir(parents=True, exist_ok=True)
 work = Path(tempfile.mkdtemp(prefix="smoke_", dir=OUT))
-examples = ROOT / "docs/layout_guide/examples"
+fixtures = ROOT / "scripts/layout"
 pdk = Path(
     os.environ.get(
         "PDK_ROOT",
@@ -42,7 +42,7 @@ log = run(
     "magic",
     ["-dnull", "-noconsole"],
     f"""
-source {{{examples / 'wire_lab.tcl'}}}
+source {{{fixtures / 'wire_lab.tcl'}}}
 puts "LAB_DRC=[drc list count total]"
 gds write wire_lab.gds
 quit -noprompt
@@ -53,7 +53,7 @@ run(
     "extract",
     "magic",
     ["-dnull", "-noconsole"],
-    f"source {{{examples / 'extract_cell.tcl'}}}\n",
+    f"source {{{fixtures / 'extract_cell.tcl'}}}\n",
 )
 spice = (
     pdk
@@ -78,7 +78,7 @@ run(
     "rc_extract",
     "magic",
     ["-dnull", "-noconsole"],
-    f"source {{{examples / 'extract_rc_cell.tcl'}}}\n",
+    f"source {{{fixtures / 'extract_rc_cell.tcl'}}}\n",
 )
 rc_lines = (work / "dlya_rc.spice").read_text().splitlines()
 assert any(line.startswith("R") for line in rc_lines), "Missing extracted resistors"
@@ -91,8 +91,8 @@ script.write_text(
 run("gds", "klayout", ["-b", "-r", str(script)])
 inventory = (ROOT / "build/layout/latest/tt_um_tdc.odb").exists()
 if inventory:
-    run("inventory", "openroad", ["-exit", str(examples / "export_inventory.tcl")])
-    run("pre_cts", "openroad", ["-exit", str(examples / "open_pre_cts.tcl")])
+    run("inventory", "openroad", ["-exit", str(fixtures / "export_inventory.tcl")])
+    run("pre_cts", "openroad", ["-exit", str(fixtures / "open_pre_cts.tcl")])
 report = {
     "status": "PASS",
     "workdir": str(work.relative_to(ROOT)),

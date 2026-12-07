@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Prepare 1x2 analog placement using a clearly marked VCD layout reservation.
-No macro GDS is generated; these abstracts cannot be submitted for fabrication.
+"""Write src/config_merged.json for the 1x2 analog footprint.
+
+With layout/tdc_vcd/macro.json present, the finished VCTRL macro views it names
+are used. Without it, placement-only LEF/Liberty reservations are written; those
+contain no GDS and cannot be submitted for fabrication.
 """
 from pathlib import Path
-import json, re, yaml
+import json
+import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 out = ROOT / "layout/tdc_vcd"
@@ -82,7 +86,7 @@ These LEF/Liberty files reserve 40 × 40 µm for the three-cell supply-controlle
 
 The current parent is the raw four-bit converter with one STOP endpoint and one standalone Vernier chain. VCTRL is UA0, a supply connection for the two delay cells; the restoring buffer uses core power. The raw output interface does not change this island's I/VCTRL/Z/power connections.
 
-See [layout.md](../../docs/layout.md) for the current placement and integration work, [architecture.md](../../docs/architecture.md) for the signal path, and [validation.md](../../docs/validation.md) for evidence. Regenerate the reservation with `scripts/prepare_analog_layout.py` through `make layout-start`; final macro geometry and extracted timing still need to replace it.
+Run `make layout-start` to prepare this reservation. See the [project README](../../README.md) for the integrated layout and verification results.
 """,
 )
 # Use pinned Tiny Tapeout GF180 technology settings, overriding its digital DEF.

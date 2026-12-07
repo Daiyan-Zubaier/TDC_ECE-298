@@ -4,7 +4,6 @@
 import argparse
 from datetime import datetime
 import json
-from pathlib import Path
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -38,7 +37,7 @@ def main():
     diagnostics = {}
     stale_verification = []
     electrical_environment = None
-    for path in sorted((ROOT / "build/simulations").glob(" */result.json")):
+    for path in sorted((ROOT / "build/simulations").glob("*/result.json")):
         r = json.loads(path.read_text())
         if r["circuits"] != m["artifacts"]:
             continue
@@ -223,32 +222,17 @@ def main():
         cases=records,
         limitations=[
             "Ideal supplies/stimuli; no pad/package/routing extraction.",
-            "No mismatch Monte Carlo, statistical metastability, or continuous aperture characterization.",
+            "Mismatch Monte Carlo (scripts/monte_carlo.py) and routed sweeps are recorded separately under results/vernier13/; there is no statistical metastability analysis.",
             "Full-system PVT matrix and dense FF/SS transfer grids were not run.",
             "A 1 ns external interval is missed and rejected at nominal conditions with a 100 ps maximum step; finer aperture convergence is pending and no guaranteed minimum interval is established.",
             "Mixed-mode sequence uses 100 ps maximum step for protocol coverage; its fine codes are excluded from precision transfer plots.",
-            "VCTRL island is a placement reservation; DRC/LVS/routing/signoff incomplete.",
+            "This prelayout regression covers the schematic VCTRL cells. Physical checks use separate layout evidence.",
         ],
     )
     for name in ("fine_bin_brackets", "medium_bin_brackets", "system_reconstruction"):
         path = ROOT / f"reports/current/data/{name}.json"
         if path.exists():
             report[name] = json.loads(path.read_text())
-    old_fine = ROOT / "build/numerical_audit/system_fine_100ps/result.json"
-    if old_fine.exists():
-        old = json.loads(old_fine.read_text())
-        for key in ("dat", "raw"):
-            old[key]["superseded_path"] = old[key]["path"]
-            old[key]["path"] = old[key].pop("archived_path")
-            assert digest(ROOT / old[key]["path"]) == old[key]["sha256"]
-        report["superseded_fine_numerics"] = {
-            "scope": "Original 100 ps full-core result; superseded for precision characterization after timestep sensitivity was detected.",
-            "max_step_ns": old["max_step_ns"],
-            "shots": old["shots"],
-            "deck_sha256": old["deck_sha256"],
-            "data": old["dat"],
-            "raw": old["raw"],
-        }
     (ROOT / "reports/refactor_validation.json").write_text(
         json.dumps(report, indent=2) + "\n"
     )

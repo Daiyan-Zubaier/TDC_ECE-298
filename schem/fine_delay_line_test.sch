@@ -56,4 +56,4 @@ Cload8 D8 0 5f
 C {lab_pin.sym} 200 -120 0 0 {name=LFINEPOWER lab=VDD}
 
 T {REFERENCE ONLY: historical hand-drawn circuit / teaching bench. Editing this page does not change the synthesized TDC.} -600 -1900 0 0 0.5 0.5 {}
-T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See docs/workflow.md.} -600 -1840 0 0 0.35 0.35 {}
+T {Authoritative benches: schem/testbenches/. Circuits: src/ -> synth/. See README.md.} -600 -1840 0 0 0.35 0.35 {}

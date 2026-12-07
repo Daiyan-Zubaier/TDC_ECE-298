@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the actual layout tools and PDK; preserve the report for the guide."""
+"""Check the actual layout tools and PDK; save the report in build/layout_tools."""
 import json
 import os
 from pathlib import Path

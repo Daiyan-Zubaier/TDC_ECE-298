@@ -76,7 +76,7 @@ def main():
             )
         if not shutil.which(command[0]):
             fail(
-                f"Missing native {command[0]}. Run make layout-tools for the pinned container tools, or install it on the VM; see docs/layout_guide/01_tools.md."
+                f"Missing native {command[0]}. Run make layout-tools for the pinned container tools, or install it on the VM; see README.md."
             )
         os.chdir(workdir)
         os.execvpe(command[0], command, env)

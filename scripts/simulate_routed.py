@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 
 from benches import system
-from project import digest, manifest, pdk_root
+from project import ROOT, digest, manifest, pdk_root
 import simulate
 
 
@@ -59,10 +59,16 @@ def write_input_status(target, circuit_path, status):
     (target / "routed_inputs.json").write_text(json.dumps(inputs, indent=2) + "\n")
 
 
-def argument_parser(description=__doc__):
+def argument_parser(description=__doc__, *, require_bias=False):
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--circuit", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument(
+        "--bias",
+        type=float,
+        required=require_bias,
+        help="Override the VCTRL testbench supply in volts for all selected cases",
+    )
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument(
         "--cases",
@@ -74,8 +80,6 @@ def argument_parser(description=__doc__):
 
 
 def run_suite(args, *, bias=None):
-    args.out.mkdir(parents=True, exist_ok=False)
-    simulate.OUT = args.out.resolve()
     circuit = args.circuit.read_text()
     export = json.loads(args.circuit.with_name("export.json").read_text())
     observations = {
@@ -83,6 +87,17 @@ def run_suite(args, *, bias=None):
         for alias, node in export["probe_nodes"].items()
     }
     ports = manifest()["modules"]["tt_um_tdc"]["ports"]
+    args.out.mkdir(parents=True, exist_ok=False)
+    sources = [
+        "scripts/simulate_routed.py",
+        "scripts/simulate.py",
+        "scripts/benches.py",
+        "scripts/export_routed_spice.py",
+        "scripts/simulate_routed_bias.py",
+    ]
+    hashes = {name: digest(ROOT / name) for name in sources}
+    (args.out / "execution_sources.json").write_text(json.dumps(hashes, indent=2) + "\n")
+    simulate.OUT = args.out.resolve()
 
     def run_case(name):
         options = CASE_OPTIONS[name].copy()
@@ -132,8 +147,16 @@ def run_suite(args, *, bias=None):
     )
 
 
-def main():
-    run_suite(argument_parser().parse_args())
+def main(*, require_bias=False):
+    parser = argument_parser(require_bias=require_bias)
+    args = parser.parse_args()
+    if args.bias is not None and not 0 < args.bias < float("inf"):
+        parser.error("--bias must be finite and positive")
+    if args.jobs < 1:
+        parser.error("--jobs must be positive")
+    if len(args.cases) != len(set(args.cases)):
+        parser.error("each case may only be selected once")
+    run_suite(args, bias=args.bias)
 
 
 if __name__ == "__main__":

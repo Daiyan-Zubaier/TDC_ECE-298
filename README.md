@@ -1,53 +1,35 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+# GF180 time-to-digital converter
 
-# GF180 raw TDC and internal Vernier demonstration
+This Tiny Tapeout design measures the interval from a clock-aligned START to an asynchronous STOP. It also includes a separate, 13-stage Vernier experiment driven by an on-chip delay generator. Both modes return one raw byte. The design uses a 50 MHz clock, a 1×2 tile allocation and one analog pin on GF180MCU D.
 
-This project preserves the four-bit coarse counter, synchronous START / asynchronous STOP, thirteen-stage fine Vernier, adjustable-supply delay generator, and eight-bit raw interface. MODE=0 returns `CCCCMMMM`; MODE=1 returns `0000FFFF`. DONE, BUSY and ERROR are UIO0–2. Calibration stays on the host. The intended Tiny Tapeout allocation is **1×2 tiles and one analog pin**, VCTRL on UA0, with a 50 MHz reference and the GF180MCU D 7-track standard-cell library.
+- [Datasheet](docs/info.md) — pins, measurement sequence, result decoding and operating limits.
+- [Design and verification report](docs/design.md) — architecture decisions, layout revisions, measured waveforms, capture limits and mismatch results.
+- [Original proposal](docs/proposal.md) — the course targets as submitted in `0b32d7d`.
 
-**Verilog in `src/` is the electrical source of truth.** Component and system transistor benches use the same generated definitions in `synth/`. Hand-drawn schematics are preserved as reference material. The fine demonstration is independent of the external coarse-medium measurement.
+## Build and verify
 
-**Layout:** [labeled floorplan](layout/routed/floorplan.png), [routed metal view](layout/routed/final/preview.png), and [deliverables / verification](layout/routed/README.md). Open the packaged layout with `make layout-final-open`.
+Run the commands below from the repository root.
+
+- **Docker** — `make setup` installs the pinned GF180 PDK, Python environment and EDA tool images. For physical design, use `make layout-tools` and check the installation with `make layout-smoke`.
+- **Native** — Export `TDC_BACKEND=native` and run `make setup` to install the Python dependencies. RTL tests need Icarus and vvp. For mapped tests or transistor simulations, point `PDK_ROOT` at the directory containing `gf180mcuD/`. Electrical simulation uses ngspice, netlisting uses Xschem, and rebuilding mapped circuits uses Yosys.
 
 ```sh
-make doctor                         # report tools and PDK detection
-make setup                          # existing Docker flow; native option below
-make synth netlist                  # map, audit, generate SPICE and Xschem views
-make test test-mapped                # functional protocol / exhaustive digital tests
-make sim-components                 # actual GF180 transistor component tests
-make sim-system                     # complete transistor transactions, both modes
-make characterize-quick             # sampled transfer / PVT / VCTRL characterization
-make plots                          # report figures + underlying numerical data
-make xschem BENCH=demo              # embedded graphs, click LOAD WAVES after simulation
+make doctor                              # show tools and PDK location
+make test                                # encoder, controller and RTL protocol tests
+make test-mapped NETLISTS=prebuilt        # check saved netlist hashes, then test mapped logic
+make sim-components sim-system NETLISTS=prebuilt
+make characterize-quick NETLISTS=prebuilt
+make plots                               # plot saved simulation data
+python3 scripts/decode_raw.py 0x35 --medium-ps 2195
 ```
 
-On a school VM, use `TDC_BACKEND=native` with user-installed tools and `PDK_ROOT`. `NETLISTS=prebuilt` skips Yosys after checking that the saved generated circuits match their sources. There is no behavioral-model fallback for electrical simulations. See [environment setup](docs/environment.md).
+Edit the Verilog in `src/` and run `make synth netlist` to regenerate the mapped circuits and Xschem benches. Use `make xschem BENCH=fine` to inspect a bench and `make help` for additional characterization and layout commands.
 
-| Start here | Contents |
-|---|---|
-| [Workflow and repository map](docs/workflow.md) | Source files, generated outputs, exact commands, Xschem integration |
-| [Component guide](docs/components.md) | Circuit topology, polarity, loading, test coverage |
-| [Architecture](docs/architecture.md) / [pinout and operation](docs/info.md) | Modes, START timing, raw output, calibration |
-| [Verification and current results](docs/validation.md) | Executed checks, evidence classes, limitations |
-| [Physical requirements](docs/layout.md) / [constraints](docs/configuration.md) | Supply isolation, placement, extraction and signoff tasks |
-| [Beginner layout guide](docs/layout_guide/README.md) | Install/open Magic and the layout tools; step-by-step practice, VCTRL island, placement, routing and verification |
-| [Audit and discrepancies](docs/refactor_audit.md) | Original mismatches, changes, remaining concerns |
-| [Historical material](docs/legacy.md) | Original drawings and previous reports, clearly separated |
+The Tiny Tapeout docs workflow builds the submission datasheet from `docs/info.md` on each push. [Workflow](.github/workflows/docs.yaml)
 
-`make help` lists every target. The full verification commands and limitations are in [validation.md](docs/validation.md); `make evidence` saves a compact checked snapshot in `reports/refactor_validation.json`. Current reproducible figures are generated into `reports/current/`; each has source measurements beside it. Original `reports/walkthrough/`, its ZIP and `reports/validation.json` remain historical evidence and are not current physical validation. The top-level block now has [completed routing and local physical verification](layout/routed/README.md), including DRC/LVS and extracted digital timing. Analog calibration, pad/power analysis and shuttle signoff remain.
+## Layout and results
 
-## Optional VS Code dev container
-
-The original Tiny Tapeout `.devcontainer/` setup is available through VS Code's
-**Dev Containers: Reopen in Container** command. It provides the template's RTL
-simulation and editor tools. Its LibreLane 2.4.2 setup is retained from the
-template; the project's physical flow uses LibreLane 3.0.14 through `tools/`.
-For the full TDC toolchain and PDK setup, follow [environment setup](docs/environment.md).
-
-## Tiny Tapeout resources
-
-- [Tiny Tapeout](https://tinytapeout.com) and [FAQ](https://tinytapeout.com/faq/)
-- [Enable GitHub Pages for workflow results](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
-- [Digital design lessons](https://tinytapeout.com/digital_design/) and [semiconductor lessons](https://tinytapeout.com/siliwiz/)
-- [Community](https://tinytapeout.com/discord)
-- [Local hardening guide](https://www.tinytapeout.com/guides/local-hardening/)
-- [Shuttle submission](https://app.tinytapeout.com/)
+- The current 13-stage physical deliverables are the [GDS](gds/tt_um_tdc.gds) and [LEF](lef/tt_um_tdc.lef). Use `make layout-final-open` to inspect the GDS in KLayout. The saved route recorded zero Magic DRC, LVS and antenna errors, with worst setup slack of +1.555 ns and hold slack of +0.195 ns. To repeat routing, run `make layout-route NETLISTS=prebuilt ROUTE_TAG=my_route` and inspect `build/routed_tdc/my_route/views/metrics.json`.
+- The routed corner sweep returned `0x35` for the nominal external shot and `0x0A` for the nominal fine shot at VCTRL = 3.1 V. Eight near-edge STOP points captured one cycle later than expected. The VCTRL sweep returned valid fine codes at the sampled points from 2.5 to 3.6 V. These are simulated operating points. Pad limits, calibrated silicon accuracy and power integrity require separate verification. [Corner, phase and aperture results](results/vernier13/sweeps/summary.md) · [VCTRL results](results/vernier13/sweeps/vctrl_summary.md)
+- For prelayout mismatch, run `./tools/run python3 scripts/monte_carlo.py --bench both --corner ff --dummy-load --runs 32`. Results are written under `build/montecarlo/`. The saved study covers 32 seeds each for the fine and medium lines at FF, SS, FS and SF. [Monte Carlo data and reproduction commands](results/vernier13/monte_carlo/README.md)
+- The nine-stage route has its own floorplan, OpenROAD database and verification records. Those measurements apply to that earlier layout. [Nine-stage route archive](layout/routed/README.md)

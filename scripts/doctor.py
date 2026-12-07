@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Report detected tools and PDK without installing or replacing anything."""
 import importlib
-import os
 from project import executable, pdk_root
 
 for name in ("yosys", "ngspice", "xschem", "iverilog", "vvp", "python3"):
